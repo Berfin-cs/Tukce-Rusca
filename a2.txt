@@ -1,0 +1,892 @@
+@a2u1|Bulunma hali|Предло́жный паде́ж: -de / -da
+L
+# в / на + -е = -de / -da
+Türkçede "masada" derken eki sona koyarsın. Rusça hem öne bir edat hem sona bir ek koyar: **на** стол**е́**.
+| Türkçe | Rusça | Ne değişti |
+| evde | в до́ме | дом + е |
+| kitapta | в кни́ге | кни́га: а → е |
+| denizde | на мо́ре | мо́ре: aynı |
+| Rusya'da | в Росси́и | -ия → -ии |
+| meydanda | на пло́щади | -ь (dişil) → -и |
+Soru: **Где?** (Nerede?)
+# в mi, на mı?
+в = içinde, на = üstünde. Etkinlik ve açık alanlarda da на kullanılır: на рабо́те, на уро́ке, на конце́рте, на у́лице.
+! Türkçede "işte", "derste" derken üstünde mi içinde mi olduğunu düşünmezsin. на рабо́те, на по́чте, на вокза́ле gibi yer adlarını kalıp olarak ezberle.
+# о = hakkında
+Я ду́маю **о** тебе́ (seni düşünüyorum), кни́га **о** му́зыке (müzik hakkında kitap). Ünlüden önce **об**: об А́нне.
+! Küçük bir grup eril isim vurgulu -у́ alır: в саду́ (bahçede), в лесу́ (ormanda), на полу́ (yerde), в шкафу́ (dolapta).
+N
+стол|m|стол;стола́;столу́;стол;столо́м;столе́|masa
+кни́га|f|кни́га;кни́ги;кни́ге;кни́гу;кни́гой;кни́ге|kitap
+окно́|n|окно́;окна́;окну́;окно́;окно́м;окне́|pencere
+Росси́я|f|Росси́я;Росси́и;Росси́и;Росси́ю;Росси́ей;Росси́и|Rusya
+W
+вокза́л|tren garı|m
+аэропо́рт|havaalanı|m
+по́чта|postane|f
+больни́ца|hastane|f
+библиоте́ка|kütüphane|f
+пло́щадь|meydan|f
+лес|orman|m
+дере́вня|köy|f
+эта́ж|kat|m
+уро́к|ders|m
+заво́д|fabrika|m
+о́фис|ofis|m
+о́стров|ada|m
+река́|nehir|f
+гора́|dağ|f
+бе́рег|kıyı|m
+мост|köprü|m
+находи́ться|bulunmak (yer)|v
+мечта́ть|hayal kurmak|v
+расска́зывать|anlatmak|v
+спра́ва|sağda|x
+сле́ва|solda|x
+напро́тив|karşısında|x
+далеко́|uzakta|x
+бли́зко|yakında, yakın|x
+S
+Я живу́ в Бу́рсе.|Bursa'da yaşıyorum.
+Кни́га лежи́т на столе́.|Kitap masada duruyor.
+Мой брат рабо́тает в больни́це.|Erkek kardeşim hastanede çalışıyor.
+Где нахо́дится вокза́л?|Gar nerede bulunuyor?
+Мы говори́м о пого́де.|Hava hakkında konuşuyoruz.
+Де́ти игра́ют в саду́.|Çocuklar bahçede oynuyor.
+Она́ у́чится в Росси́и.|O Rusya'da okuyor. (kadın)
+О чём ты ду́маешь?|Ne düşünüyorsun?
+Библиоте́ка на второ́м этаже́.|Kütüphane ikinci katta.
+F
+Я учу́сь в ___.|*университе́те / университе́т / университе́та|Üniversitede okuyorum.|Где? → -е.
+Мы живём в ___.|*Ту́рции / Ту́рцие / Ту́рцию|Türkiye'de yaşıyoruz.|-ия → -ии.
+Она́ сейча́с ___ рабо́те.|*на / в / о|O şu an işte. (kadın)|"İşte" kalıbı: на рабо́те.
+Кни́га ___ столе́.|*на / в / об|Kitap masanın üstünde.|Üstünde: на.
+Я ду́маю ___ А́нне.|*об / о / на|Anna'yı düşünüyorum.|Ünlüyle başlayan kelimeden önce об.
+Де́ти гуля́ют в ___.|*лесу́ / ле́се / лес|Çocuklar ormanda geziyor.|лес vurgulu -у́ alır: в лесу́.
+Фильм о ___.|*любви́ / любо́вь / любо́вью|Aşk hakkında bir film.|любо́вь → о любви́.
+Ма́ма в ___.|*магази́не / магази́н / магази́ну|Anne mağazada.|Где? → в магази́не.
+D Neredesin?
+A: Приве́т! Ты где?|Selam! Neredesin?
+B: ?Я в библиоте́ке. // Я в библиоте́ку. // Я библиоте́ка.|Kütüphanedeyim.
+A: А где она́ нахо́дится?|Peki o nerede?
+B: ?На у́лице Пу́шкина, сле́ва. // На рабо́те, сего́дня. // О библиоте́ке.|Puşkin Caddesi'nde, solda.
+R Мой го́род
+Я живу́ в Бу́рсе. Э́то большо́й го́род в Ту́рции. В це́нтре го́рода нахо́дится ста́рая мече́ть. На горе́ зимо́й лежи́т снег. Я учу́сь в университе́те, а мой брат рабо́тает на заво́де. Ве́чером мы гуля́ем в па́рке и говори́м о жи́зни. Я люблю́ мой го́род, но мечта́ю об о́строве в мо́ре.
+> Bursa'da yaşıyorum. Türkiye'de büyük bir şehirdir. Şehrin merkezinde eski bir cami bulunur. Kışın dağda kar olur. Ben üniversitede okuyorum, erkek kardeşim ise fabrikada çalışıyor. Akşam parkta gezer ve hayat hakkında konuşuruz. Şehrimi seviyorum ama denizde bir ada hayal ediyorum.
+Q Şehrin merkezinde ne var?|Eski bir cami|Bir fabrika|Büyük bir park
+Q Erkek kardeşi nerede çalışıyor?|Fabrikada|Üniversitede|Hastanede
+Q Anlatıcı ne hayal ediyor?|Denizde bir ada|Dağda bir ev|Yeni bir iş
+
+@a2u2|Belirtme hali|Вини́тельный паде́ж: -i ve "-e doğru"
+L
+# Doğrudan nesne = -i hali
+"Kitab**ı** okuyorum" → Я чита́ю кни́г**у**. En belirgin değişiklik dişilde: а → у, я → ю.
+| Cinsiyet | Yalın | Belirtme |
+| Dişil | кни́га, неде́ля | кни́гу, неде́лю |
+| Eril cansız | дом | дом (aynı) |
+| Eril **canlı** | брат, учи́тель | бра́та, учи́теля |
+| Nötr | окно́ | окно́ (aynı) |
+! Canlı eril isimler -а/-я alır. Rusça "adamı gördüm" ile "masayı gördüm" arasında ayrım yapar: Ви́жу бра́та, ama Ви́жу стол.
+! Türkçede belirsiz nesne eksizdir: "kitap okuyorum / kitabı okuyorum". Rusçada ikisi de кни́гу. Belirsiz olsa da ek gelir.
+# Nereye? = в / на + belirtme
+Где? → bulunma, **Куда́?** → belirtme. Türkçedeki -de / -e farkını Rusça aynı edatla, farklı ekle kurar.
+| -de (Где?) | -e (Куда́?) |
+| в шко́ле | в шко́лу |
+| на рабо́те | на рабо́ту |
+| в Москве́ | в Москву́ |
+# Zamirler
+меня́, тебя́, его́, её, нас, вас, их: beni, seni, onu, onu, bizi, sizi, onları.
+N
+сестра́|f|сестра́;сестры́;сестре́;сестру́;сестро́й;сестре́|kız kardeş
+брат|m|брат;бра́та;бра́ту;бра́та;бра́том;бра́те|erkek kardeş
+студе́нт|m|студе́нт;студе́нта;студе́нту;студе́нта;студе́нтом;студе́нте|öğrenci
+неде́ля|f|неде́ля;неде́ли;неде́ле;неде́лю;неде́лей;неде́ле|hafta
+W
+меня́|beni|x
+тебя́|seni|x
+нас|bizi|x
+вас|sizi|x
+куда́|nereye|x
+домо́й|eve|x
+сюда́|buraya|x
+туда́|oraya|x
+ждать|beklemek|v
+иска́ть|aramak|v
+находи́ть|bulmak|v
+покупа́ть|satın almak (süreç)|v
+встреча́ть|karşılamak|v
+приглаша́ть|davet etmek|v
+брать|almak|v
+забыва́ть|unutmak|v
+мя́со|et|n
+карто́шка|patates|f
+ку́рица|tavuk|f
+ры́ба|balık|f
+ма́сло|tereyağı, yağ|n
+яйцо́|yumurta|n
+фру́кты|meyveler|p
+сосе́д|komşu|m
+пода́рок|hediye|m
+S
+Я жду сестру́.|Kız kardeşimi bekliyorum.
+Ты ви́дишь моего́ бра́та?|Erkek kardeşimi görüyor musun?
+Мы идём в шко́лу.|Okula gidiyoruz.
+Она́ покупа́ет ры́бу и мя́со.|O balık ve et alıyor. (kadın)
+Я люблю́ тебя́.|Seni seviyorum.
+Куда́ вы идёте?|Nereye gidiyorsunuz?
+Он и́щет рабо́ту.|O iş arıyor.
+Я иду́ домо́й.|Eve gidiyorum.
+Они́ приглаша́ют нас в теа́тр.|Bizi tiyatroya davet ediyorlar.
+F
+Я чита́ю ___.|*газе́ту / газе́та / газе́те|Gazete okuyorum.|Nesne, dişil: а → у.
+Мы ждём ___.|*врача́ / врач / врачу́|Doktoru bekliyoruz.|Canlı eril: -а.
+Я ви́жу ___.|*дом / до́ма / до́му|Evi görüyorum.|Cansız eril değişmez.
+Ле́том мы е́дем в ___.|*Москву́ / Москве́ / Москва́|Yazın Moskova'ya gidiyoruz.|Куда́? → belirtme.
+Мы живём в ___.|*Москве́ / Москву́ / Москва́|Moskova'da yaşıyoruz.|Где? → bulunma.
+Ты понима́ешь ___? (beni)|*меня́ / мне / я|Beni anlıyor musun?|-i hali: меня́.
+Она́ лю́бит ___.|*Ива́на / Ива́н / Ива́ну|O İvan'ı seviyor. (kadın)|Canlı eril: Ива́на.
+Я иду́ на ___.|*рабо́ту / рабо́те / рабо́та|İşe gidiyorum.|Nereye? → belirtme.
+D Pazarda
+A: Что ты хо́чешь купи́ть?|Ne satın almak istiyorsun?
+B: ?Ры́бу, карто́шку и ма́сло. // Ры́ба, карто́шка и ма́сло. // Ры́бе и карто́шке.|Balık, patates ve tereyağı.
+A: А кого́ ты и́щешь?|Peki kimi arıyorsun?
+B: ?Я ищу́ бра́та. // Я ищу́ брат. // Я ищу́ су́мку.|Erkek kardeşimi arıyorum.
+A: Вот он! Идём домо́й?|İşte o! Eve gidiyor muyuz?
+B: ?Да, идём домо́й. // Да, идём до́ма. // Да, мы в шко́ле.|Evet, eve gidelim.
+R Суббо́та
+В суббо́ту у́тром я иду́ на ры́нок. Я покупа́ю мя́со, карто́шку и фру́кты. На ры́нке я ча́сто ви́жу сосе́да. Он всегда́ покупа́ет ры́бу. Пото́м я иду́ домо́й и гото́влю обе́д. Днём я приглаша́ю сестру́ и её му́жа. Мы обе́даем, пьём чай и слу́шаем му́зыку. Ве́чером мы идём в теа́тр.
+> Cumartesi sabahı pazara giderim. Et, patates ve meyve alırım. Pazarda sık sık komşumu görürüm. O hep balık alır. Sonra eve gider ve öğle yemeği hazırlarım. Öğlen kız kardeşimi ve kocasını davet ederim. Yemek yer, çay içer ve müzik dinleriz. Akşam tiyatroya gideriz.
+Q Komşu pazardan hep ne alıyor?|Balık|Et|Meyve
+Q Anlatıcı kimi davet ediyor?|Kız kardeşini ve kocasını|Komşusunu|Erkek kardeşini
+Q Akşam nereye gidiyorlar?|Tiyatroya|Pazara|Restorana
+
+@a2u3|Tamlayan hali I|Роди́тельный паде́ж: -in ve "yok"
+L
+# -in hali: ama sıra ters
+Türkçe: Anna'**nın** kitabı. Rusça: кни́га А́нн**ы**, yani "kitabı Anna'nın". Sahip olan sona geçer ve eki **yalnızca sahip** alır.
+| Cinsiyet | Yalın | Tamlayan |
+| Eril | студе́нт, учи́тель | студе́нта, учи́теля |
+| Nötr | окно́, мо́ре | окна́, мо́ря |
+| Dişil | сестра́, неде́ля | сестры́, неде́ли |
+! Türkçe "kitab**ı**"daki tamlanan ekini Rusçaya taşıma. кни́га hiç değişmez.
+# нет + tamlayan
+Türkçede "Vaktim yok" derken vakit yalındır. Rusça нет, ismi tamlayan haline sokar: У меня́ нет вре́мен**и**. У неё нет бра́т**а**.
+Geçmişte не́ было, gelecekte не бу́дет: Вчера́ не́ было дождя́.
+# Miktar da tamlayan ister
+стака́н воды́ (bir bardak su), буты́лка молока́, мно́го рабо́ты, немно́го са́хара, килогра́мм мя́са.
+! Türkçede "bir bardak su" derken su eksizdir. Rusçada "bir bardak su**yun**" gibi düşün.
+N
+вода́|f|вода́;воды́;воде́;во́ду;водо́й;воде́|su
+молоко́|n|молоко́;молока́;молоку́;молоко́;молоко́м;молоке́|süt
+учи́тель|m|учи́тель;учи́теля;учи́телю;учи́теля;учи́телем;учи́теле|öğretmen
+вре́мя|n|вре́мя;вре́мени;вре́мени;вре́мя;вре́менем;вре́мени|zaman
+W
+стака́н|bardak|m
+буты́лка|şişe|f
+килогра́мм|kilogram|m
+мно́го|çok (miktar)|x
+ма́ло|az|x
+кусо́к|parça, dilim|m
+па́чка|paket|f
+биле́т|bilet|m
+ме́сто|yer|n
+вопро́с|soru|m
+отве́т|cevap|m
+пробле́ма|sorun|f
+по́мощь|yardım|f
+нача́ло|başlangıç|n
+коне́ц|son|m
+цвето́к|çiçek|m
+день рожде́ния|doğum günü|m
+столи́ца|başkent|f
+исто́рия|tarih, hikâye|f
+у́жин|akşam yemeği|m
+обе́д|öğle yemeği|m
+за́втрак|kahvaltı|m
+рис|pirinç, pilav|m
+сли́вки|krema|p
+S
+Э́то кни́га А́нны.|Bu Anna'nın kitabı.
+У меня́ нет вре́мени.|Vaktim yok.
+Да́йте, пожа́луйста, стака́н воды́.|Bir bardak su verin, lütfen.
+Москва́ — столи́ца Росси́и.|Moskova Rusya'nın başkentidir.
+У неё нет бра́та.|Onun erkek kardeşi yok. (kadın)
+Когда́ у тебя́ день рожде́ния?|Doğum günün ne zaman?
+Сего́дня мно́го рабо́ты.|Bugün çok iş var.
+Вчера́ не́ было дождя́.|Dün yağmur yoktu.
+Вот маши́на моего́ бра́та.|İşte erkek kardeşimin arabası.
+F
+Э́то дом ___.|*сестры́ / сестра́ / сестре́|Bu kız kardeşin evi.|Sahip tamlayan halinde: сестры́.
+У меня́ нет ___.|*маши́ны / маши́на / маши́ну|Arabam yok.|нет + tamlayan.
+Центр ___.|*го́рода / го́род / го́роду|Şehrin merkezi.|"Şehrin": го́рода.
+Да́йте буты́лку ___.|*молока́ / молоко́ / молоку́|Bir şişe süt verin.|Miktar + tamlayan.
+У нас нет ___.|*вре́мени / вре́мя / вре́менем|Vaktimiz yok.|вре́мя düzensizdir: вре́мени.
+Вчера́ ___ уро́ка.|*не́ было / не был / нет|Dün ders yoktu.|"Yoktu" = не́ было.
+Э́то кварти́ра ___.|*Ива́на / Ива́н / Ива́ну|Bu İvan'ın dairesi.|Eril: -а.
+Здесь ма́ло ___.|*ме́ста / ме́сто / ме́сту|Burada yer az.|ма́ло + tamlayan.
+D Doğum günü
+A: Чей э́то пода́рок?|Bu kimin hediyesi?
+B: ?Э́то пода́рок А́нны. // Э́то пода́рок А́нна. // Э́то А́нны пода́рку.|Bu Anna'nın hediyesi.
+A: У неё сего́дня день рожде́ния?|Bugün onun doğum günü mü?
+B: ?Да, но у меня́ нет цветка́. // Да, но у меня́ нет цвето́к. // Нет, я А́нна.|Evet, ama çiçeğim yok.
+A: Не пробле́ма, вот магази́н.|Sorun değil, işte mağaza.
+B: ?Отли́чно, спаси́бо! // Споко́йной но́чи! // Не́ было дождя́.|Harika, teşekkürler!
+R Но́вая кварти́ра
+Э́то но́вая кварти́ра мое́й сестры́. Она́ нахо́дится в це́нтре го́рода. Кварти́ра хоро́шая, но пока́ пуста́я: нет стола́, нет шка́фа и нет холоди́льника. Зато́ есть балко́н и краси́вый вид. Сего́дня день рожде́ния сестры́. У меня́ нет больши́х де́нег, поэ́тому мой пода́рок — ла́мпа. Мы сиди́м на полу́ и пьём ко́фе без са́хара.
+> Bu kız kardeşimin yeni dairesi. Şehrin merkezinde. Daire güzel ama şimdilik boş: masa yok, dolap yok, buzdolabı yok. Buna karşılık balkonu ve güzel bir manzarası var. Bugün kız kardeşimin doğum günü. Çok param yok, bu yüzden hediyem bir lamba. Yerde oturuyor ve şekersiz kahve içiyoruz.
+Q Dairede ne var?|Balkon|Masa|Buzdolabı
+Q Hediye ne?|Lamba|Çiçek|Kitap
+Q Neden yerde oturuyorlar?|Daire henüz boş|Hava çok sıcak|Masa çok küçük
+
+@a2u4|Tamlayan hali II|-den, -siz, -e kadar: tamlayan isteyen edatlar
+L
+# Türkçedeki -den burada
+Rusçada ayrı bir "çıkma hali" yoktur. "-den" anlamını **edat + tamlayan** kurar.
+| Edat | Anlam | Örnek |
+| из | -den (içinden) | из шко́лы |
+| с (со) | -den (üstünden, etkinlikten) | с рабо́ты, со стола́ |
+| от | -den (kişiden) | от врача́ |
+| до | -e kadar | до суббо́ты |
+| без | -siz | без са́хара |
+| для | için | для ма́мы |
+| у | -in yanında, -de | у окна́, у врача́ |
+| о́коло | yakınında, yaklaşık | о́коло до́ма |
+| по́сле | -den sonra | по́сле уро́ка |
+! Simetri kuralı: в'nin tersi **из**, на'nın tersi **с**, у / к'nin tersi **от**. в шко́ле → из шко́лы, на рабо́те → с рабо́ты.
+# Çoğul tamlayan
+Sayılar (5+), мно́го ve нет ile çok gerekir.
+| Yalın çoğul | Tamlayan çoğul | Kural |
+| столы́ | столо́в | sert ünsüz + ов |
+| музе́и | музе́ев | й → ев |
+| кни́ги | книг | а düşer, ek yok |
+| слова́ | слов | о düşer, ek yok |
+| две́ри | двере́й | ь → ей |
+| друзья́ | друзе́й | ezber |
+| лю́ди | люде́й | ezber |
+W
+из|-den (içinden)|x
+от|-den (kişiden)|x
+до|-e kadar|x
+без|-siz, olmadan|x
+для|için|x
+о́коло|yakınında, yaklaşık|x
+по́сле|-den sonra|x
+отку́да|nereden|x
+лимона́д|limonata|m
+рюкза́к|sırt çantası|m
+посте́ль|yatak (serili)|f
+мину́та|dakika|f
+секу́нда|saniye|f
+полчаса́|yarım saat|x
+не́сколько|birkaç|x
+челове́к де́сять|on kadar kişi|x
+ра́дио|radyo|n
+бума́га|kâğıt|f
+ко́нчиться|bitmek|v
+письмо́|mektup|n
+конфе́та|şekerleme|f
+пе́рец|biber|m
+экза́мен|sınav|m
+вход|giriş|m
+возвраща́ться|geri dönmek|v
+S
+Отку́да вы?|Siz neredensiniz?
+Я иду́ из магази́на.|Mağazadan geliyorum.
+Ко́фе без са́хара, пожа́луйста.|Şekersiz kahve, lütfen.
+Э́то пода́рок для ма́мы.|Bu anne için bir hediye.
+По́сле уро́ка мы идём в кафе́.|Dersten sonra kafeye gidiyoruz.
+Я рабо́таю с понеде́льника до пя́тницы.|Pazartesiden cumaya kadar çalışıyorum.
+У меня́ мно́го друзе́й.|Çok arkadaşım var.
+Здесь пять книг.|Burada beş kitap var.
+Она́ сиди́т у окна́.|O pencerenin yanında oturuyor. (kadın)
+F
+Он идёт ___ шко́лы.|*из / с / от|O okuldan geliyor.|в шко́ле → из шко́лы.
+Она́ идёт ___ рабо́ты.|*с / из / от|O işten geliyor. (kadın)|на рабо́те → с рабо́ты.
+Э́то письмо́ ___ бра́та.|*от / из / с|Bu mektup erkek kardeşimden.|Kişiden: от.
+Чай без ___.|*са́хара / са́хар / са́харом|Şekersiz çay.|без + tamlayan.
+Здесь мно́го ___.|*книг / кни́ги / кни́гов|Burada çok kitap var.|Dişil çoğul tamlayan: ek düşer.
+У меня́ нет ___.|*вопро́сов / вопро́сы / вопро́с|Sorularım yok.|Sert ünsüz + -ов.
+Там пять ___.|*челове́к / люде́й / лю́ди|Orada beş kişi var.|Sayıyla özel biçim: пять челове́к.
+Я рабо́таю до ___.|*ве́чера / ве́чер / ве́чером|Akşama kadar çalışıyorum.|до + tamlayan.
+Э́то пода́рок для ___.|*отца́ / оте́ц / отцу́|Bu baba için bir hediye.|для + tamlayan; оте́ц'teki е düşer.
+D Kafede
+A: Что вы хоти́те?|Ne istersiniz?
+B: ?Чай без са́хара, пожа́луйста. // Чай без са́хар, пожа́луйста. // Чай для са́хара.|Şekersiz çay, lütfen.
+A: А для ва́шей подру́ги?|Peki arkadaşınız için?
+B: ?Стака́н воды́. // Стака́н вода́. // Стака́ну воды́.|Bir bardak su.
+A: Отку́да вы?|Nerelisiniz?
+B: ?Мы из Ту́рции. // Мы в Ту́рции. // Мы от Ту́рции.|Türkiye'deniz.
+R По́сле экза́мена
+Сего́дня у нас был экза́мен. Мы сиде́ли в университе́те с девяти́ до двена́дцати. Бы́ло мно́го вопро́сов, и у меня́ не́ было вре́мени на после́дний вопро́с. По́сле экза́мена мы пошли́ в кафе́ о́коло па́рка. Там бы́ло мно́го люде́й, но мы нашли́ ме́сто у окна́. Я пила́ чай без са́хара. Ве́чером я получи́ла письмо́ от преподава́теля: «Отли́чно!»
+> Bugün sınavımız vardı. Saat dokuzdan on ikiye kadar üniversitede oturduk. Çok soru vardı ve son soruya vaktim yetmedi. Sınavdan sonra parkın yakınındaki kafeye gittik. Orada çok insan vardı ama pencerenin yanında yer bulduk. Ben şekersiz çay içtim. Akşam hocadan bir mektup aldım: "Mükemmel!"
+Q Sınav saat kaçta bitti?|On ikide|Dokuzda|İkide
+Q Kafe nerede?|Parkın yakınında|Üniversitede|Garın yanında
+Q Akşam ne oldu?|Hocadan iyi haber geldi|Yeni bir sınav oldu|Arkadaşı aradı
+
+@a2u5|Yönelme hali|Да́тельный паде́ж: -e / -a (kime?)
+L
+# Kime? = Кому́?
+"Anneye telefon ediyorum" → Я звоню́ ма́м**е**. Türkçedeki -e'nin **kişiye** yönelen kısmı.
+| Cinsiyet | Yalın | Yönelme |
+| Eril, nötr | брат, учи́тель | бра́ту, учи́телю |
+| Dişil | ма́ма, Росси́я | ма́ме, Росси́и |
+| Çoğul | друзья́ | друзья́м |
+Zamirler: мне, тебе́, ему́, ей, нам, вам, им.
+! Yer için -e kullanma! "Okula gidiyorum" belirtme ister (в шко́лу). Yönelme hali kişiye ve к edatına aittir: "doktora gidiyorum" = к врачу́.
+# "Bana hoş geliyor": нра́виться
+Türkçedeki "hoşuma gidiyor" tam karşılığı: Мне нра́вится э́тот фильм. Beğenilen şey öznedir, beğenen kişi -e halindedir.
+| Tekil | Мне нра́вится кни́га. |
+| Çoğul | Мне нра́вятся кни́ги. |
+# "Bana soğuk", "bana gerek"
+Мне хо́лодно (üşüyorum), мне ну́жно рабо́тать (çalışmam gerek), мне два́дцать лет, мне ску́чно (canım sıkılıyor).
+# по + yönelme
+по телефо́ну (telefonla), по у́лице (cadde boyunca), по понеде́льникам (pazartesileri).
+N
+ма́ма|f|ма́ма;ма́мы;ма́ме;ма́му;ма́мой;ма́ме|anne
+друг|m|друг;дру́га;дру́гу;дру́га;дру́гом;дру́ге|arkadaş
+врач|m|врач;врача́;врачу́;врача́;врачо́м;враче́|doktor
+W
+мне|bana|x
+тебе́|sana|x
+ему́|ona (erkek)|x
+ей|ona (kadın)|x
+нам|bize|x
+вам|size|x
+им|onlara|x
+нра́виться|hoşa gitmek|v
+дава́ть|vermek|v
+дари́ть|hediye etmek|v
+помога́ть|yardım etmek|v
+сове́товать|tavsiye etmek|v
+отвеча́ть|cevap vermek|v
+пока́зывать|göstermek|v
+ну́жно|gerek, lazım|x
+интере́сно|ilginç|x
+ску́чно|sıkıcı|x
+тру́дно|zor|x
+легко́|kolay|x
+к|-e doğru (kişiye)|x
+сове́т|tavsiye|m
+ме́бель|mobilya|f
+откры́тка|kartpostal|f
+ску́ка|can sıkıntısı|f
+S
+Мне нра́вится э́тот го́род.|Bu şehir hoşuma gidiyor.
+Я звоню́ ма́ме.|Anneme telefon ediyorum.
+Тебе́ хо́лодно?|Üşüyor musun?
+Мне ну́жно рабо́тать.|Çalışmam gerek.
+Он помога́ет дру́гу.|O arkadaşına yardım ediyor.
+Я иду́ к врачу́.|Doktora gidiyorum.
+Ей нра́вятся ру́сские пе́сни.|Rus şarkıları onun hoşuna gidiyor. (kadın)
+Мы говори́м по телефо́ну.|Telefonda konuşuyoruz.
+Что вы мне сове́туете?|Bana ne tavsiye edersiniz?
+F
+Я пишу́ письмо́ ___.|*бра́ту / бра́та / брат|Erkek kardeşime mektup yazıyorum.|Kime? → -у.
+___ нра́вится ко́фе.|*Мне / Я / Меня́|Kahve hoşuma gidiyor.|"Hoşuma": мне.
+Мне ___ э́ти фи́льмы.|*нра́вятся / нра́вится / нра́влюсь|Bu filmler hoşuma gidiyor.|Özne фи́льмы çoğul.
+Я иду́ ___ врачу́.|*к / в / на|Doktora gidiyorum.|Kişiye gitmek: к + yönelme.
+Помоги́те ___!|*мне / меня́ / я|Bana yardım edin!|помога́ть "kime?" ister.
+Мы гуля́ем ___ го́роду.|*по / в / на|Şehirde geziyoruz.|Yüzey boyunca dolaşmak: по.
+Я дарю́ ___ цветы́.|*ма́ме / ма́му / ма́мы|Anneme çiçek hediye ediyorum.|Kime? → ма́ме.
+___ ску́чно.|*Ему́ / Он / Его́|Onun canı sıkılıyor. (erkek)|Hisler yönelme ile: ему́.
+Ей ___ отдыха́ть.|*ну́жно / нра́вятся / хо́чет|Onun dinlenmesi gerek. (kadın)|ей ну́жно + mastar.
+D Hediye
+A: Что ты да́ришь дру́гу?|Arkadaşına ne hediye ediyorsun?
+B: ?Кни́гу. Ему́ нра́вится исто́рия. // Кни́га. Он нра́вится исто́рия. // Кни́ге. Его́ нра́вится исто́рия.|Kitap. Tarih hoşuna gidiyor.
+A: А что ты сове́туешь мне?|Peki bana ne tavsiye edersin?
+B: ?Подари́ ему́ биле́т на конце́рт. // Подари́ его́ биле́т. // Мне хо́лодно.|Ona konser bileti hediye et.
+R Письмо́ подру́ге
+Дорога́я Ли́за! Я пишу́ тебе́ из Каза́ни. Мне о́чень нра́вится э́тот го́род. Днём я гуля́ю по це́нтру, а ве́чером звоню́ ма́ме и расска́зываю ей о Росси́и. Снача́ла мне бы́ло тру́дно, но мой сосе́д помога́ет мне. Он сове́тует мне смотре́ть ру́сские фи́льмы. За́втра мы идём к его́ ба́бушке. Мне ну́жно купи́ть ей цветы́. Жду отве́та! Твоя́ Се́лин.
+> Sevgili Liza! Sana Kazan'dan yazıyorum. Bu şehir çok hoşuma gidiyor. Gündüz merkezde geziyor, akşam anneme telefon edip ona Rusya'yı anlatıyorum. Başta zorlandım ama komşum bana yardım ediyor. Bana Rus filmleri izlememi tavsiye ediyor. Yarın onun büyükannesine gidiyoruz. Ona çiçek almam gerek. Cevabını bekliyorum! Senin Selin.
+Q Selin akşamları kime telefon ediyor?|Annesine|Liza'ya|Komşusuna
+Q Komşu ne tavsiye ediyor?|Rus filmleri izlemeyi|Merkezde gezmeyi|Mektup yazmayı
+Q Çiçekler kime?|Komşunun büyükannesine|Annesine|Liza'ya
+
+@a2u6|Araç hali|Твори́тельный паде́ж: ile, -yle
+L
+# "ile" iki iş yapar, Rusça ayırır
+Türkçe "kalemle" (araç) ve "Anna'yla" (birliktelik) için aynı eki kullanır. Rusçada araçta edat **yok**, birliktelikte **с** var.
+| Türkçe | Rusça |
+| kalemle yazıyorum | Я пишу́ ру́чкой |
+| Anna'yla konuşuyorum | Я говорю́ с А́нной |
+! "Kalemle"ye с eklersen kalem sana eşlik ediyor olur. Hem komik hem yanlış.
+# Ekler
+| Cinsiyet | Yalın | Araç |
+| Eril, nötr | брат, учи́тель, окно́ | бра́том, учи́телем, окно́м |
+| Dişil | сестра́, неде́ля, дверь | сестро́й, неде́лей, две́рью |
+| Çoğul | друзья́ | друзья́ми |
+Zamirler: (со) мной, тобо́й, (с) ним, (с) ней, на́ми, ва́ми, (с) ни́ми.
+# Meslekler: "... olarak çalışmak"
+Я рабо́таю врачо́м. Я хочу́ быть учи́телем. Он был студе́нтом. "Olarak" yerine araç hali.
+# Konum edatları
+| над | üstünde (havada) |
+| под | altında |
+| пе́ред | önünde |
+| за | arkasında |
+| ме́жду | arasında |
+| ря́дом с | yanında |
+N
+сын|m|сын;сы́на;сы́ну;сы́на;сы́ном;сы́не|oğul
+ру́чка|f|ру́чка;ру́чки;ру́чке;ру́чку;ру́чкой;ру́чке|kalem
+дверь|f|дверь;две́ри;две́ри;дверь;две́рью;две́ри|kapı
+го́род|m|го́род;го́рода;го́роду;го́род;го́родом;го́роде|şehir
+W
+с|ile (birlikte)|x
+со мной|benimle|x
+с тобо́й|seninle|x
+над|üstünde (havada)|x
+под|altında|x
+пе́ред|önünde|x
+за|arkasında|x
+ме́жду|arasında|x
+ря́дом|yanında|x
+каранда́ш|kurşun kalem|m
+ло́жка|kaşık|f
+ви́лка|çatal|f
+стать|olmak (dönüşmek)|v
+интересова́ться|ilgilenmek|v
+по́льзоваться|kullanmak|v
+знако́миться|tanışmak|v
+рисова́ть|resim çizmek|v
+худо́жник|ressam|m
+писа́тель|yazar|m
+учёный|bilim insanı|m
+журнали́ст|gazeteci|m
+по́вар|aşçı|m
+нау́ка|bilim|f
+бу́дущее|gelecek|n
+S
+Я говорю́ с дру́гом.|Arkadaşımla konuşuyorum.
+Она́ пи́шет ру́чкой.|O kalemle yazıyor. (kadın)
+Я хочу́ стать учёным.|Bilim insanı olmak istiyorum.
+Чай с молоко́м, пожа́луйста.|Sütlü çay, lütfen.
+Пойдём со мной!|Benimle gel!
+Ко́шка сиди́т под столо́м.|Kedi masanın altında oturuyor.
+Мой оте́ц рабо́тает инжене́ром.|Babam mühendis olarak çalışıyor.
+Чем вы интересу́етесь?|Neyle ilgileniyorsunuz?
+Апте́ка ря́дом с по́чтой.|Eczane postanenin yanında.
+F
+Я ем суп ___.|*ло́жкой / с ло́жкой / ло́жка|Çorbayı kaşıkla yiyorum.|Araç: edat yok.
+Я живу́ ___.|*с сестро́й / сестро́й / с сестра́|Kız kardeşimle yaşıyorum.|Birliktelik: с + araç hali.
+Он рабо́тает ___.|*врачо́м / врач / врача́|O doktor olarak çalışıyor.|Meslek: araç hali.
+Она́ хо́чет стать ___.|*журнали́сткой / журнали́стка / журнали́стку|O gazeteci olmak istiyor. (kadın)|стать + araç hali.
+Маши́на стои́т ___ до́мом.|*пе́ред / в / у|Araba evin önünde duruyor.|пе́ред + araç hali.
+Я интересу́юсь ___.|*му́зыкой / му́зыку / му́зыка|Müzikle ilgileniyorum.|Türkçedeki gibi: "müzikle".
+Ко́фе ___ молоко́м.|*с / без / из|Sütlü kahve.|-lü = с + araç; без olsaydı молока́ olurdu.
+Дава́й пойдём с ___! (onunla, kadın)|*ней / неё / ей|Haydi onunla gidelim!|с ней.
+Ме́жду ___ и окно́м стои́т стол.|*две́рью / дверь / две́ри|Kapı ile pencere arasında masa duruyor.|ме́жду + araç hali.
+D Gelecek planı
+A: Чем ты интересу́ешься?|Neyle ilgileniyorsun?
+B: ?Нау́кой и му́зыкой. // Нау́ка и му́зыка. // С нау́кой.|Bilimle ve müzikle.
+A: А кем ты хо́чешь стать?|Peki ne olmak istiyorsun?
+B: ?Учёным. // Учёный. // С учёным.|Bilim insanı.
+A: С кем ты живёшь?|Kiminle yaşıyorsun?
+B: ?С подру́гой. // Подру́гой. // К подру́ге.|Arkadaşımla.
+R Кем стать?
+Мой де́душка был по́варом, а оте́ц рабо́тает инжене́ром. В де́тстве я хоте́л стать худо́жником и всегда́ рисова́л карандашо́м. Пото́м я на́чал интересова́ться нау́кой. Тепе́рь я учу́сь на физи́ческом факульте́те вме́сте с мои́м дру́гом Анто́ном. По́сле заня́тий мы сиди́м в кафе́ ря́дом с университе́том, пьём чай с лимо́ном и говори́м о бу́дущем.
+> Dedem aşçıydı, babam ise mühendis olarak çalışıyor. Çocukken ressam olmak istiyordum ve hep kurşun kalemle çizerdim. Sonra bilimle ilgilenmeye başladım. Şimdi arkadaşım Anton'la birlikte fizik fakültesinde okuyorum. Derslerden sonra üniversitenin yanındaki kafede oturur, limonlu çay içer ve gelecek hakkında konuşuruz.
+Q Dedesinin mesleği neydi?|Aşçı|Mühendis|Ressam
+Q Çocukken neyle çizerdi?|Kurşun kalemle|Tükenmez kalemle|Boyayla
+Q Nasıl çay içiyorlar?|Limonlu|Sütlü|Şekersiz
+
+@a2u7|Gitmek mi, gitmek mi?|идти́ / ходи́ть ve е́хать / е́здить
+L
+# Türkçedeki tek "gitmek", Rusçada dört fiil
+İki soru sor: **Yürüyerek mi, araçla mı?** ve **Şu an tek yöne mi, yoksa düzenli / gidiş-dönüş mü?**
+| | Şu an, tek yön | Düzenli, gidiş-dönüş |
+| Yürüyerek | идти́ | ходи́ть |
+| Araçla | е́хать | е́здить |
+Türkçe bu farkı **zaman ekiyle** yapar: "gid**iyor**um" (şu an) → иду́; "gid**er**im" (her gün) → хожу́. Yani farkı zaten hissediyorsun, Rusça yalnızca fiil değiştirerek gösteriyor.
+| Şimdi okula gidiyorum. | Сейча́с я иду́ в шко́лу. |
+| Her gün okula giderim. | Ка́ждый день я хожу́ в шко́лу. |
+| Moskova'ya gidiyorum (yoldayım). | Я е́ду в Москву́. |
+| Sık sık Moskova'ya giderim. | Я ча́сто е́зжу в Москву́. |
+# Geçmişte: gittim ve döndüm
+Вчера́ я **ходи́ла** в теа́тр = tiyatroya gittim (ve döndüm). Geçmişte tamamlanmış gidiş-dönüş için çok yönlü fiil.
+# Neyle?
+на + bulunma: на авто́бусе, на метро́, на по́езде, на маши́не. Ama yürüyerek: пешко́м.
+! Şehir içinde küçük mesafelerde bile taşıt varsa е́хать: Я е́ду на авто́бусе. Ama tren, otobüs gibi taşıtın kendisi için идти́ denir: Авто́бус идёт.
+V
+е́хать|araçla gitmek (şu an)|е́ду е́дешь е́дет е́дем е́дете е́дут
+ходи́ть|yürüyerek gitmek (düzenli)|хожу́ хо́дишь хо́дит хо́дим хо́дите хо́дят
+е́здить|araçla gitmek (düzenli)|е́зжу е́здишь е́здит е́здим е́здите е́здят
+W
+е́хать|araçla gitmek (şu an)|v
+ходи́ть|yürüyerek gitmek (düzenli)|v
+е́здить|araçla gitmek (düzenli)|v
+лете́ть|uçmak (şu an)|v
+авто́бус|otobüs|m
+трамва́й|tramvay|m
+такси́|taksi|n
+самолёт|uçak|m
+велосипе́д|bisiklet|m
+пешко́м|yürüyerek|x
+остано́вка|durak|f
+ста́нция|istasyon|f
+переса́дка|aktarma|f
+доро́га|yol|f
+пря́мо|düz, doğruca|x
+напра́во|sağa|x
+нале́во|sola|x
+ка́ждый день|her gün|x
+раз|kez, kere|m
+пое́здка|yolculuk, gezi|f
+опа́здывать|geç kalmak|v
+выходи́ть|çıkmak, inmek|v
+про́бка|trafik sıkışıklığı|f
+перекрёсток|kavşak|m
+S
+Сейча́с я иду́ в университе́т.|Şu an üniversiteye gidiyorum. (yürüyerek)
+Ка́ждый день я хожу́ в университе́т пешко́м.|Her gün üniversiteye yürüyerek giderim.
+Мы е́дем на мо́ре.|Denize gidiyoruz. (araçla)
+Он ча́сто е́здит в Анкару́.|O sık sık Ankara'ya gider. (araçla)
+Как дое́хать до вокза́ла?|Gara nasıl gidilir?
+Иди́те пря́мо, пото́м напра́во.|Düz gidin, sonra sağa.
+Вчера́ мы ходи́ли в кино́.|Dün sinemaya gittik.
+Я опа́здываю, на доро́ге про́бка.|Geç kalıyorum, yolda trafik var.
+На како́й остано́вке вы выхо́дите?|Hangi durakta iniyorsunuz?
+F
+Смотри́, вот Ли́на! Она́ ___ домо́й.|*идёт / хо́дит / е́здит|Bak, işte Lina! Eve gidiyor.|Şu an, tek yön, yürüyerek: идти́.
+Ка́ждое у́тро я ___ в спортза́л пешко́м.|*хожу́ / иду́ / е́ду|Her sabah spor salonuna yürüyerek giderim.|Düzenli: ходи́ть.
+Сейча́с мы ___ на авто́бусе.|*е́дем / е́здим / идём|Şu an otobüsle gidiyoruz.|Şu an ve araçla: е́хать.
+Ле́том они́ всегда́ ___ на мо́ре.|*е́здят / е́дут / иду́т|Yazın hep denize giderler.|Düzenli ve araçla: е́здить.
+Вчера́ я ___ в теа́тр. (kadın, gidip döndü)|*ходи́ла / шла / идёт|Dün tiyatroya gittim.|Geçmişte gidiş-dönüş: ходи́ла.
+Я е́ду ___.|*на метро́ / в метро́м / пешко́м|Metroyla gidiyorum.|Taşıt: на + bulunma.
+Когда́ я ___ домо́й, я встре́тил Ива́на. (erkek)|*шёл / ходи́л / хожу́|Eve giderken İvan'a rastladım.|Yoldayken, tek yön: шёл.
+Мой брат ___ на рабо́ту на маши́не ка́ждый день.|*е́здит / е́дет / хо́дит|Erkek kardeşim her gün işe arabayla gider.|Her gün + araç: е́здит.
+Я не люблю́ авто́бус, я иду́ ___.|*пешко́м / на ноге́ / нога́ми|Otobüsü sevmem, yürüyerek gidiyorum.|Yürüyerek = пешко́м.
+D Yol tarifi
+A: Извини́те, как дойти́ до музе́я?|Affedersiniz, müzeye nasıl yürünür?
+B: ?Иди́те пря́мо, пото́м нале́во. // Е́здите ка́ждый день. // Я в музе́е.|Düz gidin, sonra sola.
+A: А мо́жно туда́ дое́хать?|Oraya araçla gidilebilir mi?
+B: ?Да, на трамва́е. // Да, пешко́м. // Да, в трамва́й.|Evet, tramvayla.
+A: Вы то́же туда́ идёте?|Siz de oraya mı gidiyorsunuz?
+B: ?Нет, я иду́ домо́й. // Нет, я хожу́ сейча́с домо́й. // Нет, я до́ма ка́ждый день.|Hayır, eve gidiyorum.
+R Как я е́зжу на рабо́ту
+Я живу́ далеко́ от це́нтра. Ка́ждый день я е́зжу на рабо́ту на метро́. Снача́ла я иду́ пешко́м до ста́нции, э́то де́сять мину́т. Пото́м е́ду полчаса́ и де́лаю переса́дку. В метро́ я обы́чно чита́ю. Мой колле́га е́здит на маши́не, но он ча́сто опа́здывает: у́тром на доро́ге про́бки. Ле́том я иногда́ е́зжу на велосипе́де. А в воскресе́нье я никуда́ не е́ду!
+> Merkezden uzakta yaşıyorum. Her gün işe metroyla giderim. Önce istasyona kadar yürürüm, bu on dakika sürer. Sonra yarım saat gider ve aktarma yaparım. Metroda genellikle okurum. İş arkadaşım arabayla gider ama sık sık geç kalır: sabahları yolda trafik olur. Yazın bazen bisikletle giderim. Pazar günü ise hiçbir yere gitmem!
+Q Anlatıcı işe genellikle neyle gidiyor?|Metroyla|Arabayla|Otobüsle
+Q İş arkadaşı neden geç kalıyor?|Trafik yüzünden|Geç uyandığı için|Aktarma yaptığı için
+Q Yazın bazen neyle gidiyor?|Bisikletle|Tramvayla|Trenle
+
+@a2u8|Restoranda sıfat çekimi|Sıfatlar da hal değiştirir
+L
+# Sıfat ismi her hale takip eder
+Türkçede "güzel evde" derken sadece isim ek alır. Rusçada ikisi de alır: в краси́в**ом** до́м**е**.
+| Hal | Eril / nötr | Dişil | Çoğul |
+| Yalın | но́вый / но́вое | но́вая | но́вые |
+| Tamlayan | но́вого | но́вой | но́вых |
+| Yönelme | но́вому | но́вой | но́вым |
+| Belirtme | но́вый (cansız), но́вого (canlı) | но́вую | но́вые / но́вых |
+| Araç | но́вым | но́вой | но́выми |
+| Bulunma | но́вом | но́вой | но́вых |
+! İyi haber: dişilde dört hal aynı (-ой). Tek farklısı belirtme: **-ую**.
+! -ого ve -его içindeki г, **v** okunur: но́вого = novıva.
+# Benim, senin de çekilir
+моего́ бра́та, моему́ бра́ту, с мои́м бра́том, о моём бра́те; мое́й сестры́, мою́ сестру́.
+# Sipariş kalıpları
+Мо́жно меню́? / Я бу́ду суп (çorba alacağım) / Да́йте, пожа́луйста, счёт / Прия́тного аппети́та!
+! "Я бу́ду суп" kelimesi kelimesine "çorba olacağım" gibi durur ama siparişin en doğal yoludur.
+W
+меню́|menü|n
+официа́нт|garson|m
+счёт|hesap|m
+блю́до|yemek (çeşit)|n
+сала́т|salata|m
+пельме́ни|pelmeni (Rus mantısı)|p
+блины́|krep|p
+пиро́г|börek, turta|m
+моро́женое|dondurma|n
+вино́|şarap|n
+пи́во|bira|n
+вку́сный|lezzetli|adj
+сла́дкий|tatlı|adj
+о́стрый|acı (baharatlı)|adj
+солёный|tuzlu|adj
+вегетариа́нский|vejetaryen|adj
+свобо́дный|boş, serbest|adj
+зака́зывать|sipariş etmek|v
+про́бовать|denemek, tatmak|v
+прия́тного аппети́та|afiyet olsun|x
+вку́сно|lezzetli (zarf)|x
+с собо́й|paket (yanına)|x
+сто́лик|masa (restoranda)|m
+чаевы́е|bahşiş|p
+S
+Мо́жно меню́, пожа́луйста?|Menüyü alabilir miyim, lütfen?
+Я бу́ду борщ и чёрный чай.|Borş ve siyah çay alacağım.
+У вас есть свобо́дный сто́лик?|Boş masanız var mı?
+Мы бы́ли в но́вом рестора́не.|Yeni restorandaydık.
+Я хочу́ попро́бовать ру́сскую ку́хню.|Rus mutfağını denemek istiyorum.
+Да́йте, пожа́луйста, счёт.|Hesabı verin, lütfen.
+Э́то блю́до о́чень вку́сное.|Bu yemek çok lezzetli.
+Пельме́ни с мя́сом и́ли без мя́са?|Pelmeni etli mi, etsiz mi?
+Я говори́ла с молоды́м официа́нтом.|Genç garsonla konuştum. (kadın)
+F
+Мы у́жинали в ___ рестора́не.|*хоро́шем / хоро́ший / хоро́шего|İyi bir restoranda akşam yemeği yedik.|Bulunma, eril: -ем / -ом.
+Я чита́ю ___ кни́гу.|*интере́сную / интере́сная / интере́сной|İlginç bir kitap okuyorum.|Belirtme, dişil: -ую.
+Он живёт в ___ кварти́ре.|*но́вой / но́вая / но́вую|O yeni bir dairede yaşıyor.|Bulunma, dişil: -ой.
+Я зна́ю э́того ___ челове́ка.|*молодо́го / молодо́й / молодо́му|Bu genç adamı tanıyorum.|Belirtme, canlı eril: -ого.
+Чай с ___ лимо́ном.|*све́жим / све́жий / све́жего|Taze limonlu çay.|Araç, eril: -им.
+Я звоню́ ___ сестре́.|*мое́й / мою́ / моя́|Kız kardeşime telefon ediyorum.|Yönelme, dişil: мое́й.
+Я бу́ду ___.|*сала́т / сала́та / сала́том|Salata alacağım.|Siparişte belirtme: cansız eril değişmez.
+У меня́ нет ___ су́мки.|*большо́й / больша́я / большу́ю|Büyük çantam yok.|нет + tamlayan: -ой.
+D Restoranda
+A: До́брый ве́чер! Что бу́дете зака́зывать?|İyi akşamlar! Ne sipariş edeceksiniz?
+B: ?Я бу́ду борщ и сала́т. // Я борщ и сала́т. // Я был борщо́м.|Borş ve salata alacağım.
+A: А что бу́дете пить?|Peki ne içeceksiniz?
+B: ?Зелёный чай без са́хара. // Зелёную чай с са́хар. // Свобо́дный сто́лик.|Şekersiz yeşil çay.
+A: Прия́тного аппети́та!|Afiyet olsun!
+B: ?Спаси́бо! // Нельзя́! // Извини́те, я официа́нт.|Teşekkürler!
+R В ру́сском рестора́не
+Вчера́ мы у́жинали в ма́леньком рестора́не на ста́рой у́лице. Молодо́й официа́нт дал нам меню́ на ру́сском языке́. Я заказа́ла борщ со смета́ной и чёрный хлеб, а мой друг — пельме́ни с ры́бой. На десе́рт мы взя́ли блины́ с мёдом. Всё бы́ло о́чень вку́сно, то́лько чай был сли́шком сла́дкий. По́сле у́жина мы до́лго гуля́ли по ночно́му го́роду и говори́ли о но́вых пла́нах.
+> Dün eski bir sokaktaki küçük bir restoranda akşam yemeği yedik. Genç garson bize Rusça menü verdi. Ben ekşi kremalı borş ve siyah ekmek, arkadaşım ise balıklı pelmeni sipariş etti. Tatlı olarak ballı krep aldık. Her şey çok lezzetliydi, yalnızca çay fazla tatlıydı. Yemekten sonra gece şehrinde uzun süre gezdik ve yeni planlar hakkında konuştuk.
+Q Arkadaşı ne sipariş etti?|Balıklı pelmeni|Etli pelmeni|Borş
+Q Krep neyleydi?|Balla|Balıkla|Ekşi kremayla
+Q Çayda sorun neydi?|Fazla tatlıydı|Soğuktu|Limonsuzdu
+
+@a2u9|Doktorda|Ağrıyor, mümkün, zorunda, yapın!
+L
+# "Başım ağrıyor" = bende ağrıyor baş
+У меня́ боли́т голова́. Çoğulsa: У меня́ боля́т глаза́. Ağrıyan yer öznedir, tıpkı Türkçedeki "başım ağrıyor" gibi.
+# Yapabilirlik üçlüsü
+| Rusça | Türkçe | Örnek |
+| мо́жно | yapılabilir, olur | Здесь мо́жно сиде́ть. |
+| нельзя́ | yasak, olmaz | Здесь нельзя́ кури́ть. |
+| на́до / ну́жно | lazım | Мне на́до спать. |
+мочь (-ebilmek): я могу́, ты мо́жешь, он мо́жет, мы мо́жем, вы мо́жете, они́ мо́гут.
+# до́лжен = zorunda, -meli
+Cinsiyete uyar: он до́лжен, она́ должна́, они́ должны́.
+# Emir kipi
+Türkçede emir fiilin çıplak halidir (yaz!). Rusçada они́ biçiminden yapılır:
+| они́ чита́ют | чита́й! чита́йте! |
+| они́ говоря́т | говори́! говори́те! |
+| они́ пи́шут | пиши́! пиши́те! |
+-те siz içindir, Türkçedeki -in / -iniz gibi.
+! Emir Rusçada Türkçedeki kadar sert duyulmaz: Да́йте, пожа́луйста gayet kibardır.
+V
+мочь|-ebilmek|могу́ мо́жешь мо́жет мо́жем мо́жете мо́гут
+принима́ть|almak (ilaç), kabul etmek|принима́ю принима́ешь принима́ет принима́ем принима́ете принима́ют
+W
+голова́|baş|f
+го́рло|boğaz|n
+живо́т|karın|m
+спина́|sırt|f
+глаз|göz|m
+глаза́|gözler|p
+у́ши|kulaklar|p
+се́рдце|kalp|n
+те́ло|vücut|n
+здоро́вье|sağlık|n
+боле́знь|hastalık|f
+температу́ра|ateş, sıcaklık|f
+на́сморк|burun akıntısı, nezle|m
+ка́шель|öksürük|m
+лека́рство|ilaç|n
+табле́тка|tablet, hap|f
+реце́пт|reçete, tarif|m
+боле́ть|hasta olmak, ağrımak|v
+мочь|-ebilmek|v
+принима́ть|almak (ilaç), kabul etmek|v
+на́до|lazım|x
+до́лжен|zorunda (eril)|x
+должна́|zorunda (dişil)|x
+больно́й|hasta|adj
+здоро́вый|sağlıklı|adj
+S
+У меня́ боли́т голова́.|Başım ağrıyor.
+Что у вас боли́т?|Nereniz ağrıyor?
+Здесь нельзя́ кури́ть.|Burada sigara içmek yasak.
+Вам ну́жно мно́го пить.|Çok sıvı içmeniz gerek.
+Я не могу́ спать.|Uyuyamıyorum.
+Она́ должна́ отдыха́ть.|O dinlenmek zorunda. (kadın)
+Принима́йте лека́рство по́сле еды́.|İlacı yemekten sonra alın.
+Мо́жно откры́ть окно́?|Pencereyi açabilir miyim?
+У него́ высо́кая температу́ра.|Onun ateşi yüksek. (erkek)
+F
+У меня́ ___ голова́.|*боли́т / боля́т / боле́ю|Başım ağrıyor.|голова́ tekil: боли́т.
+У него́ ___ глаза́.|*боля́т / боли́т / больно́й|Onun gözleri ağrıyor.|глаза́ çoğul: боля́т.
+Здесь ___ кури́ть, э́то больни́ца!|*нельзя́ / мо́жно / на́до|Burada sigara içmek yasak, burası hastane!|Yasak: нельзя́.
+А́нна ___ рабо́тать за́втра.|*должна́ / до́лжен / должны́|Anna yarın çalışmak zorunda.|Dişil: должна́.
+Мы ___ отдыха́ть.|*должны́ / до́лжен / должна́|Dinlenmek zorundayız.|Çoğul: должны́.
+Я не ___ говори́ть, боли́т го́рло.|*могу́ / мо́жет / мо́жно|Konuşamıyorum, boğazım ağrıyor.|я → могу́.
+___ ме́дленно, пожа́луйста! (siz)|*Говори́те / Говори́шь / Говори́ть|Yavaş konuşun, lütfen!|Emir, siz: -ите.
+Мне ___ идти́ к врачу́.|*на́до / до́лжен / могу́|Doktora gitmem lazım.|мне + на́до + mastar.
+D Muayene
+A: Здра́вствуйте! Что у вас боли́т?|Merhaba! Nereniz ağrıyor?
+B: ?У меня́ боли́т го́рло. // Я боли́т го́рло. // Мне боля́т го́рло.|Boğazım ağrıyor.
+A: А температу́ра есть?|Ateşiniz var mı?
+B: ?Да, три́дцать во́семь. // Да, во́семь часо́в. // Нет, у меня́ нет сестры́.|Evet, otuz sekiz.
+A: Вот реце́пт. Принима́йте табле́тки три ра́за в день.|İşte reçete. Hapları günde üç kez alın.
+B: ?Спаси́бо. А мне мо́жно рабо́тать? // Спаси́бо. А я до́лжно рабо́та? // Прия́тного аппети́та!|Teşekkürler. Peki çalışabilir miyim?
+R Я заболе́л
+Вчера́ у меня́ боле́ла голова́, а сего́дня у́тром боли́т и го́рло. Я не могу́ идти́ на рабо́ту. Я позвони́л врачу́, и он сказа́л: «Вы должны́ отдыха́ть, мно́го пить и принима́ть лека́рство два ра́за в день. Кури́ть нельзя́!» Моя́ сосе́дка принесла́ мне горя́чий суп и лимо́н. Она́ говори́т, что чай с мёдом помога́ет лу́чше, чем табле́тки. Я не зна́ю, пра́вда э́то и́ли нет, но мне уже́ лу́чше.
+> Dün başım ağrıyordu, bu sabah boğazım da ağrıyor. İşe gidemiyorum. Doktora telefon ettim, o da dedi ki: "Dinlenmeli, çok sıvı içmeli ve günde iki kez ilaç almalısınız. Sigara içmek yasak!" Komşum bana sıcak çorba ve limon getirdi. Ballı çayın haplardan daha iyi geldiğini söylüyor. Doğru mu, değil mi bilmiyorum ama şimdiden daha iyiyim.
+Q İlaç günde kaç kez alınacak?|İki kez|Üç kez|Bir kez
+Q Komşu ne getirdi?|Çorba ve limon|İlaç ve su|Bal ve süt
+Q Komşuya göre ne daha iyi gelir?|Ballı çay|Haplar|Sıcak çorba
+
+@a2u10|İş, okul ve bağlaçlar|Çünkü, bu yüzden, -diği zaman
+L
+# Türkçe ek takar, Rusça kelime koyar
+Türkçede yan cümle fiile ek takarak kurulur: "geld**iği zaman**", "hasta ol**duğu için**". Rusçada iki tam cümleyi bir bağlaçla dikersin; fiil çekimli kalır. Cümleyi baştan sona düz söyle, bağlaçta nefes al.
+| Bağlaç | Türkçe | Örnek |
+| потому́ что | çünkü | Я до́ма, потому́ что боле́ю. |
+| поэ́тому | bu yüzden | Я боле́ю, поэ́тому я до́ма. |
+| когда́ | -diği zaman | Когда́ я ем, я не говорю́. |
+| что | -diğini | Я зна́ю, что он до́ма. |
+| но | ama | Тру́дно, но интере́сно. |
+| а | ise | Я чита́ю, а он спит. |
+| и́ли | ya da | чай и́ли ко́фе |
+! **а** ile **но** farkı: но beklentiyi bozar (ama), а iki şeyi yan yana koyar (ise). "Ben okuyorum, o **ise** uyuyor" → а.
+! что'dan önce her zaman virgül vardır. Türkçede "biliyorum ki" yapısı buna çok yakındır.
+# İki kez "hem"
+и … и … (hem … hem …), не то́лько … но и … (sadece … değil, … de).
+W
+колле́га|iş arkadaşı|m
+нача́льник|şef, müdür|m
+зарпла́та|maaş|f
+встре́ча|toplantı, buluşma|f
+догово́р|sözleşme|m
+резюме́|özgeçmiş|n
+о́пыт|deneyim|m
+ле́кция|ders (üniversite)|f
+преподава́тель|öğretim görevlisi|m
+дома́шнее зада́ние|ev ödevi|n
+оши́бка|hata|f
+оце́нка|not (okul)|f
+компью́тер|bilgisayar|m
+докуме́нт|belge|m
+факульте́т|fakülte|m
+поэ́тому|bu yüzden|x
+потому́ что|çünkü|x
+е́сли|eğer|x
+но|ama|x
+заня́тый|meşgul|adj
+за́нят|meşgul (şu an, erkek)|x
+свобо́ден|müsait (erkek)|x
+зараба́тывать|para kazanmak|v
+объясня́ть|açıklamak|v
+сдава́ть экза́мен|sınava girmek|v
+S
+Я не рабо́таю, потому́ что я студе́нт.|Çalışmıyorum, çünkü öğrenciyim.
+У меня́ экза́мен, поэ́тому я занима́юсь.|Sınavım var, bu yüzden ders çalışıyorum.
+Я зна́ю, что он до́ма.|Onun evde olduğunu biliyorum.
+Когда́ я чита́ю, я слу́шаю му́зыку.|Okurken müzik dinlerim.
+Она́ говори́т, что хо́чет спать.|Uyumak istediğini söylüyor. (kadın)
+Ру́сский язы́к тру́дный, но интере́сный.|Rusça zor ama ilginç.
+Я рабо́таю, а брат отдыха́ет.|Ben çalışıyorum, kardeşim ise dinleniyor.
+Преподава́тель объясня́ет грамма́тику.|Hoca dilbilgisini açıklıyor.
+Он не то́лько у́чится, но и рабо́тает.|O sadece okumuyor, çalışıyor da.
+F
+Я до́ма, ___ боле́ю.|*потому́ что / поэ́тому / когда́|Evdeyim, çünkü hastayım.|Neden söyleniyor: потому́ что.
+Я боле́ю, ___ я до́ма.|*поэ́тому / потому́ что / что|Hastayım, bu yüzden evdeyim.|Sonuç söyleniyor: поэ́тому.
+Я ду́маю, ___ он прав.|*что / кто / а|Bence o haklı.|"-diğini" cümlesi: что.
+Мы у́жинаем, ___ де́ти игра́ют.|*а / и́ли / что|Biz yemek yiyoruz, çocuklar ise oynuyor.|İki paralel durum: а.
+Кварти́ра ма́ленькая, ___ хоро́шая.|*но / что / и́ли|Daire küçük ama iyi.|Beklentiyi bozuyor: но.
+___ я был ма́леньким, я жил в дере́вне.|*Когда́ / Что / Поэ́тому|Küçükken köyde yaşıyordum.|-ken / -diği zaman: когда́.
+Ты хо́чешь чай ___ ко́фе?|*и́ли / но / что|Çay mı istersin, kahve mi?|Seçenek: и́ли.
+Она́ зна́ет ___ ру́сский, но и туре́цкий.|*не то́лько / и́ли / потому́ что|O sadece Rusçayı değil, Türkçeyi de biliyor. (kadın)|не то́лько … но и …
+D İş görüşmesi
+A: Почему́ вы хоти́те рабо́тать у нас?|Neden bizde çalışmak istiyorsunuz?
+B: ?Потому́ что мне нра́вится ва́ша компа́ния. // Поэ́тому мне нра́вится ва́ша компа́ния. // Потому́ что я за́втра.|Çünkü şirketiniz hoşuma gidiyor.
+A: У вас есть о́пыт?|Deneyiminiz var mı?
+B: ?Да, я рабо́тала в шко́ле. // Да, я рабо́тать в шко́лу. // Да, у меня́ нет о́пыта рабо́ты.|Evet, bir okulda çalıştım.
+A: Хорошо́. Когда́ вы мо́жете нача́ть?|Güzel. Ne zaman başlayabilirsiniz?
+B: ?Я могу́ нача́ть в понеде́льник. // Я нача́ть в понеде́льнике. // Потому́ что понеде́льник.|Pazartesi başlayabilirim.
+R Студе́нческая жизнь
+Мой друг Анто́н не то́лько у́чится, но и рабо́тает. Днём он хо́дит на ле́кции, а ве́чером рабо́тает в кафе́. Он говори́т, что ему́ тру́дно, потому́ что вре́мени всегда́ ма́ло. Когда́ у него́ экза́мены, он не рабо́тает и живёт у роди́телей. В про́шлом году́ он получи́л плоху́ю оце́нку по матема́тике, поэ́тому тепе́рь занима́ется ка́ждую суббо́ту. Анто́н зна́ет, что хоро́ший инжене́р до́лжен люби́ть матема́тику.
+> Arkadaşım Anton sadece okumuyor, çalışıyor da. Gündüz derslere gidiyor, akşam ise bir kafede çalışıyor. Zorlandığını söylüyor, çünkü vakit hep az. Sınavları olduğunda çalışmıyor ve ailesinin yanında kalıyor. Geçen yıl matematikten kötü not aldı, bu yüzden şimdi her cumartesi ders çalışıyor. Anton iyi bir mühendisin matematiği sevmesi gerektiğini biliyor.
+Q Anton akşamları ne yapıyor?|Kafede çalışıyor|Derse gidiyor|Dinleniyor
+Q Neden her cumartesi ders çalışıyor?|Geçen yıl kötü not aldığı için|Sınavı pazar günü olduğu için|Ailesi istediği için
+Q Sınav zamanı nerede kalıyor?|Ailesinin yanında|Yurtta|Arkadaşında
+
+@a2u11|Daha iyi, en iyi|Karşılaştırma, alışveriş ve 6 halin toplu tekrarı
+L
+# "daha" iki yolla
+Uzun yol: **бо́лее** + sıfat (бо́лее краси́вый). Kısa ve daha sık yol: **-ее** eki: краси́вее, интере́снее, быстре́е.
+Düzensizler ezberlenir:
+| хоро́ший → | лу́чше | daha iyi |
+| плохо́й → | ху́же | daha kötü |
+| большо́й → | бо́льше | daha büyük, daha çok |
+| ма́ленький → | ме́ньше | daha küçük, daha az |
+| дорого́й → | доро́же | daha pahalı |
+| дешёвый → | деше́вле | daha ucuz |
+| молодо́й → | моло́же | daha genç |
+| ста́рый → | ста́рше | daha yaşlı |
+# "-den daha"
+İki seçenek: чем + yalın (Москва́ бо́льше, **чем** Бу́рса) ya da yalnızca tamlayan (Москва́ бо́льше Бу́рс**ы**). İkincisi Türkçedeki "-den"e çok benzer: tek ek, edatsız.
+# "en"
+**са́мый** + sıfat, ikisi de uyumlu: са́мый большо́й го́род, са́мая краси́вая у́лица.
+# 6 hal tek bakışta
+| Hal | Soru | Türkçe ek | Tekil: m / f / n |
+| Имени́тельный | кто? что? | yalın | – / а / о |
+| Роди́тельный | кого́? чего́? | -in, -den | а / ы / а |
+| Да́тельный | кому́? чему́? | -e (kişi) | у / е / у |
+| Вини́тельный | кого́? что? куда́? | -i, -e (yer) | –, а / у / о |
+| Твори́тельный | кем? чем? | ile | ом / ой / ом |
+| Предло́жный | о ком? где? | -de | е / е / е |
+N
+Москва́|f|Москва́;Москвы́;Москве́;Москву́;Москво́й;Москве́|Moskova
+челове́к|m|челове́к;челове́ка;челове́ку;челове́ка;челове́ком;челове́ке|insan
+у́лица|f|у́лица;у́лицы;у́лице;у́лицу;у́лицей;у́лице|sokak
+мо́ре|n|мо́ре;мо́ря;мо́рю;мо́ре;мо́рем;мо́ре|deniz
+W
+лу́чше|daha iyi|x
+ху́же|daha kötü|x
+бо́льше|daha büyük, daha çok|x
+ме́ньше|daha küçük, daha az|x
+доро́же|daha pahalı|x
+деше́вле|daha ucuz|x
+ста́рше|daha yaşlı|x
+моло́же|daha genç|x
+быстре́е|daha hızlı|x
+чем|-den (karşılaştırma)|x
+са́мый|en|adj
+оде́жда|giysi|f
+пла́тье|elbise|n
+руба́шка|gömlek|f
+брю́ки|pantolon|p
+ту́фли|ayakkabı (şık)|p
+ку́ртка|mont, ceket|f
+разме́р|beden, ölçü|m
+ски́дка|indirim|f
+ка́чество|kalite|n
+выбира́ть|seçmek|v
+примеря́ть|prova etmek, denemek|v
+носи́ть|giymek, taşımak|v
+продаве́ц|satıcı|m
+де́ньги|para|p
+S
+Э́та ку́ртка доро́же, чем та.|Bu mont şundan daha pahalı.
+Мой брат ста́рше меня́.|Erkek kardeşim benden büyük.
+Како́й го́род са́мый большо́й?|En büyük şehir hangisi?
+Мо́жно приме́рить э́то пла́тье?|Bu elbiseyi deneyebilir miyim?
+На метро́ быстре́е, чем на авто́бусе.|Metroyla otobüsten daha hızlı.
+Сего́дня тепле́е, чем вчера́.|Bugün dünden daha sıcak.
+Есть разме́р поме́ньше?|Biraz daha küçük beden var mı?
+Э́то са́мая интере́сная кни́га.|Bu en ilginç kitap.
+Я вы́брала руба́шку со ски́дкой.|İndirimli gömleği seçtim. (kadın)
+F
+Самолёт ___, чем по́езд.|*быстре́е / бы́стрый / са́мый бы́стрый|Uçak trenden daha hızlı.|чем ile karşılaştırma biçimi.
+Э́та су́мка хоро́шая, но та ещё ___.|*лу́чше / хороше́е / бо́льше хоро́шая|Bu çanta iyi ama şu daha da iyi.|хоро́ший → лу́чше, düzensiz.
+Он моло́же ___.|*меня́ / мне / я|O benden daha genç.|чем yoksa tamlayan: меня́.
+Э́то ___ краси́вая у́лица.|*са́мая / са́мый / са́мое|Bu en güzel sokak.|у́лица dişil: са́мая.
+Мой брат ста́рше, ___ я.|*чем / что / как|Erkek kardeşim benden büyük.|Karşılaştırma bağlacı: чем.
+Я живу́ с ___. (hal: ile)|*роди́телями / роди́телей / роди́телям|Annemle babamla yaşıyorum.|Araç, çoğul: -ями.
+У меня́ нет ___. (hal: -in)|*биле́та / биле́т / биле́ту|Biletim yok.|нет + tamlayan.
+Мы гуля́ли на ___. (hal: -de)|*у́лице / у́лицу / у́лицы|Sokakta gezdik.|Где? → bulunma.
+Расскажи́ ___ о себе́! (hal: -e)|*мне / меня́ / мной|Bana kendini anlat!|Kime? → yönelme.
+D Giyim mağazasında
+A: Вам помо́чь?|Yardım edeyim mi?
+B: ?Да, мне нужна́ ку́ртка. // Да, я нужна́ ку́ртку. // Да, помоги́те меня́.|Evet, bana mont lazım.
+A: Вот э́та со ски́дкой.|İşte bu indirimli.
+B: ?А есть деше́вле? // А есть са́мый? // А есть чем?|Daha ucuzu var mı?
+A: Да, вот. Како́й у вас разме́р?|Evet, işte. Bedeniniz ne?
+B: ?Со́рок четвёртый. Мо́жно приме́рить? // Два́дцать лет. // Со́рок рубле́й, са́мый дорого́й.|Kırk dört. Deneyebilir miyim?
+R Где лу́чше жить?
+Моя́ сестра́ Ни́на живёт в Москве́, а я — в ма́леньком го́роде на берегу́ мо́ря. Ни́на говори́т, что Москва́ — са́мый интере́сный го́род: там бо́льше теа́тров, музе́ев и рабо́ты. Но жить там доро́же, а в метро́ всегда́ мно́го люде́й. В моём го́роде ме́ньше маши́н, во́здух чи́ще, а фру́кты деше́вле. Зимо́й у нас, пра́вда, скучне́е, чем в столи́це. Ле́том Ни́на приезжа́ет ко мне, а зимо́й я е́зжу к ней. По-мо́ему, э́то са́мый лу́чший вариа́нт!
+> Kız kardeşim Nina Moskova'da, ben ise deniz kıyısında küçük bir şehirde yaşıyorum. Nina, Moskova'nın en ilginç şehir olduğunu söylüyor: orada daha çok tiyatro, müze ve iş var. Ama orada yaşamak daha pahalı ve metro hep kalabalık. Benim şehrimde daha az araba var, hava daha temiz, meyve de daha ucuz. Gerçi kışın bizim burası başkentten daha sıkıcı. Yazın Nina bana gelir, kışın ben ona giderim. Bence en iyi seçenek bu!
+Q Moskova'nın dezavantajı ne?|Yaşamak daha pahalı|İş daha az|Müze az
+Q Küçük şehirde ne daha ucuz?|Meyve|Bilet|Ev
+Q Kışın kim kime gidiyor?|Anlatıcı Nina'ya|Nina anlatıcıya|Kimse gitmiyor

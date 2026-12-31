@@ -1,0 +1,935 @@
+@b1u1|Film mi, fotoğraf mı?|НСВ ve СВ: fiil görünüşünün mantığı
+L
+# Her fiilin bir ikizi var
+Rusça fiiller çift gezer. **НСВ** (bitmemiş) olayı bir film gibi gösterir: süreç, tekrar, genel durum. **СВ** (bitmiş) bir fotoğraf çeker: tek olay, sonuç.
+| НСВ: film | СВ: fotoğraf |
+| Я чита́л кни́гу. | Я прочита́л кни́гу. |
+| Kitap okuyordum / okudum (süreç). | Kitabı okudum, bitirdim. |
+Türkçede bu farkı üç yoldan sezersin:
+| Türkçe ipucu | Rusça |
+| -iyordu, -erdi | НСВ: я писа́л |
+| -di + bitti, -ıver-, "yazıp bitirdim" | СВ: я написа́л |
+| nesnede -i: "kitab**ı** okudum" | çoğu zaman СВ |
+! "Kitap okudum" (НСВ) ile "Kitab**ı** okudum" (çoğu zaman СВ) arasındaki farkı düşün. Türkçe sonucu nesnenin ekinde sezdirir, Rusça fiilin kendisinde söyler.
+# İpucu kelimeler
+| НСВ ister | СВ ister |
+| всегда́, ча́сто, обы́чно | вдруг (ansızın) |
+| ка́ждый день | наконе́ц (nihayet) |
+| до́лго (uzun süre) | уже́ (çoktan, sonuçla) |
+| два часа́ (iki saat boyunca) | за два часа́ (iki saat içinde) |
+! СВ'nin **şimdiki zamanı yoktur**. Fotoğraf çekilmiştir ya da çekilecektir; "çekiliyor" olan her şey НСВ'dir.
+P
+чита́ть|прочита́ть|okumak
+писа́ть|написа́ть|yazmak
+де́лать|сде́лать|yapmak
+гото́вить|пригото́вить|hazırlamak
+смотре́ть|посмотре́ть|izlemek
+есть|съесть|yemek (fiil)
+пить|вы́пить|içmek
+W
+прочита́ть|okuyup bitirmek|v
+написа́ть|yazıp bitirmek|v
+сде́лать|yapıp bitirmek|v
+пригото́вить|hazırlayıp bitirmek|v
+съесть|yiyip bitirmek|v
+вы́пить|içip bitirmek|v
+вдруг|ansızın|x
+наконе́ц|nihayet|x
+до́лго|uzun süre|x
+одна́жды|bir gün, bir keresinde|x
+це́лый день|tam bir gün, bütün gün|x
+результа́т|sonuç|m
+проце́сс|süreç|m
+рома́н|roman|m
+статья́|makale|f
+отчёт|rapor|m
+пра́вило|kural|n
+пове́сть|uzun öykü, novella|f
+страни́ца|sayfa|f
+глава́|bölüm (kitapta)|f
+а́втор|yazar (bir eserin)|m
+S
+Я чита́л э́ту кни́гу весь ве́чер.|Bütün akşam bu kitabı okudum. (süreç, erkek)
+Я уже́ прочита́л э́ту кни́гу.|Bu kitabı çoktan okuyup bitirdim. (erkek)
+Она́ до́лго писа́ла статью́.|O makaleyi uzun süre yazdı. (kadın)
+Наконе́ц она́ написа́ла статью́!|Nihayet makaleyi yazıp bitirdi! (kadın)
+Что ты де́лал вчера́?|Dün ne yaptın? (erkeğe)
+Ты уже́ сде́лал дома́шнее зада́ние?|Ödevi yapıp bitirdin mi? (erkeğe)
+Ра́ньше я ча́сто писа́л пи́сьма.|Eskiden sık sık mektup yazardım. (erkek)
+Я прочита́ла рома́н за два дня.|Romanı iki günde okudum. (kadın)
+Кто съел мой сала́т?|Salatamı kim yedi?
+F
+Вчера́ я два часа́ ___ отчёт. (erkek)|*писа́л / написа́л / напишу́|Dün iki saat boyunca rapor yazdım.|Süre (iki saat boyunca): НСВ.
+Я ___ отчёт за два часа́. (erkek)|*написа́л / писа́л / пишу́|Raporu iki saatte yazdım.|"İki saat içinde" + sonuç: СВ.
+В де́тстве я ча́сто ___ ска́зки. (kadın)|*чита́ла / прочита́ла / прочита́ю|Çocukken sık sık masal okurdum.|Tekrar: НСВ.
+Вот кни́га. Я её уже́ ___. (kadın)|*прочита́ла / чита́ла / чита́ю|İşte kitap. Onu çoktan okudum, alabilirsin.|Sonuç hazır: СВ.
+Наконе́ц мы ___ все упражне́ния!|*сде́лали / де́лали / де́лаем|Nihayet bütün alıştırmaları bitirdik!|наконе́ц + sonuç: СВ.
+Она́ обы́чно ___ у́жин в семь.|*гото́вит / пригото́вит / пригото́вила|O genellikle akşam yemeğini yedide hazırlar.|обы́чно: НСВ.
+Когда́ я вошёл, ма́ма ___ суп.|*гото́вила / пригото́вила / пригото́вит|Ben girdiğimde annem çorba pişiriyordu.|Arka plandaki süreç: НСВ.
+Кто ___ весь сок? Буты́лка пуста́я!|*вы́пил / пил / пьёт|Bütün meyve suyunu kim içti? Şişe boş!|Sonuç gözümüzün önünde: СВ.
+Мы ___ фильм, и вдруг позвони́л Ива́н.|*смотре́ли / посмотре́ли / посмо́трим|Film izliyorduk ki ansızın İvan aradı.|Film sürüyor (НСВ), telefon olayı tek anlık (СВ).
+D Rapor
+A: Что вы де́лали вчера́ ве́чером?|Dün akşam ne yapıyordunuz?
+B: ?Я писа́л отчёт. // Я напишу́ отчёт. // Я пишу́ вчера́.|Rapor yazıyordum.
+A: И вы его́ написа́ли?|Peki bitirdiniz mi?
+B: ?Да, уже́ написа́л. Вот он. // Да, уже́ писа́л. // Нет, я писа́ла вдруг.|Evet, bitirdim bile. İşte burada.
+A: Отли́чно! За ско́лько вре́мени?|Harika! Ne kadar sürede?
+B: ?За три часа́. // Три часа́ вчера́. // Ка́ждый день.|Üç saatte.
+R Рома́н
+Мой сосе́д Па́вел Ива́нович де́сять лет писа́л рома́н. Ка́ждый ве́чер он сиде́л за столо́м, пил чай и писа́л. Мы ча́сто спра́шивали: «Ну что, написа́ли?» — «Пишу́, пишу́», — отвеча́л он. И вот вчера́ он вдруг позвони́л мне в дверь и сказа́л: «Я его́ написа́л!» Я взял ру́копись и прочита́л её за одну́ ночь. Рома́н был о челове́ке, кото́рый де́сять лет писа́л рома́н.
+> Komşum Pavel İvanoviç on yıl boyunca roman yazdı. Her akşam masada oturur, çay içer ve yazardı. Sık sık sorardık: "Ee, yazıp bitirdiniz mi?" "Yazıyorum, yazıyorum," derdi. Ve işte dün ansızın kapımı çaldı ve dedi ki: "Onu bitirdim!" Müsveddeyi aldım ve bir gecede okudum. Roman, on yıl boyunca roman yazan bir adam hakkındaydı.
+Q Komşu romanı ne kadar sürede yazdı?|On yılda|Bir gecede|Bir yılda
+Q «Пишу́, пишу́» cevabı ne anlatıyor?|Süreç hâlâ devam ediyor|Roman bitti|Yazmaktan vazgeçti
+Q Anlatıcı romanı ne kadar sürede okudu?|Bir gecede|On günde|Bir haftada
+
+@b1u2|İkizler nasıl doğar?|Görünüş çiftleri ve bitmiş gelecek zaman
+L
+# Üç doğum şekli
+| Yol | НСВ → СВ | Örnek |
+| Önek ekle | писа́ть → **на**писа́ть | звони́ть → позвони́ть |
+| Ek değiştir | реша́**ть** → реши́**ть** | получа́ть → получи́ть |
+| Bambaşka kök | говори́ть → сказа́ть | брать → взять, класть → положи́ть |
+! Bambaşka kökler korkutmasın: Türkçede de "git-" emrinin nazik hali "buyur"dur. En sık kullanılan sekiz on çifti ezberlemek yeterli.
+# СВ'nin şimdiki zamanı yok, geleceği var
+СВ fiili şimdiki zaman ekleriyle çekersen **gelecek** olur.
+| НСВ gelecek | СВ gelecek |
+| Я бу́ду писа́ть письмо́. | Я напишу́ письмо́. |
+| Mektup yazıyor olacağım (süreç). | Mektubu yazacağım (ve bitecek). |
+Söz verirken СВ: Я позвоню́! (Arayacağım, söz.) Я сде́лаю!
+! бу́ду + СВ **asla** olmaz: "бу́ду написа́ть" yanlıştır.
+# Ardışık olaylar СВ sever
+Я встал, вы́пил ко́фе и вы́шел. (Kalktım, kahvemi içtim ve çıktım.) Domino taşları gibi, her biri tamamlanıp sonrakini iter.
+P
+говори́ть|сказа́ть|söylemek
+брать|взять|almak
+дава́ть|дать|vermek
+покупа́ть|купи́ть|satın almak
+получа́ть|получи́ть|almak, edinmek
+реша́ть|реши́ть|çözmek, karar vermek
+звони́ть|позвони́ть|telefon etmek
+начина́ть|нача́ть|başlamak
+понима́ть|поня́ть|anlamak
+встреча́ть|встре́тить|karşılamak
+V
+сказа́ть|söylemek (СВ, gelecek)|скажу́ ска́жешь ска́жет ска́жем ска́жете ска́жут
+взять|almak (СВ, gelecek)|возьму́ возьмёшь возьмёт возьмём возьмёте возьму́т
+купи́ть|satın almak (СВ, gelecek)|куплю́ ку́пишь ку́пит ку́пим ку́пите ку́пят
+W
+сказа́ть|söylemek (СВ)|v
+взять|almak (СВ)|v
+дать|vermek (СВ)|v
+получи́ть|almak, edinmek (СВ)|v
+реши́ть|çözmek, karar vermek (СВ)|v
+позвони́ть|telefon etmek (СВ)|v
+нача́ть|başlamak (СВ)|v
+поня́ть|anlamak (СВ)|v
+встре́тить|karşılamak (СВ)|v
+забы́ть|unutmak (СВ)|v
+вспо́мнить|hatırlamak (СВ)|v
+верну́ться|geri dönmek (СВ)|v
+обеща́ть|söz vermek|v
+обеща́ние|söz, vaat|n
+реше́ние|karar, çözüm|n
+зада́ча|görev, problem|f
+посы́лка|kargo, koli|f
+сообще́ние|mesaj|n
+сра́зу|hemen|x
+снача́ла|önce|x
+зате́м|ardından|x
+обяза́тельно|mutlaka|x
+S
+Я позвоню́ тебе́ за́втра.|Seni yarın arayacağım.
+Он сказа́л, что вернётся ве́чером.|Akşam döneceğini söyledi.
+Я обяза́тельно куплю́ биле́ты.|Biletleri mutlaka alacağım.
+Мы уже́ получи́ли посы́лку.|Koliyi çoktan aldık.
+Она́ взяла́ су́мку и вы́шла.|Çantasını aldı ve çıktı. (kadın)
+Извини́, я забы́л твоё и́мя.|Affedersin, adını unuttum. (erkek)
+Я всё по́нял!|Her şeyi anladım! (erkek)
+За́втра я бу́ду весь день рабо́тать.|Yarın bütün gün çalışıyor olacağım.
+Дай мне, пожа́луйста, ру́чку.|Bana kalemi ver, lütfen.
+F
+Я обяза́тельно ___ тебе́ ве́чером.|*позвоню́ / бу́ду позвони́ть / звони́л|Seni akşam mutlaka arayacağım.|Söz: СВ gelecek. бу́ду + СВ olmaz.
+За́втра весь день я ___ отдыха́ть.|*бу́ду / был / ста́ну быть|Yarın bütün gün dinleneceğim.|Süreç: бу́ду + НСВ.
+Он ___: «Приве́т!»|*сказа́л / говори́л до́лго / ска́зывал|Dedi ki: "Selam!"|Tek söz, tek olay: сказа́ть.
+Она́ вста́ла, ___ ко́фе и ушла́.|*вы́пила / пила́ / пьёт|Kalktı, kahvesini içti ve gitti.|Ardışık olaylar: СВ.
+Я ___ э́ту кни́гу, она́ не дорога́я.|*куплю́ / бу́ду купи́ть / покупа́л|Bu kitabı alacağım, pahalı değil.|Karar: СВ gelecek.
+Ты ___ зада́чу? — Да, отве́т семь.|*реши́л / реша́л / бу́дешь реша́ть|Problemi çözdün mü? Evet, cevap yedi.|Sonuç var: СВ.
+Ка́ждый ме́сяц я ___ пи́сьма от де́душки.|*получа́ю / получу́ / получи́л|Her ay dedemden mektup alırım.|Tekrar: НСВ.
+Когда́ ты ___ домо́й? — Че́рез час.|*вернёшься / возвраща́лся / бу́дешь верну́ться|Eve ne zaman döneceksin? Bir saat sonra.|Tek olay, gelecek: СВ.
+D Söz
+A: Ты купи́л молоко́?|Süt aldın mı?
+B: ?Ой, забы́л! Сейча́с куплю́. // Ой, забыва́л! Сейча́с покупа́л. // Да, я бу́ду купи́ть.|Ay, unuttum! Şimdi alırım.
+A: И позвони́ ма́ме, она́ ждёт.|Bir de annemi ara, bekliyor.
+B: ?Хорошо́, обяза́тельно позвоню́. // Хорошо́, обяза́тельно звони́л. // Хорошо́, я бу́ду позвони́ть.|Tamam, mutlaka arayacağım.
+A: Ты вчера́ то же са́мое сказа́л!|Dün de aynısını söyledin!
+B: ?Сего́дня я не забу́ду. // Сего́дня я не забыва́л. // Вчера́ я позвоню́.|Bugün unutmayacağım.
+R Обеща́ние
+В понеде́льник Ди́ма сказа́л: «Я начну́ но́вую жизнь. Я бу́ду ра́но встава́ть и ка́ждый день бе́гать». Во вто́рник он встал в шесть, вы́пил стака́н воды́ и вы́шел на у́лицу. Шёл дождь. Ди́ма поду́мал и верну́лся домо́й. В сре́ду он купи́л дороги́е кроссо́вки. В четве́рг он прочита́л статью́ о спо́рте. В пя́тницу его́ жена́ спроси́ла: «Когда́ ты начнёшь?» — «Я уже́ на́чал! — отве́тил Ди́ма. — Подгото́вка — э́то то́же рабо́та».
+> Pazartesi Dima dedi ki: "Yeni bir hayata başlayacağım. Erken kalkacağım ve her gün koşacağım." Salı günü altıda kalktı, bir bardak su içti ve sokağa çıktı. Yağmur yağıyordu. Dima biraz düşündü ve eve döndü. Çarşamba pahalı spor ayakkabılar aldı. Perşembe spor hakkında bir makale okudu. Cuma karısı sordu: "Ne zaman başlayacaksın?" "Başladım bile!" diye cevapladı Dima. "Hazırlık da iştir."
+Q Dima salı günü neden eve döndü?|Yağmur yağıyordu|Ayakkabısı yoktu|Karısı çağırdı
+Q Çarşamba ne yaptı?|Spor ayakkabı aldı|Koştu|Makale okudu
+Q Dima'ya göre hazırlık nedir?|O da bir iştir|Gereksizdir|Dinlenmektir
+
+@b1u3|Görünüşün ince ayarı|Emir, olumsuzluk ve mastarla НСВ/СВ
+L
+# Mastardan önce kim var?
+| Kelime | Görünüş | Örnek |
+| начина́ть, конча́ть, продолжа́ть (başlamak, bitirmek, sürdürmek) | НСВ | Я на́чал **чита́ть**. |
+| люби́ть, привы́кнуть (sevmek, alışmak) | НСВ | Люблю́ **гуля́ть**. |
+| забы́ть, успе́ть (unutmak, yetişmek) | СВ | Я забы́л **купи́ть** хлеб. |
+| хоте́ть, мочь, на́до | ikisi de: süreç mi, sonuç mu? | Хочу́ **отдыха́ть**. / Хочу́ **отдохну́ть**. |
+! Mantık basit: bir süreç başlar ya da biter, fotoğraf başlamaz. Bu yüzden на́чал + НСВ.
+# Emir
+| Tek seferlik istek | СВ | Закро́йте дверь! |
+| Yasak, "yapma" | не + НСВ | Не закрыва́йте дверь! |
+| Kaza uyarısı | не + СВ | Не упади́! (Düşme sakın!) |
+| Davet, buyur etme | НСВ | Сади́тесь! Входи́те! |
+# нельзя́'nın iki yüzü
+нельзя́ + НСВ = yasak: Здесь нельзя́ **входи́ть**. нельзя́ + СВ = imkânsız: Дверь закры́та, **войти́** нельзя́.
+! Türkçede "giril**mez**" (yasak) ile "giril**emez**" (imkânsız) farkı tam olarak budur.
+# Olumsuz geçmiş
+Я не чита́л э́ту кни́гу = hiç okumadım. Я не прочита́л = okuyup bitiremedim (ama başlamıştım ya da niyetim vardı).
+P
+открыва́ть|откры́ть|açmak
+закрыва́ть|закры́ть|kapatmak
+отдыха́ть|отдохну́ть|dinlenmek
+отвеча́ть|отве́тить|cevap vermek
+спра́шивать|спроси́ть|sormak
+помога́ть|помо́чь|yardım etmek
+опа́здывать|опозда́ть|geç kalmak
+конча́ть|ко́нчить|bitirmek
+W
+откры́ть|açmak (СВ)|v
+закры́ть|kapatmak (СВ)|v
+отдохну́ть|dinlenmek (СВ)|v
+отве́тить|cevap vermek (СВ)|v
+спроси́ть|sormak (СВ)|v
+помо́чь|yardım etmek (СВ)|v
+опозда́ть|geç kalmak (СВ)|v
+успе́ть|yetişmek, yetiştirmek (СВ)|v
+привы́кнуть|alışmak (СВ)|v
+продолжа́ть|sürdürmek|v
+переста́ть|bırakmak, kesmek (СВ)|v
+про́бовать|denemek|v
+пора́|vakti geldi|x
+хва́тит|yeter|x
+осторо́жно|dikkat, dikkatlice|x
+волнова́ться|endişelenmek|v
+беспоко́иться|kaygılanmak|v
+шуме́ть|gürültü yapmak|v
+сове́т|tavsiye|m
+привы́чка|alışkanlık|f
+S
+Я на́чал учи́ть ру́сский язы́к.|Rusça öğrenmeye başladım. (erkek)
+Я забы́ла закры́ть окно́.|Pencereyi kapatmayı unuttum. (kadın)
+Не волну́йтесь, всё бу́дет хорошо́.|Endişelenmeyin, her şey iyi olacak.
+Закро́йте, пожа́луйста, дверь.|Kapıyı kapatın, lütfen.
+Не открыва́й окно́, хо́лодно!|Pencereyi açma, soğuk!
+Нам пора́ идти́.|Gitme vaktimiz geldi.
+Мы успе́ли купи́ть биле́ты.|Bilet almayı yetiştirdik.
+Он переста́л кури́ть.|Sigarayı bıraktı.
+Осторо́жно, не упади́!|Dikkat, düşme!
+F
+Она́ начала́ ___ о́перу.|*слу́шать / послу́шать / прослу́шать|O opera dinlemeye başladı. (kadın)|нача́ть'tan sonra her zaman НСВ.
+Я забы́л ___ ма́ме. (erkek)|*позвони́ть / звони́ть / звоню́|Anneme telefon etmeyi unuttum.|забы́ть + СВ.
+Не ___ э́ту дверь, там идёт экза́мен.|*открыва́йте / откро́йте / откры́ли|Bu kapıyı açmayın, içeride sınav var.|Yasak: не + НСВ.
+___, пожа́луйста, окно́, здесь жа́рко.|*Откро́йте / Открыва́ете / Не откро́йте|Pencereyi açın lütfen, burası sıcak.|Tek seferlik istek: СВ.
+Он привы́к ра́но ___.|*встава́ть / встать / вста́нет|O erken kalkmaya alıştı.|Alışkanlık: НСВ.
+Мы не успе́ли ___ отчёт.|*написа́ть / писа́ть / пи́шем|Raporu yetiştiremedik.|успе́ть + СВ.
+Здесь нельзя́ ___, э́то музе́й!|*фотографи́ровать / сфотографи́ровать / фотографи́рует|Burada fotoğraf çekmek yasak, burası müze!|Yasak: нельзя́ + НСВ.
+Я потеря́л ключ, и тепе́рь нельзя́ ___ дверь.|*откры́ть / открыва́ть / откро́ет|Anahtarı kaybettim, artık kapı açılamaz.|İmkânsız: нельзя́ + СВ.
+Переста́нь ___!|*шуме́ть / пошуме́ть / шуми́шь|Gürültü yapmayı kes!|переста́ть + НСВ.
+D Misafirlik
+A: Входи́те, сади́тесь, пожа́луйста!|Girin, oturun lütfen!
+B: ?Спаси́бо! Мо́жно откры́ть окно́? // Спаси́бо! Мо́жно откро́ет окно́? // Не упади́!|Teşekkürler! Pencereyi açabilir miyim?
+A: Коне́чно. Не забу́дьте пото́м закры́ть.|Elbette. Sonra kapatmayı unutmayın.
+B: ?Хорошо́, не забу́ду. // Хорошо́, забу́ду. // Хорошо́, закрыва́л.|Tamam, unutmam.
+A: Хоти́те чай?|Çay ister misiniz?
+B: ?Да, но че́рез час нам пора́ идти́. // Да, но че́рез час нам пора́ пойдём. // Нет, я начала́ пригото́вить.|Evet, ama bir saat sonra gitmemiz gerek.
+R Как я переста́ла опа́здывать
+Ра́ньше я всегда́ опа́здывала. Я начина́ла собира́ться за пять мину́т до вы́хода, забыва́ла взять ключи́ и́ли телефо́н и не успева́ла поза́втракать. Одна́жды я опозда́ла на экза́мен, и преподава́тель сказа́л: «Не извиня́йтесь. Про́сто переста́ньте боро́ться со вре́менем и начни́те дружи́ть с ним». С тех пор я ста́влю часы́ на де́сять мину́т вперёд. Снача́ла бы́ло стра́нно, но я привы́кла. Тепе́рь я да́же успева́ю вы́пить ко́фе. То́лько вот друзья́ всё ещё опа́здывают.
+> Eskiden hep geç kalırdım. Hazırlanmaya çıkmadan beş dakika önce başlar, anahtarı ya da telefonu almayı unutur ve kahvaltıya yetişemezdim. Bir gün sınava geç kaldım ve hoca dedi ki: "Özür dilemeyin. Sadece zamanla savaşmayı bırakın ve onunla dost olmaya başlayın." O zamandan beri saatimi on dakika ileri alıyorum. Başta tuhaftı ama alıştım. Artık kahve içmeye bile yetişiyorum. Gelgelelim arkadaşlarım hâlâ geç kalıyor.
+Q Hoca ne tavsiye etti?|Zamanla dost olmasını|Özür dilemesini|Daha erken yatmasını
+Q Anlatıcının çözümü ne?|Saati on dakika ileri almak|Kahvaltıyı atlamak|Anahtarı kapıda bırakmak
+Q Şimdi neye yetişebiliyor?|Kahve içmeye|Spor yapmaya|Gazete okumaya
+
+@b1u4|Geldim, girdim, çıktım|Önekli hareket fiilleri I: при-, у-, в-, вы-
+L
+# Önek yönü söyler
+Türkçede her yön için ayrı fiil var: gelmek, gitmek, girmek, çıkmak. Rusça **tek köke önek** takar. Lego gibi.
+| Önek | Yön | НСВ / СВ | Türkçe |
+| при- | varış | приходи́ть / прийти́ | gelmek |
+| у- | ayrılış | уходи́ть / уйти́ | (kalkıp) gitmek |
+| в(о)- | içeri | входи́ть / войти́ | girmek |
+| вы- | dışarı | выходи́ть / вы́йти | çıkmak |
+Araçla olunca kök değişir: приезжа́ть / прие́хать, уезжа́ть / уе́хать, въезжа́ть / въе́хать, выезжа́ть / вы́ехать.
+! Önek alınca "tek yönlü / çok yönlü" ayrımı biter, yerine НСВ / СВ gelir: ходи́ть soylular НСВ, идти́ soylular СВ olur.
+# Gelecek ve geçmiş
+прийти́: я приду́, ты придёшь; он пришёл, она́ пришла́. уйти́: я уйду́; он ушёл, она́ ушла́.
+# вы́шел mi, ушёл mü?
+Он **вы́шел** = dışarı çıktı, birazdan döner. Он **ушёл** = gitti, burada değil. Ofiste sekreterin bu iki cevabı arasında dağlar kadar fark vardır.
+# Edat uyumu
+прийти́ **в / на / к** (-e), уйти́ **из / с / от** (-den). Önek ile edat el ele gezer.
+P
+приходи́ть|прийти́|gelmek (yürüyerek)
+уходи́ть|уйти́|gitmek, ayrılmak (yürüyerek)
+входи́ть|войти́|girmek
+выходи́ть|вы́йти|çıkmak
+приезжа́ть|прие́хать|gelmek (araçla)
+уезжа́ть|уе́хать|gitmek, ayrılmak (araçla)
+V
+прийти́|gelmek (СВ, gelecek)|приду́ придёшь придёт придём придёте приду́т
+уе́хать|araçla gitmek (СВ, gelecek)|уе́ду уе́дешь уе́дет уе́дем уе́дете уе́дут
+W
+приходи́ть|gelmek (yürüyerek)|v
+уходи́ть|ayrılmak, gitmek (yürüyerek)|v
+входи́ть|girmek|v
+вы́йти|çıkmak (СВ)|v
+приезжа́ть|gelmek (araçla)|v
+уе́хать|araçla gitmek, ayrılmak (СВ)|v
+прилете́ть|uçakla gelmek (СВ)|v
+улете́ть|uçakla gitmek (СВ)|v
+гость|misafir|m
+го́сти|misafirler|p
+в го́сти|misafirliğe|x
+бага́ж|bagaj|m
+рейс|uçuş, sefer|m
+расписа́ние|tarife, program|n
+платфо́рма|peron|f
+прие́зд|varış (araçla)|m
+отъе́зд|ayrılış (araçla)|m
+опозда́ние|gecikme|n
+во́время|zamanında|x
+наве́рное|galiba, herhalde|x
+че́рез час|bir saat sonra|x
+час наза́д|bir saat önce|x
+S
+Я приду́ че́рез час.|Bir saat sonra gelirim.
+Она́ уже́ ушла́ с рабо́ты.|O işten çoktan çıktı. (gitti, kadın)
+Он вы́шел из ко́мнаты на мину́ту.|Bir dakikalığına odadan çıktı.
+Когда́ прие́дут го́сти?|Misafirler ne zaman gelecek? (araçla)
+Мы уе́хали из го́рода у́тром.|Şehirden sabah ayrıldık. (araçla)
+Войди́те, дверь откры́та!|Girin, kapı açık!
+Самолёт прилете́л во́время.|Uçak zamanında geldi.
+Ка́ждое ле́то они́ приезжа́ют к нам.|Her yaz bize gelirler. (araçla)
+Я вы́шла из до́ма час наза́д.|Evden bir saat önce çıktım. (kadın)
+F
+Дире́ктора нет, он ___ домо́й.|*ушёл / пришёл / вошёл|Müdür yok, eve gitti.|Ayrılış: у-.
+Здра́вствуйте! ___, пожа́луйста!|*Входи́те / Уходи́те / Уезжа́йте|Merhaba! Girin lütfen!|İçeri: в-.
+Он ___ на пять мину́т, подожди́те.|*вы́шел / ушёл / уе́хал|Beş dakikalığına çıktı, bekleyin.|Kısa süreli, dönecek: вы́шел.
+Моя́ подру́га ___ из Москвы́ вчера́ ве́чером, встре́тили её на вокза́ле.|*прие́хала / уе́хала / ушла́|Arkadaşım dün akşam Moskova'dan geldi, onu garda karşıladık.|Varış + araç: прие́хала.
+По́езд ___ че́рез де́сять мину́т.|*придёт / войдёт / вы́йдет|Tren on dakika sonra gelecek.|Varış, taşıtın kendisi: придёт.
+Она́ ___ из магази́на с больши́м паке́том.|*вы́шла / вошла́ / пришла́ в|Mağazadan büyük bir poşetle çıktı.|из + dışarı: вы-.
+За́втра мы ___ в Анкару́ на неде́лю.|*уезжа́ем / вхо́дим / прихо́дим|Yarın bir haftalığına Ankara'ya gidiyoruz.|Araçla ayrılış: уезжа́ть.
+Он ка́ждый день ___ на рабо́ту в де́вять.|*прихо́дит / придёт / пришёл|O her gün işe dokuzda gelir.|Tekrar: НСВ прихо́дит.
+Мы ушли́ ___ конце́рта ра́но.|*с / из / от|Konserden erken ayrıldık.|на конце́рт → с конце́рта.
+D Karşılama
+A: Алло́! Ты уже́ прие́хал?|Alo! Geldin mi?
+B: ?Да, я уже́ на вокза́ле. // Да, я уже́ уе́хал. // Да, я вхожу́ в Анкару́ за́втра.|Evet, gardayım bile.
+A: Я вы́шла из до́ма де́сять мину́т наза́д.|Evden on dakika önce çıktım.
+B: ?Хорошо́, я жду тебя́ у вы́хода. // Хорошо́, я ушёл от тебя́. // Хорошо́, я жду тебе́ вы́ход.|Tamam, seni çıkışta bekliyorum.
+A: А когда́ ты уезжа́ешь?|Peki ne zaman dönüyorsun?
+B: ?Че́рез неде́лю. // Неде́лю наза́д уе́ду. // Я приду́ вчера́.|Bir hafta sonra.
+R Го́сти
+Го́сти должны́ бы́ли прийти́ в семь. В шесть я вы́шел в магази́н, а когда́ верну́лся, у две́ри уже́ стоя́ла тётя Га́ля с пирого́м. «Я прие́хала пора́ньше, что́бы помо́чь», — сказа́ла она́ и вошла́ на ку́хню. В семь пришли́ друзья́, в во́семь прие́хал брат с детьми́. Бы́ло шу́мно и ве́село. В полови́не двена́дцатого все ушли́, то́лько тётя Га́ля сиде́ла на ку́хне и пила́ чай. «После́дний авто́бус уже́ ушёл, — сказа́ла она́. — Наве́рное, я уе́ду за́втра». Она́ уе́хала че́рез две неде́ли.
+> Misafirler yedide gelecekti. Altıda markete çıktım, döndüğümde Galya teyze elinde börekle kapıda duruyordu. "Yardım etmek için biraz erken geldim," dedi ve mutfağa girdi. Yedide arkadaşlar geldi, sekizde kardeşim çocuklarıyla geldi. Gürültülü ve neşeliydi. On bir buçukta herkes gitti, yalnızca Galya teyze mutfakta oturmuş çay içiyordu. "Son otobüs gitti bile," dedi. "Herhalde yarın giderim." İki hafta sonra gitti.
+Q Galya teyze neden erken geldi?|Yardım etmek için|Otobüsü kaçırdığı için|Saati karıştırdığı için
+Q Saat sekizde kim geldi?|Kardeşi ve çocukları|Arkadaşlar|Galya teyze
+Q Galya teyze gerçekte ne zaman gitti?|İki hafta sonra|Ertesi gün|O gece
+
+@b1u5|Uğramak, geçmek, taşımak|Önekli hareket fiilleri II
+L
+# Lego kutusunun kalanı
+| Önek | Anlam | Örnek | Türkçe |
+| под(о)- | yanına yaklaşma | подойти́ к окну́ | pencereye yaklaşmak |
+| от(о)- | yanından uzaklaşma | отойти́ от окна́ | pencereden uzaklaşmak |
+| до- | bir noktaya kadar varma | дойти́ до па́рка | parka kadar varmak |
+| пере- | karşıya geçme | перейти́ у́лицу | caddeyi geçmek |
+| за- | yol üstü uğrama | зайти́ в апте́ку | eczaneye uğramak |
+| про- | içinden, önünden geçme | пройти́ ми́мо до́ма | evin önünden geçmek |
+! Bu önekler başka fiillerde de yaşar: **пере**вести́ (karşıya geçirmek → çeviri yapmak), **под**писа́ть (altına yazmak → imzalamak). Türkçedeki "geçirmek / altına atmak" mecazlarıyla aynı akıl.
+# Taşımak da ikiye ayrılır
+| Şu an, tek yön | Düzenli | Türkçe |
+| нести́ | носи́ть | (elde) taşımak |
+| везти́ | вози́ть | (araçla) taşımak |
+| вести́ | води́ть | (yürüterek) götürmek |
+принести́ = getirmek (elde), привезти́ = getirmek (araçla), привести́ = (birini) getirmek. Türkçedeki "getir / götür" farkını при- / у- önekleri yapar.
+! носи́ть ayrıca "giymek" (sürekli) demektir: Она́ но́сит очки́.
+P
+подходи́ть|подойти́|yaklaşmak
+доходи́ть|дойти́|-e kadar varmak
+переходи́ть|перейти́|karşıya geçmek
+заходи́ть|зайти́|uğramak
+проходи́ть|пройти́|geçmek
+приноси́ть|принести́|getirmek (elde)
+привози́ть|привезти́|getirmek (araçla)
+переводи́ть|перевести́|çevirmek (dil)
+W
+подойти́|yaklaşmak (СВ)|v
+отойти́|uzaklaşmak (СВ)|v
+дойти́|-e kadar varmak (СВ)|v
+перейти́|karşıya geçmek (СВ)|v
+зайти́|uğramak (СВ)|v
+пройти́|geçmek (СВ)|v
+нести́|elde taşımak (şu an)|v
+везти́|araçla taşımak (şu an)|v
+вести́|götürmek; yönetmek|v
+принести́|getirmek (elde, СВ)|v
+привезти́|getirmek (araçla, СВ)|v
+перевести́|çevirmek (dil, СВ)|v
+перево́дчик|çevirmen|m
+перево́д|çeviri|m
+пешехо́д|yaya|m
+светофо́р|trafik ışığı|m
+у́гол|köşe|m
+сторона́|taraf|f
+ми́мо|önünden, yanından|x
+че́рез|içinden; sonra|x
+вдоль|boyunca|x
+паке́т|poşet, paket|m
+чемода́н|bavul|m
+S
+Подойди́те к окну́, пожа́луйста.|Pencereye yaklaşın, lütfen.
+По доро́ге домо́й я зайду́ в апте́ку.|Eve giderken eczaneye uğrayacağım.
+Перейди́те у́лицу и иди́те пря́мо.|Caddeyi geçin ve düz gidin.
+Мы дошли́ до реки́ за час.|Nehre bir saatte vardık.
+Официа́нт принёс нам чай.|Garson bize çay getirdi.
+Она́ привезла́ пода́рки из Росси́и.|Rusya'dan hediyeler getirdi. (kadın)
+Кто перевёл э́тот рома́н?|Bu romanı kim çevirdi?
+Он ведёт сы́на в шко́лу.|Oğlunu okula götürüyor.
+Мы прошли́ ми́мо твоего́ до́ма.|Senin evinin önünden geçtik.
+F
+Осторо́жно ___ у́лицу!|*переходи́те / подходи́те / заходи́те|Caddeyi dikkatle geçin!|Karşıya geçme: пере-.
+Он ___ к ка́ссе и купи́л биле́т.|*подошёл / отошёл / перешёл|Gişeye yaklaştı ve bilet aldı.|к + yaklaşma: под-.
+По́сле рабо́ты я ___ к дру́гу на полчаса́.|*зайду́ / дойду́ / отойду́|İşten sonra yarım saatliğine arkadaşıma uğrayacağım.|Kısa uğrama: за-.
+___ от окна́, там хо́лодно!|*Отойди́ / Подойди́ / Зайди́|Pencereden uzaklaş, orası soğuk!|от + uzaklaşma: от-.
+Как мне ___ до музе́я?|*дойти́ / зайти́ / перейти́|Müzeye kadar nasıl yürürüm?|до + varma: до-.
+Мы ___ ми́мо шко́лы.|*прошли́ / пришли́ / ушли́|Okulun önünden geçtik.|ми́мо: про-.
+Почтальо́н ___ письмо́.|*принёс / привёл / перевёз|Postacı mektup getirdi.|Elde taşınan şey: нести́ → принёс.
+Она́ ___ на ве́чер бра́та.|*привела́ / принесла́ / привезла́ паке́т|Partiye erkek kardeşini getirdi.|Yürüyen kişi: вести́ → привела́.
+Грузови́к ___ ме́бель.|*везёт / несёт / ведёт|Kamyon mobilya taşıyor.|Araçla: везти́.
+D Yol sorma
+A: Извини́те, как дойти́ до теа́тра?|Affedersiniz, tiyatroya nasıl yürünür?
+B: ?Дойди́те до угла́ и перейди́те у́лицу. // Уйди́те от теа́тра и привези́те у́лицу. // Зайди́те с теа́тра.|Köşeye kadar yürüyün ve caddeyi geçin.
+A: А пото́м?|Peki sonra?
+B: ?Пройди́те ми́мо апте́ки, теа́тр бу́дет спра́ва. // Принеси́те апте́ку напра́во. // Вы пришли́ вчера́.|Eczanenin önünden geçin, tiyatro sağda olacak.
+A: Мо́жно по доро́ге где́-нибудь вы́пить ко́фе?|Yolda bir yerde kahve içilebilir mi?
+B: ?Да, зайди́те в кафе́ на углу́. // Да, отойди́те в кафе́. // Да, переведи́те ко́фе.|Evet, köşedeki kafeye uğrayın.
+R Перево́дчик
+Ле́йла — перево́дчица. Вчера́ она́ должна́ была́ принести́ в изда́тельство свой пе́рвый перево́д. У́тром она́ вы́шла из до́ма, зашла́ в кафе́ за ко́фе, перешла́ пло́щадь и уже́ подошла́ к метро́, когда́ поняла́: па́пка с перево́дом оста́лась в кафе́! Она́ побежа́ла наза́д. К ней подошёл официа́нт: «Э́то ва́ше? Я прочита́л две страни́цы. О́чень хорошо́ переведено́, но на второ́й страни́це есть оши́бка». Он был прав. Тепе́рь Ле́йла снача́ла прино́сит все перево́ды в э́то кафе́.
+> Leyla bir çevirmen. Dün yayınevine ilk çevirisini götürmesi gerekiyordu. Sabah evden çıktı, kahve için kafeye uğradı, meydanı geçti ve tam metroya yaklaşmışken fark etti: çevirinin dosyası kafede kalmıştı! Geri koştu. Garson yanına geldi: "Bu sizin mi? İki sayfa okudum. Çok iyi çevrilmiş ama ikinci sayfada bir hata var." Haklıydı. Artık Leyla bütün çevirileri önce bu kafeye getiriyor.
+Q Leyla dosyayı nerede unuttu?|Kafede|Metroda|Yayınevinde
+Q Garson ne fark etti?|İkinci sayfada bir hata|Eksik bir sayfa|Yanlış bir isim
+Q Leyla şimdi ne yapıyor?|Çevirileri önce kafeye getiriyor|Artık kafeye uğramıyor|Garsonla yayınevinde çalışıyor
+
+@b1u6|... olan kitap|который: -en, -dik ve ki'li cümleler
+L
+# Türkçe öne sıkıştırır, Rusça arkaya açar
+"**Dün aldığım** kitap" → кни́га, **кото́рую я купи́л вчера́**. Türkçede sıfat-fiil ismin önünde durur; Rusçada isim önce gelir, açıklama arkadan.
+Çeviri tarifi: 1) ismi söyle, 2) virgül, 3) кото́рый, 4) normal bir cümle kur.
+# кото́рый iki patrona çalışır
+**Cinsiyet ve sayı** öndeki isimden, **hal** kendi cümlesinden gelir.
+| Türkçe | Rusça | Hal |
+| orada **oturan** kız | де́вушка, кото́рая там сиди́т | yalın |
+| **gördüğüm** kız | де́вушка, кото́рую я ви́дел | -i |
+| **telefon ettiğim** kız | де́вушка, кото́рой я звони́л | -e |
+| **birlikte çalıştığım** kız | де́вушка, с кото́рой я рабо́таю | ile |
+| **hakkında konuştuğum** kız | де́вушка, о кото́рой я говори́л | hakkında |
+Çekimi sıfat gibidir: кото́рый, кото́рого, кото́рому, кото́рым, кото́ром; dişil кото́рая, кото́рой, кото́рую; çoğul кото́рые, кото́рых, кото́рым, кото́рыми.
+! Edat кото́рый'ın **önüne** gelir: го́род, **в кото́ром** я живу́ (yaşadığım şehir). Türkçede bu "-de" ortadan kaybolur, Rusçada mutlaka söylenir.
+W
+кото́рый|-en, -dik (ki o)|x
+знако́мый|tanıdık|m
+незнако́мый|yabancı, tanınmayan|adj
+изве́стный|ünlü, bilinen|adj
+популя́рный|popüler|adj
+актёр|oyuncu (aktör)|m
+режиссёр|yönetmen|m
+геро́й|kahraman|m
+сюже́т|konu, olay örgüsü|m
+сце́на|sahne|f
+роль|rol|f
+спекта́кль|tiyatro oyunu|m
+зри́тель|seyirci|m
+карти́на|tablo, resim|f
+па́мятник|anıt|m
+сове́тский|Sovyet|adj
+совреме́нный|çağdaş, modern|adj
+сло́жный|karmaşık, zor|adj
+просто́й|basit|adj
+случи́ться|olmak, başa gelmek (СВ)|v
+происходи́ть|meydana gelmek|v
+впечатле́ние|izlenim|n
+S
+Э́то кни́га, кото́рую я купи́л вчера́.|Bu, dün aldığım kitap. (erkek)
+Го́род, в кото́ром я живу́, нахо́дится на мо́ре.|Yaşadığım şehir deniz kıyısında.
+Я зна́ю актёра, кото́рый игра́ет э́ту роль.|Bu rolü oynayan oyuncuyu tanıyorum.
+Где ключи́, кото́рые лежа́ли на столе́?|Masada duran anahtarlar nerede?
+Подру́га, с кото́рой я живу́, у́чится на врача́.|Birlikte yaşadığım arkadaşım doktorluk okuyor.
+Фильм, о кото́ром все говоря́т, мне не понра́вился.|Herkesin bahsettiği film hoşuma gitmedi.
+Челове́к, кото́рому я звони́л, не отвеча́ет.|Aradığım kişi cevap vermiyor.
+Э́то па́мятник писа́телю, кото́рого я люблю́.|Bu, sevdiğim yazarın anıtı.
+F
+Э́то студе́нт, ___ живёт ря́дом.|*кото́рый / кото́рого / кото́рая|Bu, yanda oturan öğrenci.|Kendi cümlesinde özne: yalın.
+Кни́га, ___ ты мне дал, о́чень интере́сная.|*кото́рую / кото́рая / кото́рой|Bana verdiğin kitap çok ilginç.|"Kitabı verdin": -i hali, dişil.
+Го́род, в ___ я роди́лся, ма́ленький.|*кото́ром / кото́рый / кото́рого|Doğduğum şehir küçük.|Где? в кото́ром.
+Лю́ди, с ___ я рабо́таю, о́чень до́брые.|*кото́рыми / кото́рых / кото́рые|Birlikte çalıştığım insanlar çok iyi kalpli.|с + araç hali, çoğul.
+Друг, ___ я помога́ю, живёт в Каза́ни.|*кото́рому / кото́рого / кото́рый|Yardım ettiğim arkadaşım Kazan'da yaşıyor.|помога́ть "kime?" ister.
+Э́то пе́сня, о ___ я говори́ла.|*кото́рой / кото́рую / кото́рая|Bu, bahsettiğim şarkı.|о + bulunma, dişil.
+Де́вушка, ___ стои́т у окна́, — моя́ сестра́.|*кото́рая / кото́рую / кото́рый|Pencerenin yanında duran kız, kız kardeşim.|Özne, dişil: кото́рая.
+Э́то актёр, ___ я ви́дел в теа́тре.|*кото́рого / кото́рый / кото́рому|Bu, tiyatroda gördüğüm oyuncu.|"Oyuncuyu gördüm": canlı eril -i hali.
+D Film sohbeti
+A: Ты по́мнишь фильм, кото́рый мы смотре́ли в суббо́ту?|Cumartesi izlediğimiz filmi hatırlıyor musun?
+B: ?Да, о челове́ке, кото́рый потеря́л па́мять. // Да, о челове́ке, кото́рого потеря́л па́мять. // Да, кото́рый фильм.|Evet, hafızasını kaybeden adam hakkındaki.
+A: Режиссёр, кото́рый его́ снял, изве́стный?|Onu çeken yönetmen ünlü mü?
+B: ?Да, э́то режиссёр, о кото́ром я тебе́ расска́зывала. // Да, э́то режиссёр, кото́рую я тебе́ расска́зывала. // Да, сюже́т просто́й.|Evet, sana anlattığım yönetmen o.
+A: А актри́са, с кото́рой он рабо́тает?|Peki birlikte çalıştığı aktris?
+B: ?Она́ игра́ет в теа́тре, кото́рый нахо́дится в це́нтре. // Она́ игра́ет в теа́тре, кото́рая в це́нтре. // Она́ кото́рой актри́са.|Merkezdeki tiyatroda oynuyor.
+R Карти́на
+В музе́е, кото́рый нахо́дится на на́шей у́лице, есть карти́на, пе́ред кото́рой всегда́ стоя́т лю́ди. На ней нет ни изве́стного геро́я, ни краси́вого мо́ря. Там про́сто же́нщина, кото́рая смо́трит в окно́. Стари́к, с кото́рым я одна́жды говори́ла в музе́е, сказа́л мне: «Зна́ете, почему́ все стоя́т? Ка́ждый ду́мает о том, кого́ она́ ждёт. Карти́на, кото́рая даёт отве́ты, ску́чная. А э́та задаёт вопро́с». С тех пор я ча́сто захожу́ в музе́й, что́бы поду́мать о челове́ке, кото́рого я не ви́жу на карти́не.
+> Sokağımızdaki müzede, önünde her zaman insanların durduğu bir tablo var. Üzerinde ne ünlü bir kahraman ne güzel bir deniz var. Sadece pencereden bakan bir kadın. Bir gün müzede konuştuğum yaşlı bir adam bana dedi ki: "Herkes neden duruyor, biliyor musunuz? Herkes onun kimi beklediğini düşünüyor. Cevap veren tablo sıkıcıdır. Bu ise soru soruyor." O zamandan beri, tabloda görmediğim insanı düşünmek için sık sık müzeye uğruyorum.
+Q Tabloda ne var?|Pencereden bakan bir kadın|Güzel bir deniz|Ünlü bir kahraman
+Q Yaşlı adama göre insanlar neden duruyor?|Kadının kimi beklediğini düşündükleri için|Tablo çok ünlü olduğu için|Ressamı tanıdıkları için
+Q Yaşlı adama göre hangi tablo sıkıcıdır?|Cevap veren|Soru soran|İnsansız olan
+
+@b1u7|-mek için, -mesini istemek|чтобы ve dolaylı anlatım
+L
+# что́бы'nın iki yüzü
+**1. Amaç, özne aynı:** что́бы + mastar = -mek için.
+Я учу́ ру́сский, **что́бы чита́ть** Че́хова. (Çehov okumak için.)
+**2. Özne farklı:** что́бы + **geçmiş zaman** = -sin diye, -mesini.
+Я хочу́, **что́бы ты пришёл**. (Gelmeni istiyorum.)
+! Fiil geçmiş zamanda ama anlam geçmiş değil! Türkçede "gel**di** mi gideriz" derken -di geleceği anlatır ya, aynı hile.
+# хочу́, что́бы: "istemek" başkası için olunca
+| Kendim için | Я хочу́ пойти́. | Gitmek istiyorum. |
+| Başkası için | Я хочу́, что́бы он пошёл. | Onun gitmesini istiyorum. |
+# что mu, что́бы mı?
+| Он сказа́л, **что** придёт. | Geleceğini söyledi. (bilgi) |
+| Он сказа́л, **что́бы** я пришёл. | Gelmemi söyledi. (istek) |
+Türkçede bu fark -**eceğini** / -**memi** eklerinde saklıdır.
+# Dolaylı soru: ли
+"Gelip gelmeyeceğini bilmiyorum" → Я не зна́ю, **придёт ли** он. Türkçedeki -ip -me kalıbının yerine fiil + **ли**. Sorulan kelime cümlenin başına geçer.
+! Rusçada dolaylı anlatımda zaman kaydırılmaz: "Hasta olduğunu söyledi" → Он сказа́л, что он **бо́лен** (şimdiki zaman). Bu da Türkçeye yakın.
+W
+что́бы|için, -sin diye|x
+проси́ть|rica etmek|v
+попроси́ть|rica etmek (СВ)|v
+тре́бовать|talep etmek|v
+сове́товать|tavsiye etmek|v
+разреша́ть|izin vermek|v
+запреща́ть|yasaklamak|v
+цель|amaç, hedef|f
+жела́ние|dilek, istek|n
+про́сьба|rica|f
+разреше́ние|izin|n
+пра́во|hak|n
+ли|-ip -mediği (soru eki)|x
+ва́жно|önemli|x
+необходи́мо|zorunlu, gerekli|x
+сообщи́ть|bildirmek (СВ)|v
+передава́ть|iletmek|v
+приве́т|selam|m
+мне́ние|fikir, görüş|n
+согласи́ться|razı olmak, katılmak (СВ)|v
+отказа́ться|reddetmek (СВ)|v
+S
+Я хочу́, что́бы ты позвони́л ма́ме.|Anneni aramanı istiyorum. (erkeğe)
+Она́ прие́хала, что́бы учи́ться.|Okumak için geldi. (kadın)
+Он сказа́л, что придёт в семь.|Yedide geleceğini söyledi.
+Врач сказа́л, что́бы я бо́льше отдыха́ла.|Doktor daha çok dinlenmemi söyledi. (kadın)
+Я не зна́ю, до́ма ли он.|Onun evde olup olmadığını bilmiyorum.
+Попроси́ его́, что́бы он говори́л ме́дленнее.|Ondan daha yavaş konuşmasını rica et.
+Ва́жно, что́бы все по́няли пра́вило.|Herkesin kuralı anlaması önemli.
+Они́ спроси́ли, говорю́ ли я по-ру́сски.|Rusça konuşup konuşmadığımı sordular.
+F
+Я хочу́, ___ ты пришла́.|*что́бы / что / е́сли|Gelmeni istiyorum.|İstek, farklı özne: что́бы.
+Я ду́маю, ___ он до́ма.|*что / что́бы / ли|Bence o evde.|Bilgi: что.
+Ма́ма хо́чет, что́бы я ___ врачо́м. (kadın)|*ста́ла / ста́ну / стать|Annem doktor olmamı istiyor.|Farklı özne: что́бы + geçmiş zaman.
+Я взял слова́рь, что́бы ___ статью́.|*перевести́ / перевёл / переведу́|Makaleyi çevirmek için sözlük aldım.|Özne aynı: что́бы + mastar.
+Он спроси́л, ___ ли я Москву́.|*люблю́ / люби́ть / что люблю́|Moskova'yı sevip sevmediğimi sordu.|Fiil başa, ardından ли.
+Преподава́тель попроси́л, что́бы мы ___ гро́мче.|*говори́ли / говори́м / бу́дем говори́ть|Hoca daha yüksek sesle konuşmamızı rica etti.|что́бы + geçmiş zaman biçimi.
+Он сказа́л, ___ я купи́л хлеб по доро́ге.|*что́бы / что / кото́рый|Yolda ekmek almamı söyledi.|Emir aktarımı: что́бы.
+Она́ не зна́ет, ___ мы за́втра.|*придём ли / ли придём / что́бы придём|Yarın gelip gelmeyeceğimizi bilmiyor. (kadın)|ли her zaman ikinci sıradadır.
+D Rica
+A: Заче́м ты у́чишь ру́сский?|Neden Rusça öğreniyorsun?
+B: ?Что́бы чита́ть Че́хова в оригина́ле. // Что чита́ть Че́хова. // Что́бы я чита́ю Че́хова.|Çehov'u aslından okumak için.
+A: Ты хо́чешь, что́бы я помога́л тебе́?|Sana yardım etmemi ister misin?
+B: ?Да, я хочу́, что́бы мы говори́ли то́лько по-ру́сски. // Да, я хочу́, что мы говори́м по-ру́сски. // Да, я хочу́ ты говори́ть.|Evet, sadece Rusça konuşmamızı istiyorum.
+A: Не зна́ю, смогу́ ли я!|Yapabilir miyim, bilmiyorum!
+B: ?Ва́жно, что́бы мы попро́бовали. // Ва́жно, что мы про́бовать. // Ва́жно ли сюже́т.|Denememiz önemli.
+R Запи́ска
+Ве́чером я нашла́ на столе́ запи́ску. «Ма́ма звони́ла и проси́ла, что́бы ты ей перезвони́ла. Сосе́д спра́шивал, есть ли у нас молото́к. Я сказа́л, что не зна́ю. Ещё приходи́л како́й-то челове́к и хоте́л, что́бы ты подписа́ла докуме́нт, но не сказа́л, како́й. Кот про́сит, что́бы его́ накорми́ли. Я ушёл в магази́н, что́бы купи́ть всё, что ты проси́ла, но забы́л спи́сок. Позвони́ мне и скажи́, что купи́ть. P.S. Телефо́н я то́же забы́л».
+> Akşam masada bir not buldum. "Annen aradı ve onu geri aramanı rica etti. Komşu çekicimiz olup olmadığını sordu. Bilmediğimi söyledim. Bir de bir adam geldi, bir belge imzalamanı istedi ama hangisi olduğunu söylemedi. Kedi doyurulmasını rica ediyor. İstediğin her şeyi almak için markete gittim ama listeyi unuttum. Beni ara ve ne alacağımı söyle. Not: Telefonu da unuttum."
+Q Komşu ne sordu?|Çekiç olup olmadığını|Belgenin nerede olduğunu|Annesinin aradığını
+Q Annesi ne istedi?|Geri aramasını|Markete gitmesini|Belgeyi imzalamasını
+Q Bu notun sorunu ne?|Yazan kişi telefonunu da unutmuş|Annesi yanlış numarayı aramış|Kedi kaçmış
+
+@b1u8|Eğer, keşke, -se de|е́сли, е́сли бы, хотя́
+L
+# Gerçek koşul: е́сли
+Е́сли за́втра бу́дет дождь, мы оста́немся до́ма. (Yarın yağmur yağarsa evde kalacağız.)
+! Türkçede -sa/-se alan fiil zaman göstermez. Rusçada gelecek için **gelecek zaman** şarttır: е́сли **бу́дет**, "е́сли есть" değil.
+# Hayali koşul: е́сли бы + geçmiş … бы + geçmiş
+Е́сли **бы** у меня́ **бы́ло** вре́мя, я **бы пое́хал** в Росси́ю.
+Tek kalıp iki Türkçe anlam taşır:
+| Vaktim olsa giderdim. | (şimdi, hayal) |
+| Vaktim olsaydı giderdim. | (geçmiş, pişmanlık) |
+Hangisi olduğunu bağlam söyler. Türkçe burada Rusçadan **daha hassas**, tadını çıkar.
+# бы tek başına
+Nazik istek: Я **хоте́л бы** заказа́ть сто́лик (bir masa ayırtmak isterdim). Dilek: Хорошо́ **бы** отдохну́ть (dinlensek iyi olurdu).
+# хотя́ = -dığı halde, -se de
+**Хотя́** бы́ло хо́лодно, мы гуля́ли. (Hava soğuk olduğu halde gezdik.)
+несмотря́ на + belirtme: Несмотря́ на дождь, мы гуля́ли. (Yağmura rağmen.)
+W
+е́сли бы|-seydi, -se|x
+хотя́|-dığı halde, -se de|x
+несмотря́ на|-e rağmen|x
+ина́че|yoksa, aksi halde|x
+возмо́жность|imkân, olasılık|f
+усло́вие|koşul|n
+слу́чай|durum, olay|m
+уда́ча|şans, başarı|f
+сча́стье|mutluluk|n
+жаль|yazık, ne yazık ki|x
+жале́ть|pişman olmak, acımak|v
+рискова́ть|risk almak|v
+измени́ть|değiştirmek (СВ)|v
+оста́ться|kalmak (СВ)|v
+перее́хать|taşınmak (СВ)|v
+вы́играть|kazanmak (СВ)|v
+проигра́ть|kaybetmek, yenilmek (СВ)|v
+лотере́я|piyango|f
+бога́тый|zengin|adj
+бе́дный|fakir, zavallı|adj
+счастли́вый|mutlu|adj
+свобо́да|özgürlük|f
+S
+Е́сли бу́дет вре́мя, я позвоню́.|Vakit olursa ararım.
+Е́сли бы я был бога́тым, я бы купи́л о́стров.|Zengin olsam bir ada alırdım. (erkek)
+Я хоте́ла бы заказа́ть сто́лик.|Bir masa ayırtmak isterdim. (kadın)
+Хотя́ он уста́л, он продолжа́л рабо́тать.|Yorulduğu halde çalışmaya devam etti.
+Несмотря́ на дождь, мы пошли́ гуля́ть.|Yağmura rağmen gezmeye çıktık.
+Е́сли бы ты позвони́л, я бы пришла́.|Arasaydın gelirdim. (kadın)
+Жаль, что ты не был с на́ми.|Bizimle olmaman ne yazık. (erkeğe)
+Поторопи́сь, ина́че мы опозда́ем!|Acele et, yoksa geç kalacağız!
+F
+Е́сли за́втра ___ дождь, мы оста́немся до́ма.|*бу́дет / есть / был бы|Yarın yağmur yağarsa evde kalacağız.|Gelecekteki gerçek koşul: gelecek zaman.
+Е́сли бы у меня́ ___ де́ньги, я бы путеше́ствовал.|*бы́ли / бу́дут / есть|Param olsa seyahat ederdim.|е́сли бы + geçmiş biçim.
+Е́сли бы я знал, я ___ не пришёл.|*бы / бу́ду / что́бы|Bilseydim gelmezdim.|İkinci yarıda da бы gerekir.
+___ бы́ло по́здно, мы продолжа́ли говори́ть.|*Хотя́ / Е́сли / Что́бы|Geç olduğu halde konuşmaya devam ettik.|Zıtlık: хотя́.
+Несмотря́ на ___, он пришёл.|*боле́знь / боле́зни / боле́знью|Hastalığına rağmen geldi.|несмотря́ на + belirtme (ь'li dişil değişmez).
+Я ___ бы попроси́ть вас о по́мощи. (erkek)|*хоте́л / хочу́ / хоте́ть|Sizden yardım rica etmek isterdim.|Nazik istek: хоте́л бы.
+Возьми́ зонт, ___ промо́кнешь.|*ина́че / хотя́ / что́бы|Şemsiye al, yoksa ıslanırsın.|"Yoksa": ина́че.
+Е́сли ты ___, скажи́ мне. (gelecek)|*придёшь / пришёл бы / прийти́|Gelirsen bana söyle.|Gerçek koşul: gelecek zaman.
+D Hayaller
+A: Что бы ты сде́лал, е́сли бы вы́играл миллио́н?|Bir milyon kazansan ne yapardın?
+B: ?Я бы купи́л дом у мо́ря. // Я куплю́ бы дом у мо́ря. // Я бу́ду купи́л дом.|Deniz kıyısında bir ev alırdım.
+A: А рабо́тал бы?|Peki çalışır mıydın?
+B: ?Да, хотя́ не ка́ждый день. // Да, е́сли не ка́ждый день бы. // Да, несмотря́ ка́ждый день.|Evet, her gün olmasa da.
+A: А е́сли не вы́играешь?|Ya kazanmazsan?
+B: ?Тогда́ бу́ду рабо́тать ка́ждый день! // Тогда́ я бы вы́играл вчера́! // Тогда́ хотя́ рабо́та!|O zaman her gün çalışacağım!
+R Е́сли бы не дождь
+Е́сли бы в тот день не́ было дождя́, я бы пошла́ домо́й пешко́м. Е́сли бы я пошла́ пешко́м, я бы не зашла́ в кни́жный магази́н, что́бы подожда́ть. А е́сли бы я не зашла́ туда́, я бы не взяла́ с по́лки ту же кни́гу, что и он. Мы о́ба потяну́ли её к себе́. «Извини́те, — сказа́л он, — хотя́ я уви́дел её пе́рвым, возьми́те её вы». Кни́га была́ ску́чная, и я не дочита́ла её. Но мы жена́ты уже́ двена́дцать лет. Несмотря́ на э́то, мы до сих пор спо́рим, кто пе́рвым уви́дел кни́гу.
+> O gün yağmur yağmasaydı eve yürüyerek giderdim. Yürüyerek gitseydim, beklemek için kitapçıya uğramazdım. Oraya uğramasaydım da raftan onunla aynı kitabı almazdım. İkimiz de kitabı kendimize çektik. "Affedersiniz," dedi, "ilk ben gördüğüm halde, onu siz alın." Kitap sıkıcıydı, bitirmedim. Ama on iki yıldır evliyiz. Buna rağmen kitabı ilk kimin gördüğünü hâlâ tartışıyoruz.
+Q Anlatıcı kitapçıya neden girdi?|Yağmurun dinmesini beklemek için|Belirli bir kitap almak için|Biriyle buluşmak için
+Q Kitap nasıldı?|Sıkıcı|Çok ilginç|Pahalı
+Q Hâlâ ne hakkında tartışıyorlar?|Kitabı ilk kimin gördüğü|Kitabın kimde kalacağı|Yağmurun ne zaman dindiği
+
+@b1u9|Bence, öte yandan|Fikir belirtme ve tartışma
+L
+# Fikrini söylemenin merdiveni
+| Rusça | Türkçe | Güç |
+| мне ка́жется, что… | bana öyle geliyor ki | yumuşak |
+| по-мо́ему / я ду́маю, что… | bence | orta |
+| я счита́ю, что… | kanımca, görüşüm şu ki | güçlü |
+| я уве́рен(а), что… | eminim ki | çok güçlü |
+| с мое́й то́чки зре́ния | benim bakış açımdan | resmi |
+# Katılmak ve katılmamak
+Я согла́сен / согла́сна с ва́ми (size katılıyorum). Вы пра́вы (haklısınız). Я не согла́сен (katılmıyorum). Э́то спо́рный вопро́с (tartışmalı bir konu).
+! согла́сен, прав, уве́рен, гото́в, за́нят: **kısa sıfatlar**. Cinsiyete uyar: он прав, она́ права́, они́ пра́вы.
+# Düşünceyi dizmek
+с одно́й стороны́ … с друго́й стороны́ (bir yandan … öte yandan), во-пе́рвых (birincisi), во-вторы́х (ikincisi), кро́ме того́ (ayrıca), наприме́р (örneğin), одна́ко (ancak), таки́м о́бразом (böylece), в о́бщем (genel olarak).
+! **с друго́й стороны́** iyi bir düşünürün en çok kullandığı kalıptır: karşı tarafı da söyletir.
+W
+счита́ть|saymak, kanısında olmak|v
+каза́ться|gibi gelmek, görünmek|v
+уве́рен|emin (erkek)|x
+согла́сен|hemfikir (erkek)|x
+прав|haklı (erkek)|x
+спо́рить|tartışmak|v
+обсужда́ть|görüşmek, müzakere etmek|v
+дока́зывать|kanıtlamak|v
+то́чка зре́ния|bakış açısı|f
+преиму́щество|avantaj|n
+недоста́ток|dezavantaj, eksik|m
+причи́на|neden, sebep|f
+приме́р|örnek|m
+наприме́р|örneğin|x
+одна́ко|ancak, bununla birlikte|x
+кро́ме того́|ayrıca|x
+во-пе́рвых|birincisi|x
+во-вторы́х|ikincisi|x
+вообще́|genel olarak|x
+поле́зный|yararlı|adj
+вре́дный|zararlı|adj
+глу́пый|aptalca|adj
+у́мный|akıllı|adj
+S
+По-мо́ему, э́то хоро́шая иде́я.|Bence bu iyi bir fikir.
+Я не согла́сен с ва́ми.|Size katılmıyorum. (erkek)
+Мне ка́жется, что ты права́.|Bana kalırsa haklısın. (kadına)
+С одно́й стороны́, э́то до́рого, с друго́й — о́чень удо́бно.|Bir yandan pahalı, öte yandan çok rahat.
+Во-пе́рвых, э́то поле́зно, во-вторы́х, интере́сно.|Birincisi yararlı, ikincisi ilginç.
+Каки́е преиму́щества у э́того пла́на?|Bu planın avantajları neler?
+Я уве́рена, что всё полу́чится.|Her şeyin yoluna gireceğinden eminim. (kadın)
+Мы до́лго обсужда́ли э́тот вопро́с.|Bu konuyu uzun süre görüştük.
+Дава́йте не бу́дем спо́рить.|Haydi tartışmayalım.
+F
+___, он прав.|*По-мо́ему / Мне́ние / Моё|Bence o haklı.|Kalıp: по-мо́ему.
+Я согла́сна ___ тобо́й.|*с / к / на|Sana katılıyorum. (kadın)|Türkçede "sana", Rusçada "seninle": с тобо́й.
+А́нна ___, что экза́мен бу́дет тру́дным.|*уве́рена / уве́рен / уве́рены|Anna sınavın zor olacağından emin.|Dişil kısa sıfat: -а.
+С одно́й стороны́, го́род большо́й, ___, сли́шком шу́мный.|*с друго́й стороны́ / наприме́р / во-пе́рвых|Bir yandan şehir büyük, öte yandan fazla gürültülü.|Kalıbın ikinci yarısı.
+Вы ___, извини́те.|*пра́вы / прав / права́|Haklısınız, özür dilerim.|вы ile her zaman çoğul biçim.
+Мне ___, что он у́мный.|*ка́жется / счита́ю / ду́маю|Bana akıllı biri gibi geliyor.|мне + ка́жется.
+Я люблю́ живо́тных, ___, ко́шек.|*наприме́р / одна́ко / поэ́тому|Hayvanları severim, örneğin kedileri.|Örnek veriliyor.
+Э́то удо́бно, ___ сли́шком до́рого.|*одна́ко / наприме́р / кро́ме того́|Bu rahat, ancak fazla pahalı.|Karşıtlık: одна́ко.
+D Tartışma
+A: По-мо́ему, жить в дере́вне лу́чше, чем в го́роде.|Bence köyde yaşamak şehirde yaşamaktan daha iyi.
+B: ?Я не совсе́м согла́сен. В го́роде бо́льше возмо́жностей. // Я не согла́сно. Го́род бо́льше возмо́жность. // По-мо́ему, споко́йной но́чи.|Tam katılmıyorum. Şehirde daha çok imkân var.
+A: Да, но там шум и плохо́й во́здух.|Evet, ama orada gürültü ve kötü hava var.
+B: ?С друго́й стороны́, там есть теа́тры и университе́ты. // С друго́й стороны́, я прав ты. // Наприме́р, во-пе́рвых.|Öte yandan orada tiyatrolar ve üniversiteler var.
+A: Тут вы пра́вы. Наве́рное, всё зави́сит от челове́ка.|Bunda haklısınız. Herhalde her şey insana bağlı.
+B: ?Вот с э́тим я согла́сен! // Вот э́то я согла́сен к вам! // Я уве́рена зави́сит.|İşte buna katılıyorum!
+R Нужны́ ли кни́ги?
+Мой друг счита́ет, что бума́жные кни́ги бо́льше не нужны́. Во-пе́рвых, говори́т он, в телефо́не мо́жно носи́ть це́лую библиоте́ку. Во-вторы́х, э́то деше́вле. Я согла́сна, что э́то удо́бно. Одна́ко, по-мо́ему, он забыва́ет одну́ вещь. Когда́ я чита́ю бума́жную кни́гу, она́ не присыла́ет мне сообще́ния. С одно́й стороны́, телефо́н даёт нам всё. С друго́й стороны́, и́менно поэ́тому тру́дно чита́ть до конца́. Вчера́ я сказа́ла об э́том дру́гу. Он хоте́л отве́тить, но в э́тот моме́нт ему́ пришло́ сообще́ние.
+> Arkadaşım kâğıt kitapların artık gerekmediği kanısında. Birincisi, diyor, telefonda koca bir kütüphane taşınabilir. İkincisi, bu daha ucuz. Bunun rahat olduğuna katılıyorum. Ancak bence bir şeyi unutuyor. Kâğıt kitap okurken kitap bana mesaj göndermiyor. Bir yandan telefon bize her şeyi veriyor. Öte yandan tam da bu yüzden sonuna kadar okumak zor. Dün bunu arkadaşıma söyledim. Cevap vermek istedi ama tam o anda ona mesaj geldi.
+Q Arkadaşın ikinci argümanı ne?|Dijital kitap daha ucuz|Dijital kitap daha güzel|Kâğıt ağır
+Q Anlatıcıya göre kâğıt kitabın avantajı ne?|Mesaj gelmemesi|Ucuz olması|Hafif olması
+Q Metnin sonu neyi gösteriyor?|Anlatıcının haklılığını|Arkadaşın haklılığını|Tartışmanın anlamsızlığını
+
+@b1u10|Kitap dilini çözmek|Ortaçlar ve ulaçlar: tanı ve anla
+L
+# Burada Türkçe sana kopya veriyor
+İngilizce konuşanlar için kâbus olan bu konu Türkçenin göbeğidir: sıfat-fiil ve zarf-fiil. B1'de hedef bunları **tanımak ve anlamak**, sen kullanırken кото́рый diyebilirsin.
+# Ortaç (прича́стие) = -en, -mış, -ilen
+| Tür | İşaret | Örnek | Türkçe |
+| etken şimdi | -ущ- / -ющ- / -ащ- / -ящ- | чита́ющий студе́нт | okuyan öğrenci |
+| etken geçmiş | -вш- / -ш- | чита́вший студе́нт | okumuş olan öğrenci |
+| edilgen geçmiş | -нн- / -т- | прочи́танная кни́га | okunmuş kitap |
+! чита́ющий = "oku**yan**". Türkçedeki gibi ismin önünde durabilir. Sıfat gibi çekilir.
+# Kısa edilgen: -miş durumda
+Дверь **закры́та** (kapı kapalı / kapatılmış). Письмо́ **напи́сано** (mektup yazılmış). Рома́н **переведён** (roman çevrilmiş). Tabelaların ve haberlerin dili.
+# Ulaç (дееприча́стие) = -erek, -ip
+| НСВ kökü + -я / -а | чита́я | okurken, okuyarak |
+| СВ kökü + -в | прочита́в | okuyup, okuduktan sonra |
+**Чита́я** кни́гу, он пил чай. (Kitap okurken çay içiyordu.) **Прочита́в** письмо́, она́ запла́кала. (Mektubu okuyup ağlamaya başladı.)
+! Türkçedeki gibi özne aynı olmalı: okuyan da, içen de aynı kişi.
+W
+чита́ющий|okuyan|adj
+прочи́танный|okunmuş|adj
+напи́санный|yazılmış|adj
+закры́тый|kapalı|adj
+откры́тый|açık|adj
+сло́манный|bozuk, kırık|adj
+постро́ить|inşa etmek (СВ)|v
+зда́ние|bina|n
+век|yüzyıl|m
+пе́рвый|birinci, ilk|adj
+после́дний|son|adj
+созда́ть|yaratmak, kurmak (СВ)|v
+сде́лано|yapılmış|x
+напи́сано|yazılmış, yazılı|x
+организа́ция|kuruluş, örgüt|f
+госуда́рство|devlet|n
+мир|dünya; barış|m
+война́|savaş|f
+культу́ра|kültür|f
+иску́сство|sanat|n
+литерату́ра|edebiyat|f
+объявле́ние|ilan, duyuru|n
+мо́лча|sessizce, susarak|x
+S
+Магази́н закры́т до понеде́льника.|Mağaza pazartesiye kadar kapalı.
+Э́то зда́ние постро́ено в девятна́дцатом ве́ке.|Bu bina on dokuzuncu yüzyılda inşa edilmiş.
+Рома́н напи́сан изве́стным а́втором.|Roman ünlü bir yazar tarafından yazılmış.
+Чита́я газе́ту, де́душка пьёт чай.|Dedem gazete okurken çay içer.
+Прочита́в письмо́, она́ улыбну́лась.|Mektubu okuyup gülümsedi. (kadın)
+Челове́к, чита́ющий у окна́, — мой преподава́тель.|Pencerenin yanında okuyan kişi benim hocam.
+Он вы́шел, не сказа́в ни сло́ва.|Tek kelime söylemeden çıktı.
+На две́ри бы́ло напи́сано: «Закры́то».|Kapıda "Kapalı" yazıyordu.
+F
+чита́ющий студе́нт = студе́нт, кото́рый ___|*чита́ет / чита́л / прочита́ет|okuyan öğrenci|-ющ-: etken, şimdiki.
+напи́санное письмо́ = письмо́, кото́рое ___|*написа́ли / пи́шет / написа́ть|yazılmış mektup|-нн-: edilgen, geçmiş.
+___ му́зыку, я гото́влю у́жин.|*Слу́шая / Слу́шающий / Послу́шанный|Müzik dinlerken akşam yemeği hazırlarım.|Aynı anda iki iş: НСВ ulacı -я.
+___ рабо́ту, он пошёл домо́й.|*Ко́нчив / Конча́я / Ко́нченный|İşi bitirip eve gitti.|Önce biri, sonra diğeri: СВ ulacı -в.
+Музе́й ___ в понеде́льник.|*закры́т / закры́та / закры́то|Müze pazartesi kapalı.|музе́й eril: закры́т.
+Э́та кни́га ___ на туре́цкий язы́к.|*переведена́ / переведён / переведено́|Bu kitap Türkçeye çevrilmiş.|кни́га dişil: -а.
+Письмо́ ___ по-ру́сски.|*напи́сано / напи́сан / напи́сана|Mektup Rusça yazılmış.|письмо́ nötr: -о.
+студе́нты, живу́щие здесь = студе́нты, кото́рые здесь ___|*живу́т / жи́ли / бу́дут жить|burada yaşayan öğrenciler|-ущ-: şimdiki zaman.
+D Müzede
+A: Когда́ постро́ено э́то зда́ние?|Bu bina ne zaman inşa edilmiş?
+B: ?Оно́ постро́ено в девятна́дцатом ве́ке. // Оно́ постро́ена за́втра. // Он постро́ил век.|On dokuzuncu yüzyılda inşa edilmiş.
+A: А кем напи́сана э́та карти́на?|Peki bu tablo kim tarafından yapılmış?
+B: ?Она́ напи́сана неизве́стным худо́жником. // Она́ напи́сан худо́жник. // Она́ написа́ла худо́жника.|Bilinmeyen bir ressam tarafından yapılmış.
+A: Второ́й эта́ж откры́т?|İkinci kat açık mı?
+B: ?Нет, сего́дня он закры́т. // Нет, сего́дня она́ закры́та. // Нет, он закрыва́я.|Hayır, bugün kapalı.
+R Объявле́ние
+Возвраща́ясь домо́й, я уви́дела на две́ри бума́гу. На ней бы́ло напи́сано: «Уважа́емые жильцы́! Лифт сло́ман. Лифт, постро́енный в про́шлом ве́ке, уста́л и про́сит о́тпуск. Поднима́ясь по ле́стнице, ду́майте о здоро́вье». Прочита́в объявле́ние, я улыбну́лась. На тре́тьем этаже́ стоя́л сосе́д, чита́ющий газе́ту. «Отдыха́ю, — сказа́л он. — Живу́ в э́том до́ме со́рок лет и то́лько сего́дня, поднима́ясь пешко́м, познако́мился с четырьмя́ сосе́дями». Лифт почини́ли че́рез неде́лю. Никто́ не был рад.
+> Eve dönerken kapıda bir kâğıt gördüm. Üzerinde şöyle yazıyordu: "Sayın sakinler! Asansör bozuk. Geçen yüzyılda yapılmış olan asansör yoruldu ve izin istiyor. Merdivenden çıkarken sağlığınızı düşünün." Duyuruyu okuyunca gülümsedim. Üçüncü katta gazete okuyan bir komşu duruyordu. "Dinleniyorum," dedi. "Bu evde kırk yıldır yaşıyorum ve ancak bugün, yürüyerek çıkarken dört komşuyla tanıştım." Asansörü bir hafta sonra tamir ettiler. Kimse sevinmedi.
+Q Asansöre ne olmuş?|Bozulmuş|Yenilenmiş|Kapatılıp satılmış
+Q Komşu üçüncü katta ne yapıyordu?|Gazete okuyup dinleniyordu|Asansörü tamir ediyordu|Duyuru asıyordu
+Q Asansör tamir edilince neden kimse sevinmedi?|Merdivende komşularla tanışıyorlardı|Tamir çok pahalıydı|Asansör yine bozuldu
+
+@b1u11|Neden-sonuç ve güncel konular|Teknoloji, doğa, toplum
+L
+# Türkçedeki "sayesinde / yüzünden" ayrımı Rusçada da var
+| Rusça | Türkçe | Hal |
+| благодаря́ | sayesinde (iyi sonuç) | + yönelme: благодаря́ тебе́ |
+| из-за | yüzünden (kötü sonuç) | + tamlayan: из-за дождя́ |
+| вме́сто | yerine | + tamlayan: вме́сто ко́фе |
+| в отли́чие от | -den farklı olarak | + tamlayan |
+| в результа́те | sonucunda | + tamlayan |
+| во вре́мя | sırasında | + tamlayan |
+| по по́воду | hakkında, konusunda | + tamlayan |
+! İngilizce "because of" ikisini ayırmaz, Türkçe ve Rusça ayırır. Teşekkür mü, şikâyet mi olduğunu edat söyler.
+# "Ne kadar ..., o kadar ..."
+**Чем** бо́льше я чита́ю, **тем** лу́чше понима́ю. İki tarafa da karşılaştırma biçimi. Türkçedeki "ne kadar çok okursam o kadar iyi anlıyorum".
+# Belirsizlik dereceleri
+| кто́-то | biri (belli ama söylemiyorum ya da bilmiyorum) |
+| кто́-нибудь | herhangi biri |
+| кое-кто́ | bazıları (ben biliyorum) |
+Aynı mantık: что́-то / что́-нибудь, где́-то / где́-нибудь, когда́-нибудь (bir gün).
+W
+благодаря́|sayesinde|x
+из-за|yüzünden|x
+вме́сто|yerine|x
+во вре́мя|sırasında|x
+кто́-то|biri|x
+кто́-нибудь|herhangi biri|x
+что́-нибудь|herhangi bir şey|x
+о́бщество|toplum|n
+приро́да|doğa|f
+окружа́ющая среда́|çevre (ekoloji)|f
+загрязне́ние|kirlilik|n
+техноло́гия|teknoloji|f
+интерне́т|internet|m
+но́вости|haberler|p
+сеть|ağ|f
+иссле́дование|araştırma|n
+откры́тие|keşif; açılış|n
+разви́тие|gelişme|n
+влия́ть|etkilemek|v
+влия́ние|etki|n
+защища́ть|korumak|v
+иску́сственный интелле́кт|yapay zekâ|m
+зави́сеть|bağlı olmak|v
+S
+Благодаря́ тебе́ я сдала́ экза́мен.|Senin sayende sınavı geçtim. (kadın)
+Из-за сне́га по́езд опозда́л.|Kar yüzünden tren gecikti.
+Чем бо́льше я зна́ю, тем бо́льше у меня́ вопро́сов.|Ne kadar çok bilirsem o kadar çok sorum oluyor.
+Кто́-нибудь говори́т по-туре́цки?|Türkçe konuşan biri var mı?
+Кто́-то звони́л тебе́.|Biri seni aradı.
+Мы должны́ защища́ть приро́ду.|Doğayı korumalıyız.
+Техноло́гии си́льно влия́ют на на́шу жизнь.|Teknolojiler hayatımızı güçlü biçimde etkiliyor.
+Вме́сто ко́фе я пью зелёный чай.|Kahve yerine yeşil çay içiyorum.
+Всё зави́сит от тебя́.|Her şey sana bağlı.
+F
+___ тебе́ я нашла́ рабо́ту.|*Благодаря́ / Из-за / Вме́сто|Senin sayende iş buldum. (kadın)|Olumlu sonuç: благодаря́ + yönelme.
+___ дождя́ мы не пошли́ гуля́ть.|*Из-за / Благодаря́ / Для|Yağmur yüzünden gezmeye çıkmadık.|Olumsuz sonuç: из-за + tamlayan.
+Чем ра́ньше, ___ лу́чше.|*тем / чем / так|Ne kadar erken, o kadar iyi.|Kalıp: чем … тем …
+Расскажи́ мне ___ интере́сное!|*что́-нибудь / что́-то / кто́-нибудь|Bana ilginç bir şey anlat!|Herhangi bir şey: -нибудь.
+Слы́шишь? ___ стучи́т в дверь.|*Кто́-то / Кто́-нибудь / Что́-нибудь|Duyuyor musun? Biri kapıyı çalıyor.|Belirli ama bilinmeyen kişi: -то.
+Интерне́т влия́ет ___ молодёжь.|*на / к / о|İnternet gençliği etkiliyor.|влия́ть на + belirtme.
+Во вре́мя ___ нельзя́ разгова́ривать.|*экза́мена / экза́мен / экза́мену|Sınav sırasında konuşmak yasak.|во вре́мя + tamlayan.
+Результа́т зави́сит ___ рабо́ты.|*от / из / с|Sonuç çalışmaya bağlı.|зави́сеть от + tamlayan.
+D Haberler
+A: Ты чита́л но́вости об иску́сственном интелле́кте?|Yapay zekâ haberlerini okudun mu?
+B: ?Да, по-мо́ему, он си́льно влия́ет на о́бщество. // Да, по-мо́ему, он влия́ет о́бщество. // Да, из-за тебе́.|Evet, bence toplumu güçlü biçimde etkiliyor.
+A: Мно́гие боя́тся потеря́ть рабо́ту из-за него́.|Birçok kişi onun yüzünden işini kaybetmekten korkuyor.
+B: ?Зато́ благодаря́ ему́ врачи́ рабо́тают быстре́е. // Зато́ из-за ему́ врачи́ рабо́тают. // Зато́ вме́сто врача́м.|Buna karşılık onun sayesinde doktorlar daha hızlı çalışıyor.
+A: Зна́чит, всё зави́сит от люде́й.|Demek ki her şey insanlara bağlı.
+B: ?Да, чем умне́е лю́ди, тем поле́знее техноло́гии. // Да, чем у́мный, тем поле́зный. // Да, кто́-нибудь лю́ди.|Evet, insanlar ne kadar akıllıysa teknolojiler o kadar yararlı.
+R Челове́к и маши́на
+Преподава́тель спроси́л студе́нтов: «Мо́жет ли маши́на ду́мать?» А́нна отве́тила пе́рвой: «По-мо́ему, нет. Маши́на то́лько повторя́ет то, что сказа́л челове́к». — «А ра́зве челове́к не повторя́ет?» — спроси́л Марк. Все засмея́лись, но пото́м замолча́ли. Кто́-то сказа́л, что благодаря́ маши́нам у нас бо́льше вре́мени. Кто́-то отве́тил, что из-за маши́н у нас его́ ме́ньше. Преподава́тель до́лго слу́шал, а в конце́ уро́ка сказа́л: «Я не зна́ю, мо́жет ли маши́на ду́мать. Но сего́дня, благодаря́ э́тому вопро́су, ду́мали вы. Чем трудне́е вопро́с, тем поле́знее уро́к».
+> Hoca öğrencilere sordu: "Makine düşünebilir mi?" İlk Anna cevap verdi: "Bence hayır. Makine yalnızca insanın söylediğini tekrarlar." "Peki insan tekrarlamaz mı?" diye sordu Mark. Herkes güldü ama sonra sustu. Biri makineler sayesinde daha çok vaktimiz olduğunu söyledi. Biri de makineler yüzünden daha az olduğunu söyledi. Hoca uzun süre dinledi, dersin sonunda ise şöyle dedi: "Makine düşünebilir mi, bilmiyorum. Ama bugün, bu soru sayesinde siz düşündünüz. Soru ne kadar zorsa ders o kadar yararlıdır."
+Q Anna'ya göre makine ne yapar?|İnsanın söylediğini tekrarlar|İnsan gibi düşünür|İnsana vakit kazandırır
+Q Mark'ın itirazı ne?|İnsan da tekrar eder|Makineler zararlıdır|Anna soruyu anlamadı
+Q Hocaya göre dersi yararlı kılan ne?|Sorunun zorluğu|Doğru cevap|Makineler
+
+@b1u12|Büyük final|Uzun metin, uzun diyalog ve B1'in tamamı
+L
+# Buraya kadar ne oldu?
+İlk ünitede ма́ма okuyordun. Şimdi Rusça yan cümleleri, iki görünüşü ve on öneki tanıyorsun. Bu ünitede yeni kural yok; bildiklerin aynı metinde buluşuyor.
+| Yapı | Sorman gereken soru |
+| НСВ / СВ | Film mi, fotoğraf mı? |
+| hareket fiili | Yaya mı, araç mı? Önek hangi yön? |
+| кото́рый | Kendi cümlesinde hangi halde? |
+| что / что́бы | Bilgi mi, istek mi? |
+| е́сли / е́сли бы | Gerçek mi, hayal mi? |
+| благодаря́ / из-за | Teşekkür mü, şikâyet mi? |
+# Uzun metin stratejisi
+1) Önce tek solukta oku, bilmediğin kelimede durma. 2) Fiilleri bul: СВ'ler olay zincirini, НСВ'ler dekoru verir. 3) Sonra ayrıntıya dön.
+! Rusça bir hikâyede СВ fiillerin altını çizersen elinde hikâyenin özeti kalır. Bunu gerçekten dene.
+# Bundan sonrası
+B1'in dilbilgisi omurgası artık sende. Kelime dağarcığı ise okudukça büyür: Çehov'un kısa öyküleri, çizgi filmler ve şarkılar iyi bir ilk adımdır.
+W
+па́мять|hafıza|f
+воспомина́ние|anı|n
+дове́рие|güven|n
+наде́жда|umut|f
+страх|korku|m
+сме́лость|cesaret|f
+о́пытный|deneyimli|adj
+стра́нный|tuhaf|adj
+настоя́щий|gerçek|adj
+и́скренний|içten, samimi|adj
+достига́ть|ulaşmak, erişmek|v
+стара́ться|çabalamak|v
+удиви́ться|şaşırmak (СВ)|v
+улыбну́ться|gülümsemek (СВ)|v
+призна́ться|itiraf etmek (СВ)|v
+попа́сть|düşmek, denk gelmek (СВ)|v
+появи́ться|ortaya çıkmak (СВ)|v
+исче́знуть|kaybolmak (СВ)|v
+тем не ме́нее|yine de|x
+на са́мом де́ле|aslında|x
+в конце́ концо́в|en sonunda|x
+внеза́пно|aniden|x
+постепе́нно|yavaş yavaş|x
+S
+Я учу́ ру́сский уже́ год и постепе́нно понима́ю всё бо́льше.|Bir yıldır Rusça öğreniyorum ve yavaş yavaş daha çok anlıyorum.
+На са́мом де́ле он хоте́л помо́чь.|Aslında yardım etmek istemişti.
+Когда́ она́ вошла́, все замолча́ли.|O girince herkes sustu. (kadın)
+Челове́к, кото́рый стара́ется, достига́ет це́ли~f.|Çabalayan insan amacına ulaşır.
+Е́сли бы не ты, я бы переста́ла учи́ться.|Sen olmasaydın öğrenmeyi bırakırdım. (kadın)
+Он призна́лся, что забы́л мой день рожде́ния.|Doğum günümü unuttuğunu itiraf etti.
+Тем не ме́нее мы продолжа́ем рабо́тать.|Yine de çalışmaya devam ediyoruz.
+В конце́ концо́в всё получи́лось!|En sonunda her şey yoluna girdi!
+F
+Я до́лго ___ э́ту зада́чу и наконе́ц ___ её. (erkek)|*реша́л … реши́л / реши́л … реша́л / реша́л … реша́ю|Bu problemi uzun süre çözmeye çalıştım ve nihayet çözdüm.|до́лго → НСВ, наконе́ц → СВ.
+Друг, к ___ я е́зжу ле́том, живёт у мо́ря.|*кото́рому / кото́рого / кото́рый|Yazın yanına gittiğim arkadaşım deniz kıyısında yaşıyor.|к + yönelme.
+Она́ попроси́ла, ___ мы не шуме́ли.|*что́бы / что / е́сли|Gürültü yapmamamızı rica etti. (kadın)|Rica: что́бы + geçmiş.
+Он ___ из до́ма, ___ у́лицу и ___ в магази́н.|*вы́шел … перешёл … зашёл / вошёл … ушёл … отошёл / пришёл … дошёл … вы́шел|Evden çıktı, caddeyi geçti ve mağazaya uğradı.|вы- dışarı, пере- karşıya, за- uğrama.
+Е́сли бы я ___ ра́ньше, я бы ___ на по́езд. (kadın)|*вы́шла … успе́ла / вы́йду … успе́ю / выхожу́ … успева́ю|Daha erken çıksaydım trene yetişirdim.|Hayali koşul: iki tarafta geçmiş biçim.
+___ твое́й по́мощи я всё успе́ла.|*Благодаря́ / Из-за / Несмотря́ на|Senin yardımın sayesinde her şeyi yetiştirdim. (kadın)|Olumlu: благодаря́ + yönelme.
+Он не зна́ет, ___ она́.|*вернётся ли / ли вернётся / что́бы вернётся|Onun dönüp dönmeyeceğini bilmiyor.|Fiil + ли.
+Чем бо́льше ты чита́ешь, тем ___ ты понима́ешь.|*лу́чше / хорошо́ / хоро́ший|Ne kadar çok okursan o kadar iyi anlarsın.|Karşılaştırma biçimi: лу́чше.
+D Uzun sohbet
+A: Приве́т! Давно́ не ви́делись. Куда́ ты исче́зла?|Selam! Uzun zamandır görüşmedik. Nereye kayboldun?
+B: ?Я уезжа́ла в Росси́ю на три ме́сяца. // Я уе́ду в Росси́ю три ме́сяца наза́д. // Я хожу́ в Росси́ю сейча́с.|Üç aylığına Rusya'ya gitmiştim.
+A: Пра́вда? И как тебе́ там понра́вилось?|Gerçekten mi? Peki orayı nasıl buldun?
+B: ?Снача́ла бы́ло тру́дно, но я постепе́нно привы́кла. // Снача́ла бу́дет тру́дно, но я привы́кну вчера́. // Мне понра́вилась там я.|Başta zordu ama yavaş yavaş alıştım.
+A: Е́сли бы у тебя́ была́ возмо́жность, ты бы оста́лась?|İmkânın olsaydı kalır mıydın?
+B: ?Да, хотя́ я скуча́ла по семье́. // Да, что́бы я скуча́ла семья́. // Да, оста́нусь бы.|Evet, gerçi ailemi özledim.
+A: А что тебе́ бо́льше всего́ помогло́?|Peki sana en çok ne yardımcı oldu?
+B: ?Лю́ди, с кото́рыми я познако́милась. // Лю́ди, кото́рых я познако́милась. // Лю́ди, кото́рые я познако́милась с.|Tanıştığım insanlar.
+R Письмо́, кото́рое опозда́ло
+Когда́ А́нна Серге́евна перее́хала в но́вую кварти́ру, она́ нашла́ в ста́ром шкафу́ письмо́. На конве́рте бы́ло напи́сано: «Мари́и. Откры́ть, е́сли я не верну́сь». Письмо́ бы́ло закры́то. Со́рок лет его́ никто́ не чита́л.
+А́нна Серге́евна реши́ла, что письмо́ должно́ дойти́ до челове́ка, для кото́рого его́ написа́ли. Она́ ходи́ла по сосе́дям, звони́ла, спра́шивала. Наконе́ц стари́к со второ́го этажа́ вспо́мнил: «Мари́я? Коне́чно! Она́ уе́хала отсю́да мно́го лет наза́д. Ка́жется, живёт в Каза́ни».
+Че́рез ме́сяц А́нна Серге́евна прие́хала в Каза́нь. Дверь откры́ла высо́кая же́нщина с бе́лыми волоса́ми. Она́ до́лго смотре́ла на конве́рт, а пото́м улыбну́лась. «Зна́ете, — сказа́ла она́, — е́сли бы я получи́ла э́то письмо́ тогда́, я бы пла́кала. А сейча́с… Пойдёмте на ку́хню, я вас познако́млю».
+На ку́хне сиде́л стари́к и пил чай. «Э́то Пётр, — сказа́ла Мари́я. — Он написа́л э́то письмо́. Он верну́лся».
+> Anna Sergeyevna yeni daireye taşındığında eski dolapta bir mektup buldu. Zarfın üzerinde "Mariya'ya. Dönmezsem açılacak" yazıyordu. Mektup kapalıydı. Kırk yıl boyunca onu kimse okumamıştı. Anna Sergeyevna mektubun, yazıldığı kişiye ulaşması gerektiğine karar verdi. Komşuları dolaştı, telefon etti, sordu. Nihayet ikinci kattaki yaşlı adam hatırladı: "Mariya mı? Elbette! Yıllar önce buradan gitti. Galiba Kazan'da yaşıyor." Bir ay sonra Anna Sergeyevna Kazan'a geldi. Kapıyı beyaz saçlı uzun boylu bir kadın açtı. Zarfa uzun süre baktı, sonra gülümsedi. "Biliyor musunuz," dedi, "bu mektubu o zaman alsaydım ağlardım. Şimdi ise… Mutfağa geçelim, sizi tanıştırayım." Mutfakta yaşlı bir adam oturmuş çay içiyordu. "Bu Pyotr," dedi Mariya. "Bu mektubu o yazdı. O döndü."
+Q Mektup nerede bulundu?|Eski bir dolapta|Posta kutusunda|İkinci katta
+Q Mektup hangi durumda açılacaktı?|Yazan kişi dönmezse|Mariya taşınırsa|Kırk yıl geçerse
+Q Mariya'nın Kazan'da olabileceğini kim söyledi?|İkinci kattaki yaşlı adam|Pyotr|Anna'nın annesi
+Q Mektup neden artık üzücü değil?|Yazan kişi geri dönmüş|Mariya onu unutmuş|İçi boşmuş

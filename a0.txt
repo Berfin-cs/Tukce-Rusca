@@ -1,0 +1,452 @@
+@a0u1|Dost harfler|А О М К Т Е: zaten okuyabildiğin altı harf
+L
+# Yarısını zaten biliyorsun
+Rus alfabesi 33 harftir. Altısı Türkçedekine benzer görünür ve benzer okunur: А, О, М, К, Т, Е. Bu yüzden ilk kelimeni şimdi okuyabilirsin: ма́ма.
+| Harf | Türkçe karşılığı | Örnek |
+| А а | a | а́том |
+| О о | o (vurguluysa) | кот |
+| М м | m | мак |
+| К к | k | кто |
+| Т т | t | там |
+| Е е | ye (kelime başında), e (ünsüzden sonra) | те́ма |
+! Küçük т ve к büyük harfin minyatürüdür; Latin t ve k gibi kuyruklu değildir. м da köşelidir.
+# Vurgu işareti nedir?
+Harfin üstündeki küçük çizgi (а́) sesin kuvvetli ve uzun okunacağı yeri gösterir. Gerçek kitaplarda yazılmaz, bu uygulamada her zaman gösterilir. Tek heceli kelimelerde tek seçenek olduğu için işaret koymuyoruz.
+K
+А|a|a|а|а́том|dost|Türkçe a gibi, ağız biraz daha açık.
+О|o|o|о|кот|dost|Vurguluyken o. Vurgusuzken a'ya kayar, bunu 6. ünitede işleyeceğiz.
+М|em|m|ма|ма́ма|dost|Türkçe m.
+К|ka|k|ка|как|dost|Türkçe k, arkasından hava üflemeden.
+Т|te|t|та|там|dost|Türkçe t, dil üst dişlere değer.
+Е|ye|ye / e|е|те́ма|dost|Kelime başında ye, ünsüzden sonra ünsüzü inceltip e.
+W
+ма́ма|anne|f
+кот|erkek kedi|m
+там|orada|x
+кто|kim|x
+как|nasıl|x
+так|böyle|x
+а́том|atom|m
+те́ма|konu|f
+мак|gelincik|m
+том|cilt (kitap)|m
+ток|elektrik akımı|m
+ко́ма|koma|f
+S
+Кто там?|Kim o? (Orada kim var?)
+Там ма́ма.|Anne orada.
+Там кот.|Kedi orada.
+Ма́ма там, а кот тут.|Anne orada, kedi ise burada.
+Как так?|Nasıl yani?
+F
+к___т (kedi)|*о / а / е|kedi|кот kelimesinde ses о'dur.
+Rusça «кто» ne demek?|*kim / ne / nasıl||кто = kim. Türkçedeki gibi soru kelimesi yalnızca insan için kullanılır.
+«те́ма» kelimesinde kuvvetli okunan harf hangisi?|*е / а / т||Vurgu işareti е harfinin üstünde: TYE-ma.
+___ там? (Kim o?)|*Кто / Как / Так|Kim o?|Kapı çalınca sorulan soru: Кто там?
+
+@a0u2|Tuzak harfler|В Н Р С У Х: tanıdık yüzler, yabancı sesler
+L
+# Gözünün seni kandıracağı ünite
+Bu altı harf Latin harfine benzer ama başka ses verir. Beynin yıllardır P'yi "p" okuyor; Rusçada Р her zaman "r"dir.
+| Harf | Göründüğü | Gerçek sesi | Örnek |
+| В в | B | v | вор |
+| Н н | H | n | нос |
+| Р р | P | r | рот |
+| С с | C | s | сок |
+| У у | Y | u | у́тро |
+| Х х | X | h (boğazdan) | хор |
+! En iyi panzehir: РЕСТОРАН tabelasını "pectopah" değil "restaran" diye okumak. Tek kelimede üç tuzak birden var.
+# Х nasıl söylenir?
+Х, Türkçe h'den daha hırıltılıdır. "Ahmet" derken h'yi biraz sertleştir, oradasın.
+K
+В|ve|v|ва|вор|tuzak|B gibi görünür, v okunur.
+Н|en|n|на|нос|tuzak|H gibi görünür, n okunur.
+Р|er|r|ра|рот|tuzak|P gibi görünür, r okunur. Dil titrer.
+С|es|s|са|сок|tuzak|C gibi görünür, her zaman s okunur.
+У|u|u|у|у́тро|tuzak|Y gibi görünür, u okunur.
+Х|ha|h|ха|хор|tuzak|X gibi görünür, hırıltılı h okunur.
+W
+рестора́н|restoran|m
+нос|burun|m
+рот|ağız|m
+сок|meyve suyu|m
+у́тро|sabah|n
+рука́|el, kol|f
+нога́|ayak, bacak|f
+у́хо|kulak|n
+сестра́|kız kardeş|f
+страна́|ülke|f
+метро́|metro|n
+теа́тр|tiyatro|m
+торт|yaş pasta|m
+са́хар|şeker|m
+Москва́|Moskova|f
+сон|uyku, rüya|m
+вор|hırsız|m
+хор|koro|m
+S
+Вот рестора́н.|İşte restoran.
+Вот метро́, а там теа́тр.|İşte metro, orada da tiyatro.
+Она́ там.|O orada. (kadın)
+Как у́тро?|Sabah nasıl?
+Кто она́?|O kim? (kadın)
+F
+«Р» harfi hangi sesi verir?|*r / p / b||Р, Latin P'ye benzer ama r okunur.
+«СОН» nasıl okunur?|*son / koh / çon||С = s, О = o, Н = n.
+Hangisi "v" sesini verir?|*В / У / Х||В, B gibi görünse de v okunur.
+«Н» harfi hangi sesi verir?|*n / h / m||Н, Latin H'ye benzer ama n okunur.
+«РОТ» nasıl okunur?|*rot / pot / tor||Р = r. Anlamı: ağız.
+___тро (sabah)|*у / о / а|sabah|у́тро kelimesi у (u) ile başlar.
+
+@a0u3|Yeni şekil, tanıdık ses|Б Г Д З И Й Л П Ф: şekli öğren, sesi zaten biliyorsun
+L
+# Ses kolay, resim yeni
+Bu dokuz harfin sesi Türkçede birebir var. Sadece şekle alışman gerekiyor.
+| Harf | Ses | Akılda tutma ipucu |
+| Б б | b | В (v) ile karıştırma: Б'nin üstü açık |
+| Г г | g | Ters duran L, "gemi direği" |
+| Д д | d | Ayaklı ev: дом (ev) |
+| З з | z | 3 rakamına benzer |
+| И и | i | Aynadaki N ama i okunur |
+| Й й | y | И'nin şapkalısı: kısa y |
+| Л л | l | Çadır |
+| П п | p | Kapı çerçevesi |
+| Ф ф | f | Ellerini beline koymuş adam |
+! П (p) ile Р (r) farkına dikkat: парк kelimesinde ikisi de var, "park" okunur.
+K
+Б|be|b|ба|банк|yeni|Türkçe b.
+Г|ge|g|га|го́род|yeni|Türkçe kalın g.
+Д|de|d|да|дом|yeni|Türkçe d.
+З|ze|z|за|зима́|yeni|3 rakamı gibi yazılır, z okunur.
+И|i|i|и|и́ва|yeni|N'nin aynadaki hali, i okunur.
+Й|kısa i|y|ай|мой|yeni|Ünlüden sonra kısa y: may, moy.
+Л|el|l|ла|ла́мпа|yeni|Kalın l, "lale"deki değil "bal"daki gibi.
+П|pe|p|па|парк|yeni|Kapı şekli, p okunur.
+Ф|ef|f|фа|фо́то|yeni|Türkçe f.
+W
+дом|ev|m
+го́род|şehir|m
+вода́|su|f
+молоко́|süt|n
+друг|arkadaş|m
+брат|erkek kardeş|m
+па́па|baba|m
+парк|park|m
+суп|çorba|m
+банк|banka|m
+лимо́н|limon|m
+зима́|kış|f
+ле́то|yaz|n
+кни́га|kitap|f
+ла́мпа|lamba|f
+дива́н|kanepe|m
+апте́ка|eczane|f
+по́езд|tren|m
+йо́гурт|yoğurt|m
+фо́то|fotoğraf|n
+рабо́та|iş|f
+мой|benim|x
+да|evet|x
+S
+Вот мой дом.|İşte benim evim.
+Мой брат там.|Erkek kardeşim orada.
+Вот вода́ и сок.|İşte su ve meyve suyu.
+Па́па и ма́ма до́ма.|Baba ve anne evde.
+Где апте́ка?|Eczane nerede?
+Там парк, а тут банк.|Orada park var, burada ise banka.
+F
+___арк (park)|*п / р / б|park|П = p. Р ise r okunur.
+«Б» harfi hangi sesi verir?|*b / v / p||Б = b. В ise v'dir.
+мо___ дом (benim evim)|*й / и / л|benim evim|мой: ünlüden sonra kısa y sesi için й.
+«З» harfi hangi sesi verir?|*z / e / g||З, 3 rakamına benzer ve z okunur.
+___ом (ev)|*д / л / п|ev|дом = ev.
+
+@a0u4|Zor sesler|Ж Ц Ч Ш Щ Ы Э: birkaçı Türkçede var, birkaçı sürpriz
+L
+# Türkçenin avantajı
+İngilizce konuşanları terleten ы sesi sende hazır: Türkçe **ı**'ya çok yakın. Ж (j), Ч (ç) ve Ш (ş) de öyle.
+| Harf | Ses | Not |
+| Ж ж | j | "jale"deki j |
+| Ц ц | ts | Tek ses gibi: "tsar" |
+| Ч ч | ç | Türkçe ç |
+| Ш ш | ş | Kalın, dil geride |
+| Щ щ | uzun ve ince şş | "aşşı" der gibi, gülümseyerek |
+| Ы ы | ı | Dil biraz daha önde |
+| Э э | e | Ters yazılmış E; "ye" değil düz "e" |
+! Türkçe c'yi Ц sanma: Ц = ts. Türkçe c sesinin tek harfi yoktur, дж yazılır: джи́нсы (kot).
+# Ш mi Щ mi?
+Щ'nin altında küçük bir kuyruk vardır. Ş'nin çengeli gibi düşün: kuyruk varsa ses uzar ve incelir.
+K
+Ж|je|j|жа|жена́|zor|Türkçe j, biraz daha kalın.
+Ц|tse|ts|ца|цирк|zor|t ve s tek nefeste.
+Ч|çe|ç|ча|чай|zor|Türkçe ç.
+Ш|şa|ş|ша|шко́ла|zor|Kalın ş.
+Щ|şşa|şş (ince, uzun)|ща|борщ|zor|İnce ve uzun ş.
+Ы|ı|ı|ы|сыр|zor|Türkçe ı'ya çok yakın. Kelime başında bulunmaz.
+Э|e|e|э|э́то|zor|Düz e, başında y yok.
+W
+жена́|eş (karı)|f
+журна́л|dergi|m
+цирк|sirk|m
+центр|merkez|m
+цена́|fiyat|f
+чай|çay|m
+час|saat (süre)|m
+ча́шка|fincan|f
+шко́ла|okul|f
+шокола́д|çikolata|m
+борщ|borş çorbası|m
+о́вощи|sebzeler|p
+сын|oğul|m
+сыр|peynir|m
+мы|biz|x
+вы|siz|x
+э́то|bu|x
+экра́н|ekran|m
+же́нщина|kadın|f
+мужчи́на|erkek, adam|m
+ры́ба|balık|f
+маши́на|araba|f
+S
+Э́то чай.|Bu çay.
+Э́то мой сын.|Bu benim oğlum.
+Вот шко́ла, а там цирк.|İşte okul, orada da sirk.
+Мы до́ма.|Biz evdeyiz.
+Э́то борщ и ры́ба.|Bu borş ve balık.
+Кто вы?|Siz kimsiniz?
+F
+с___р (peynir)|*ы / и / у|peynir|сыр: Türkçe ı sesi.
+___ай (çay)|*ч / ц / ж|çay|Türkçe ile neredeyse aynı kelime.
+«Ц» harfi hangi sesi verir?|*ts / c / ç||Ц = ts. Türkçe c değildir.
+бор___ (borş)|*щ / ш / ж|borş|Kuyruklu щ: ince ve uzun ş.
+___то чай. (Bu çay.)|*Э / Е / З|Bu çay.|э́то kelimesi düz e ile, yani Э ile başlar.
+
+@a0u5|Я Ю Ё ve sessiz ikili|Я Ю Ё Ь Ъ: yumuşatma ve sertleştirme
+L
+# Tek harf, iki ses
+Я, Ю, Ё ve Е kelime başında "y + ünlü" okunur. Ünsüzden sonra ise y duyulmaz, önceki ünsüz **incelir**.
+| Harf | Kelime başında | Ünsüzden sonra |
+| Я я | ya: я | ince ünsüz + a: пять |
+| Ю ю | yu: юг | ince ünsüz + u: люблю́ |
+| Ё ё | yo: ёлка | ince ünsüz + o: мёд |
+! Türkçede "kar" ile "kâr" farkını biliyorsun. Rusçadaki sert/yumuşak ünsüz farkı aynı mantıktır: şapka ünlüde görünür ama asıl değişen k'dir.
+! ё her zaman vurguludur, ayrıca vurgu işareti almaz.
+# Ь: yumuşatma işareti
+Kendi sesi yoktur, önündeki ünsüzü inceltir ve anlamı değiştirebilir: брат (erkek kardeş) ama брать (almak); у́гол (köşe) ama у́голь (kömür).
+# Ъ: sertleştirme işareti
+Çok az kelimede vardır. Önek ile е/ё/ю/я arasına girip "y" sesini korur: объе́кт = ab-YEKT. Türkçede heceyi ayırarak okumak gibi.
+K
+Я|ya|ya|я|я́блоко|yeni|Kelime başında ya; ünsüzden sonra ünsüzü inceltir.
+Ю|yu|yu|ю|юг|yeni|Kelime başında yu; ünsüzden sonra ünsüzü inceltir.
+Ё|yo|yo|ё|ёлка|yeni|Her zaman vurguludur. Gündelik yazıda çoğu zaman е yazılır.
+Ь|yumuşatma işareti|(sessiz)|мать|мать|işaret|Önündeki ünsüzü inceltir, kendisi okunmaz.
+Ъ|sertleştirme işareti|(sessiz)|объе́кт|объе́кт|işaret|Ünsüz ile ünlüyü ayırır, y sesi korunur.
+W
+я|ben|x
+юг|güney|m
+я́блоко|elma|n
+ёлка|çam ağacı|f
+мёд|bal|m
+день|gün|m
+ночь|gece|f
+соль|tuz|f
+мать|anne (resmi)|f
+брать|almak|v
+семья́|aile|f
+тётя|teyze, hala|f
+дя́дя|amca, dayı|m
+и́мя|isim|n
+пять|beş|x
+любо́вь|aşk|f
+у́гол|köşe|m
+у́голь|kömür|m
+слова́рь|sözlük|m
+язы́к|dil|m
+объе́кт|nesne, obje|m
+подъе́зд|apartman girişi|m
+пе́сня|şarkı|f
+S
+Э́то моя́ семья́.|Bu benim ailem.
+Я до́ма.|Ben evdeyim.
+Вот соль и мёд.|İşte tuz ve bal.
+Тётя и дя́дя там.|Teyze ve amca orada.
+Э́то моё и́мя.|Bu benim ismim.
+Сего́дня мой день!|Bugün benim günüm!
+F
+мат___ (anne)|*ь / ъ / й|anne|Yumuşatma işareti: т incelir.
+об___е́кт (nesne)|*ъ / ь / й|nesne|Önekten sonra е'nin y sesini korumak için ъ.
+«Я» kelime başında nasıl okunur?|*ya / r / a||Я = ya. Ters R'ye benzer ama r değildir.
+брат + ь = ?|*almak / erkek kardeş / oğul||брат erkek kardeş, брать almak.
+___лка (çam ağacı)|*ё / е / ю|çam ağacı|ёлка "yolka" okunur, ё hep vurguludur.
+
+@a0u6|Vurgu ve ses kuralları|Yazıldığı gibi okunmayan bir dile hoş geldin
+L
+# Kural 1: vurgusuz о, a olur (аканье)
+Türkçe yazıldığı gibi okunur, Rusça **vurgulandığı** gibi okunur. Vurgu almayan о zayıflar ve a'ya kayar.
+| Yazılış | Okunuş | Anlam |
+| молоко́ | malakó | süt |
+| хорошо́ | haraşó | iyi |
+| окно́ | aknó | pencere |
+# Kural 2: vurgusuz е ve я, i'ye kayar
+| сестра́ | sistrá | kız kardeş |
+| язы́к | yizı́k | dil |
+# Kural 3: sondaki ötümlü ünsüz sertleşir
+Bunu Türkçeden biliyorsun: "kitabı" ama "kitap". Rusça aynı şeyi yapar, yalnızca yazıya yansıtmaz.
+| друг | druk | arkadaş |
+| хлеб | hlep | ekmek |
+| сад | sat | bahçe |
+| муж | muş | koca |
+# Kural 4: birkaç inatçı kelime
+что = şto, коне́чно = kaneşna, сего́дня = sivodnya, его́ = yivó. Buradaki г, v okunur.
+! Vurgu anlamı değiştirebilir: за́мок (şato), замо́к (kilit). Türkçedeki "bebek" (küçük çocuk) ile "Bebek" (semt) farkı gibi.
+W
+хорошо́|iyi|x
+окно́|pencere|n
+хлеб|ekmek|m
+зуб|diş|m
+сад|bahçe|m
+муж|koca (eş)|m
+нож|bıçak|m
+вход|giriş|m
+вы́ход|çıkış|m
+что|ne|x
+коне́чно|elbette|x
+сего́дня|bugün|x
+за́втра|yarın|x
+вчера́|dün|x
+со́лнце|güneş|n
+се́рдце|kalp|n
+за́мок|şato|m
+замо́к|kilit|m
+вто́рник|salı|m
+де́вушка|genç kız|f
+оте́ц|baba (resmi)|m
+кольцо́|yüzük|n
+S
+Что э́то?|Bu ne?
+Сего́дня хорошо́.|Bugün iyi.
+Э́то хлеб и молоко́.|Bu ekmek ve süt.
+Вот вход, а там вы́ход.|İşte giriş, orada da çıkış.
+Мой муж до́ма.|Kocam evde.
+Коне́чно, за́втра!|Elbette, yarın!
+F
+«молоко́» nasıl okunur?|*malakó / molokó / molóka||Vurgu sondaki о'da; öndeki iki о a'ya kayar.
+«друг» sonunda hangi ses duyulur?|*k / g / h||Sondaki г sertleşir: druk.
+«что» nasıl okunur?|*şto / çto / sto||Özel durum: ч burada ş okunur.
+Hangisi "kilit" demek?|*замо́к / за́мок / замка́||Vurgu sonda: замо́к = kilit. Başta: за́мок = şato.
+«хлеб» nasıl okunur?|*hlep / hleb / hlev||Sondaki б, p'ye döner. Tıpkı kitabı/kitap gibi.
+«сего́дня» içindeki г hangi sesi verir?|*v / g / h||сего́дня ve его́ kelimelerinde г = v.
+
+@a0u7|Selamlaşma|Merhaba, nasılsın, tanıştığımıza memnun oldum
+L
+# Sen mi, siz mi?
+Türkçedeki sen/siz ayrımı Rusçada birebir vardır: ты (sen) ve вы (siz). Selam da buna göre değişir.
+| Durum | Rusça | Türkçe |
+| Arkadaşa | Приве́т! | Selam! |
+| Resmi / çoğul | Здра́вствуйте! | Merhaba! |
+| Arkadaşa veda | Пока́! | Hoşça kal! |
+| Resmi veda | До свида́ния! | Güle güle! |
+! Здра́вствуйте içindeki ilk в okunmaz: "zdrástvuyte". Kolaylaşsın diye önce "zdrast-vuy-te" diye böl.
+# Adını söylemek
+Меня́ зову́т … kelimesi kelimesine "beni … diye çağırıyorlar" demektir. Türkçedeki "Bana Ayşe derler" gibi düşün.
+! Как дела́? sorusuna kısa cevap verilir: Хорошо́, спаси́бо!
+W
+приве́т|selam|m
+здра́вствуйте|merhaba (resmi)|x
+до свида́ния|güle güle, hoşça kalın|x
+пока́|hoşça kal|x
+спаси́бо|teşekkürler|x
+пожа́луйста|lütfen; rica ederim|x
+извини́те|affedersiniz|x
+до́брое у́тро|günaydın|x
+до́брый день|iyi günler|x
+до́брый ве́чер|iyi akşamlar|x
+споко́йной но́чи|iyi geceler|x
+меня́ зову́т|benim adım|x
+о́чень прия́тно|memnun oldum|x
+как дела́|nasılsın, ne haber|x
+норма́льно|fena değil, idare eder|x
+пло́хо|kötü|x
+ты|sen|x
+нет|hayır|x
+S
+Приве́т! Как дела́?|Selam! Nasılsın?
+Хорошо́, спаси́бо!|İyiyim, teşekkürler!
+Меня́ зову́т А́нна.|Benim adım Anna.
+Как вас зову́т?|Adınız ne?
+О́чень прия́тно!|Memnun oldum!
+Извини́те, вы А́нна?|Affedersiniz, siz Anna mısınız?
+До свида́ния, до за́втра!|Güle güle, yarın görüşürüz!
+F
+Öğretmenine sabah ne dersin?|*Здра́вствуйте! / Приве́т! / Пока́!||Resmi durumda Здра́вствуйте. Приве́т arkadaş arasındadır.
+Меня́ ___ А́нна.|*зову́т / дела́ / прия́тно|Benim adım Anna.|Kalıp: Меня́ зову́т + isim.
+Как ___?|*дела́ / зову́т / пока́|Nasılsın?|Как дела́? kelimesi kelimesine "işler nasıl?"
+— Спаси́бо! — ___!|*Пожа́луйста / Извини́те / Приве́т|— Teşekkürler! — Rica ederim!|пожа́луйста hem "lütfen" hem "rica ederim" demektir.
+О́чень ___!|*прия́тно / хорошо́ / зову́т|Memnun oldum!|Tanışınca söylenen kalıp.
+D Tanışma
+A: Здра́вствуйте!|Merhaba!
+B: ?До́брый день! // Споко́йной но́чи! // Пожа́луйста!|İyi günler!
+A: Как вас зову́т?|Adınız ne?
+B: ?Меня́ зову́т Мура́т. // Хорошо́, спаси́бо. // До свида́ния.|Benim adım Murat.
+A: О́чень прия́тно!|Memnun oldum!
+B: ?О́чень прия́тно! // Нет. // Пло́хо.|Ben de memnun oldum!
+
+@a0u8|Günlük ifadeler ve el yazısı|Hayatta kalma cümleleri, italik harflerin sırrı
+L
+# Harfler kılık değiştirince
+Menülerde, reklamlarda ve el yazısında bazı küçük harfler bambaşka görünür. Aynı harfin düz ve italik hali:
+| Düz | İtalik | Tuzak |
+| т | {i:т} | Latin m gibi |
+| д | {i:д} | Latin g ya da d gibi |
+| и | {i:и} | Latin u gibi |
+| п | {i:п} | Latin n gibi |
+| г | {i:г} | ters s gibi |
+| в | {i:в} | kıvrımlı b gibi |
+Dene: {i:привет} = приве́т, {i:дом} = дом, {i:тут} = тут.
+! İtalik {i:т} harfini "m" okuma alışkanlığı en inatçı hatadır. {i:там} "mam" değil "tam"dır.
+# Hayatta kalma seti
+Я не понима́ю (anlamıyorum) ve Повтори́те, пожа́луйста (tekrar eder misiniz) ilk haftanın en değerli iki cümlesidir.
+! Olumsuzluk için fiilin önüne не koyarsın. Türkçedeki -me/-ma fiilin içindedir, Rusçada dışarıdadır.
+W
+я не понима́ю|anlamıyorum|x
+я не зна́ю|bilmiyorum|x
+повтори́те|tekrar edin|x
+ме́дленно|yavaş|x
+где|nerede|x
+здесь|burada|x
+мо́жно|olur mu, mümkün|x
+нельзя́|yasak, olmaz|x
+помоги́те|yardım edin|x
+туале́т|tuvalet|m
+ка́сса|kasa, gişe|f
+откры́то|açık|x
+закры́то|kapalı|x
+ско́лько сто́ит|ne kadar (fiyat)|x
+дава́йте|haydi, yapalım|x
+хорошо́|tamam, iyi|x
+телефо́н|telefon|m
+па́спорт|pasaport|m
+по-ру́сски|Rusça (Rus dilinde)|x
+по-туре́цки|Türkçe (Türk dilinde)|x
+S
+Извини́те, где туале́т?|Affedersiniz, tuvalet nerede?
+Я не понима́ю по-ру́сски.|Rusça anlamıyorum.
+Повтори́те, пожа́луйста, ме́дленно.|Lütfen yavaşça tekrar edin.
+Ско́лько э́то сто́ит?|Bu ne kadar?
+Мо́жно чай, пожа́луйста?|Bir çay alabilir miyim, lütfen?
+Здесь закры́то.|Burası kapalı.
+Я не зна́ю, где метро́.|Metronun nerede olduğunu bilmiyorum.
+F
+Я ___ понима́ю.|*не / нет / но|Anlamıyorum.|Fiili olumsuz yapmak için не. нет tek başına "hayır"dır.
+İtalik {i:тут} hangi kelime?|*тут / мим / шум||İtalik т, Latin m'ye benzer ama t'dir.
+Извини́те, ___ ка́сса?|*где / кто / как|Affedersiniz, kasa nerede?|где = nerede.
+Ско́лько э́то ___?|*сто́ит / закры́то / мо́жно|Bu ne kadar?|Ско́лько сто́ит = ne kadar tutuyor.
+Повтори́те, ___!|*пожа́луйста / спаси́бо / извини́те|Tekrar edin, lütfen!|Burada пожа́луйста = lütfen.
+İtalik {i:дом} hangi kelime?|*дом / том / гол||İtalik д, g ya da d'ye benzer.
+D Sokakta
+A: Извини́те, где метро́?|Affedersiniz, metro nerede?
+B: ?Метро́ там. // Меня́ зову́т Ива́н. // Споко́йной но́чи!|Metro orada.
+A: Я не понима́ю. Повтори́те, пожа́луйста.|Anlamıyorum. Tekrar edin lütfen.
+B: ?Метро́ — там. Хорошо́? // Ско́лько сто́ит? // Пока́!|Metro, orada. Tamam mı?
+A: Спаси́бо!|Teşekkürler!
+B: ?Пожа́луйста! // Нельзя́! // Помоги́те!|Rica ederim!

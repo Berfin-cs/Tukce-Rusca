@@ -1,0 +1,750 @@
+@a1u1|Kelimelerin cinsiyeti|Eril mavi, dişil turuncu, nötr yeşil
+L
+# Son harfe bak, cinsiyeti gör
+Türkçede masa da kitap da "o"dur. Rusçada her ismin bir cinsiyeti vardır ve bunu büyük ölçüde **son harf** belirler.
+| Cinsiyet | Son harf | Örnek |
+| Eril (он) | ünsüz, й | стол, музе́й |
+| Dişil (она́) | а, я | кни́га, неде́ля |
+| Nötr (оно́) | о, е, ё, мя | окно́, мо́ре, и́мя |
+| Eril ya da dişil | ь | слова́рь eril, дверь dişil |
+! Türkçede ünlü uyumunu düşünmeden yaparsın: "masalar" ama "evler". Rusçada cinsiyet de böyle bir uyumdur; kelimenin son sesi cümlenin geri kalanını belirler.
+! İstisna: па́па, дя́дя, мужчи́на а/я ile biter ama erkek oldukları için erildir.
+# "-dır" yok, "bir" yok
+Э́то дом = Bu (bir) ev(dir). Şimdiki zamanda "olmak" fiili söylenmez. Türkçedeki "Bu ev." cümlesi kadar yalın.
+# Kim mi, ne mi?
+Кто? canlılar için (hayvanlar dahil!), Что? cansızlar için sorulur. Bir kedi için de Кто э́то? denir.
+W
+стол|masa|m
+стул|sandalye|m
+музе́й|müze|m
+студе́нт|öğrenci (erkek)|m
+студе́нтка|öğrenci (kız)|f
+учи́тель|öğretmen|m
+врач|doktor|m
+неде́ля|hafta|f
+дверь|kapı|f
+ко́мната|oda|f
+у́лица|sokak, cadde|f
+газе́та|gazete|f
+письмо́|mektup|n
+мо́ре|deniz|n
+сло́во|kelime|n
+кафе́|kafe|n
+пальто́|palto|n
+соба́ка|köpek|f
+ко́шка|kedi|f
+он|o (eril)|x
+она́|o (dişil)|x
+оно́|o (nötr)|x
+и́ли|ya da|x
+то́же|de, da (aynı şekilde)|x
+S
+Э́то стол, а э́то стул.|Bu masa, bu ise sandalye.
+Кто э́то? Э́то врач.|Bu kim? Bu doktor.
+Что э́то? Э́то музе́й.|Bu ne? Bu müze.
+Где кни́га? Она́ там.|Kitap nerede? O orada.
+Где письмо́? Оно́ здесь.|Mektup nerede? O burada.
+Э́то ко́шка и́ли соба́ка?|Bu kedi mi, köpek mi?
+А́нна — студе́нтка.|Anna öğrencidir.
+Мой брат то́же студе́нт.|Erkek kardeşim de öğrenci.
+F
+Где стол? ___ там.|*Он / Она́ / Оно́|Masa nerede? O orada.|стол ünsüzle biter: eril, он.
+Где газе́та? ___ здесь.|*Она́ / Он / Оно́|Gazete nerede? O burada.|газе́та а ile biter: dişil, она́.
+Где пальто́? ___ там.|*Оно́ / Он / Она́|Palto nerede? O orada.|пальто́ о ile biter: nötr, оно́.
+Где па́па? ___ до́ма.|*Он / Она́ / Оно́|Baba nerede? O evde.|па́па а ile bitse de erkektir: он.
+___ э́то? Э́то соба́ка.|*Кто / Что / Где|Bu ne? Bu bir köpek.|Hayvanlar için de кто kullanılır.
+___ э́то? Э́то окно́.|*Что / Кто / Как|Bu ne? Bu pencere.|Cansız: что.
+Где дверь? ___ там.|*Она́ / Он / Оно́|Kapı nerede? O orada.|дверь ь ile biter ve dişildir; ь'li kelimeleri cinsiyetiyle ezberle.
+D Bu ne?
+A: Что э́то?|Bu ne?
+B: ?Э́то музе́й. // Э́то врач. // Она́ до́ма.|Bu müze.
+A: А кто э́то?|Peki bu kim?
+B: ?Э́то А́нна. Она́ студе́нтка. // Э́то стол. // Оно́ там.|Bu Anna. O öğrenci.
+
+@a1u2|Benim, senin, onun|İyelik zamirleri ve aile
+L
+# Türkçede ek, Rusçada ayrı kelime
+"Kitab**ım**" derken iyeliği isme eklersin. Rusça öne ayrı bir kelime koyar ve bu kelime **sahip olunanın** cinsiyetine uyar: моя́ кни́га. Konuşan erkek de olsa kadın da olsa fark etmez.
+| | Eril | Dişil | Nötr | Çoğul |
+| benim | мой | моя́ | моё | мои́ |
+| senin | твой | твоя́ | твоё | твои́ |
+| bizim | наш | на́ша | на́ше | на́ши |
+| sizin | ваш | ва́ша | ва́ше | ва́ши |
+# Değişmeyen üçlü
+его́ (onun, erkek), её (onun, kadın), их (onların) hiçbir zaman değişmez: его́ сестра́, его́ брат.
+! Burada sahibin cinsiyeti önemlidir: "onun kitabı" derken Rusça sana erkek mi, kadın mı diye sorar. Türkçe "o" bu bilgiyi saklar.
+W
+роди́тели|ebeveynler|p
+сын|oğul|m
+дочь|kız evlat|f
+ба́бушка|büyükanne|f
+де́душка|büyükbaba|m
+де́ти|çocuklar|p
+друзья́|arkadaşlar|p
+подру́га|kız arkadaş (dost)|f
+фами́лия|soyadı|f
+а́дрес|adres|m
+но́мер|numara|m
+фотогра́фия|fotoğraf|f
+су́мка|çanta|f
+ключ|anahtar|m
+ру́чка|tükenmez kalem|f
+тетра́дь|defter|f
+мой|benim (eril)|x
+твоя́|senin (dişil)|x
+наш|bizim (eril)|x
+ва́ше|sizin (nötr)|x
+его́|onun (erkeğin)|x
+её|onun (kadının)|x
+их|onların|x
+чей|kimin (eril)|x
+S
+Э́то моя́ ба́бушка.|Bu benim büyükannem.
+Где твой ключ?|Senin anahtarın nerede?
+Э́то на́ши де́ти.|Bunlar bizim çocuklarımız.
+Как ва́ша фами́лия?|Soyadınız ne?
+Его́ сестра́ — врач.|Onun kız kardeşi doktor. (erkeğin)
+Её муж — учи́тель.|Onun kocası öğretmen. (kadının)
+Чья э́то су́мка?|Bu kimin çantası?
+Мои́ роди́тели до́ма.|Annemle babam evde.
+F
+Э́то ___ кни́га.|*моя́ / мой / моё / мои́|Bu benim kitabım.|кни́га dişil: моя́.
+Э́то ___ окно́.|*на́ше / наш / на́ша / на́ши|Bu bizim penceremiz.|окно́ nötr: на́ше.
+Э́то ___ друзья́.|*мои́ / мой / моя́ / моё|Bunlar benim arkadaşlarım.|Çoğul: мои́.
+Где ___ де́душка?|*твой / твоя́ / твоё / твои́|Senin deden nerede?|де́душка а ile bitse de erkektir: твой.
+Э́то А́нна, а э́то ___ брат.|*её / его́ / их|Bu Anna, bu da onun erkek kardeşi.|Sahip kadın: её.
+Э́то Ива́н, а э́то ___ сестра́.|*его́ / её / моя́|Bu İvan, bu da onun kız kardeşi.|Sahip erkek: его́. Değişmez.
+___ э́то тетра́дь?|*Чья / Чей / Чьё / Чьи|Bu kimin defteri?|тетра́дь dişil: чья.
+___ э́то ключ?|*Чей / Чья / Чьё / Чьи|Bu kimin anahtarı?|ключ eril: чей.
+D Aile fotoğrafı
+A: Э́то твоя́ семья́?|Bu senin ailen mi?
+B: ?Да, э́то моя́ семья́. // Да, э́то мой семья́. // Да, э́то моё семья́.|Evet, bu benim ailem.
+A: А кто э́то?|Peki bu kim?
+B: ?Э́то мой брат Оле́г. // Э́то моя́ брат Оле́г. // Что э́то?|Bu erkek kardeşim Oleg.
+A: А э́то его́ жена́?|Bu da onun karısı mı?
+B: ?Да, э́то его́ жена́. // Да, э́то её жена́. // Да, э́то он жена́.|Evet, bu onun karısı.
+
+@a1u3|Bir masadan çok masaya|Çoğul isimler ve ev
+L
+# -lar / -ler yerine -ы / -и
+Türkçede çoğul eki ünlü uyumuna bakar, Rusçada son ünsüze.
+| Tekil sonu | Çoğul | Örnek |
+| sert ünsüz, а | ы | стол → столы́, ко́мната → ко́мнаты |
+| к г х ж ш ч щ, ь, й, я | и | кни́га → кни́ги, дверь → две́ри |
+| о (nötr) | а | окно́ → о́кна |
+| е (nötr) | я | мо́ре → моря́ |
+! к, г, х, ж, ч, ш, щ harflerinden sonra **asla** ы yazılmaz. Bu yedi harf ы'ya alerjiktir.
+# Haylazlar
+| Tekil | Çoğul |
+| друг | друзья́ |
+| брат | бра́тья |
+| сын | сыновья́ |
+| стул | сту́лья |
+| ребёнок | де́ти |
+| челове́к | лю́ди |
+| дом | дома́ |
+| го́род | города́ |
+! Türkçede "üç kitap" dersin, çoğul eki düşer. Rusçada sayılardan sonra başka bir hal gelir; bunu 7. ünitede göreceğiz.
+W
+сте́ны|duvarlar|p
+кни́ги|kitaplar|p
+о́кна|pencereler|p
+дома́|evler|p
+города́|şehirler|p
+лю́ди|insanlar|p
+челове́к|insan, kişi|m
+ребёнок|çocuk|m
+сту́лья|sandalyeler|p
+бра́тья|erkek kardeşler|p
+шкаф|dolap|m
+крова́ть|yatak|f
+ку́хня|mutfak|f
+ва́нная|banyo|f
+пол|yer, zemin|m
+стена́|duvar|f
+зе́ркало|ayna|n
+холоди́льник|buzdolabı|m
+телеви́зор|televizyon|m
+часы́|saat (cihaz)|p
+очки́|gözlük|p
+де́ньги|para|p
+эта́ж|kat|m
+кварти́ра|daire, apartman dairesi|f
+S
+Э́то мои́ кни́ги.|Bunlar benim kitaplarım.
+Где мои́ очки́?|Gözlüğüm nerede?
+Вот на́ши о́кна.|İşte bizim pencerelerimiz.
+Э́то на́ша кварти́ра.|Bu bizim dairemiz.
+Там ку́хня, а здесь ва́нная.|Orada mutfak, burada ise banyo.
+Где де́ньги?|Para nerede?
+Э́ти лю́ди — мои́ друзья́.|Bu insanlar benim arkadaşlarım.
+Чьи э́то часы́?|Bu saat kimin?
+F
+одна́ кни́га → ___|*кни́ги / кни́гы / кни́га|bir kitap → kitaplar|г'den sonra ы yazılmaz: и.
+одно́ окно́ → ___|*о́кна / о́кны / о́кни|bir pencere → pencereler|Nötr о → а, vurgu da kayar.
+оди́н стол → ___|*столы́ / столи́ / стола́|bir masa → masalar|Sert ünsüz: ы.
+оди́н друг → ___|*друзья́ / дру́ги / другы́|bir arkadaş → arkadaşlar|Düzensiz çoğul, ezberle.
+оди́н ребёнок → ___|*де́ти / ребёнки / лю́ди|bir çocuk → çocuklar|Bambaşka bir kelime: де́ти.
+одна́ дверь → ___|*две́ри / две́ры / дверя́|bir kapı → kapılar|ь düşer, и gelir.
+Где мои́ ___?|*очки́ / окно́ / шкаф|Gözlüğüm nerede?|мои́ çoğul ister; очки́ Rusçada hep çoğuldur.
+оди́н го́род → ___|*города́ / го́роды / го́роди|bir şehir → şehirler|Bazı eril isimler vurgulu -а́ alır.
+
+@a1u4|Birinci grup fiiller|Okuyorum, yapıyorum, biliyorum (-ешь)
+L
+# Fiil çekimi: burada evindesin
+Türkçede de fiil şahsa göre ek alır: oku**yorum**, oku**yorsun**. Rusça aynısını yapar, tek fark zamirin genelde söylenmesidir.
+| Şahıs | чита́ть | Ek |
+| я | чита́ю | -ю / -у |
+| ты | чита́ешь | -ешь |
+| он, она́ | чита́ет | -ет |
+| мы | чита́ем | -ем |
+| вы | чита́ете | -ете |
+| они́ | чита́ют | -ют / -ут |
+! Rusçada tek bir şimdiki zaman var: Я чита́ю hem "okuyorum" hem "okurum" demektir.
+# Vurgu ekteyse е, ё olur
+жить (yaşamak): я живу́, ты живёшь, он живёт. идти́ (gitmek): я иду́, ты идёшь.
+# Soru sormak için hiçbir şey ekleme
+"mı/mi" yok! Ты чита́ешь? Yalnızca sesini чита́ешь üzerinde yükselt.
+V
+чита́ть|okumak|чита́ю чита́ешь чита́ет чита́ем чита́ете чита́ют
+де́лать|yapmak|де́лаю де́лаешь де́лает де́лаем де́лаете де́лают
+знать|bilmek|зна́ю зна́ешь зна́ет зна́ем зна́ете зна́ют
+рабо́тать|çalışmak|рабо́таю рабо́таешь рабо́тает рабо́таем рабо́таете рабо́тают
+писа́ть|yazmak|пишу́ пи́шешь пи́шет пи́шем пи́шете пи́шут
+жить|yaşamak|живу́ живёшь живёт живём живёте живу́т
+идти́|gitmek (yürüyerek, şu an)|иду́ идёшь идёт идём идёте иду́т
+W
+чита́ть|okumak|v
+де́лать|yapmak|v
+знать|bilmek|v
+рабо́тать|çalışmak|v
+писа́ть|yazmak|v
+жить|yaşamak|v
+идти́|gitmek (yürüyerek)|v
+слу́шать|dinlemek|v
+ду́мать|düşünmek|v
+понима́ть|anlamak|v
+отдыха́ть|dinlenmek|v
+гуля́ть|gezmek, dolaşmak|v
+игра́ть|oynamak|v
+за́втракать|kahvaltı etmek|v
+обе́дать|öğle yemeği yemek|v
+у́жинать|akşam yemeği yemek|v
+изуча́ть|öğrenmek, çalışmak (konu)|v
+му́зыка|müzik|f
+сейча́с|şimdi|x
+всегда́|her zaman|x
+ча́сто|sık sık|x
+иногда́|bazen|x
+никогда́|asla|x
+они́|onlar|x
+S
+Что ты де́лаешь?|Ne yapıyorsun?
+Я чита́ю кни́гу.|Kitap okuyorum.
+Она́ слу́шает му́зыку.|O müzik dinliyor. (kadın)
+Мы сейча́с за́втракаем.|Şimdi kahvaltı ediyoruz.
+Они́ не рабо́тают сего́дня.|Onlar bugün çalışmıyor.
+Вы понима́ете по-ру́сски?|Rusça anlıyor musunuz?
+Я не зна́ю э́то сло́во.|Bu kelimeyi bilmiyorum.
+Она́ никогда́ не отдыха́ет.|O asla dinlenmez. (kadın)
+Где вы живёте?|Nerede yaşıyorsunuz?
+F
+Я ___ кни́гу.|*чита́ю / чита́ет / чита́ешь|Kitap okuyorum.|я → -ю.
+Ты ___ му́зыку?|*слу́шаешь / слу́шает / слу́шаете|Müzik dinliyor musun?|ты → -ешь.
+Они́ ___ здесь.|*рабо́тают / рабо́тает / рабо́таем|Onlar burada çalışıyor.|они́ → -ют.
+Мы ___ в Стамбу́ле.|*живём / живу́т / живёте|İstanbul'da yaşıyoruz.|мы → vurguluysa -ём.
+Она́ ___ письмо́.|*пи́шет / пи́шут / пишу́|O mektup yazıyor. (kadın)|писа́ть'te с → ш olur.
+Что вы ___?|*де́лаете / де́лаешь / де́лают|Ne yapıyorsunuz?|вы → -ете.
+Он никогда́ ___ отдыха́ет.|*не / нет / ни|O asla dinlenmez.|Türkçedeki gibi çift olumsuz: "asla dinlenmez".
+D Telefonda
+A: Приве́т! Что ты де́лаешь?|Selam! Ne yapıyorsun?
+B: ?Я чита́ю. А ты? // Я чита́ет. А ты? // Меня́ зову́т Ли́на.|Okuyorum. Ya sen?
+A: Я гуля́ю. Ты сего́дня рабо́таешь?|Geziyorum. Bugün çalışıyor musun?
+B: ?Нет, я сего́дня отдыха́ю. // Нет, я сего́дня отдыха́ешь. // Да, э́то рабо́та.|Hayır, bugün dinleniyorum.
+
+@a1u5|İkinci grup fiiller|Konuşuyorum, seviyorum, istiyorum (-ишь)
+L
+# İkinci ailenin ünlüsü: и
+| Şahıs | говори́ть | Ek |
+| я | говорю́ | -ю / -у |
+| ты | говори́шь | -ишь |
+| он, она́ | говори́т | -ит |
+| мы | говори́м | -им |
+| вы | говори́те | -ите |
+| они́ | говоря́т | -ят / -ат |
+! Türkçede geniş zamanda da iki aile vardır: "yaz**ar**" ama "gel**ir**". Hangisi hangi ailede, ezberlersin. Burada da öyle; -ить ile bitenlerin çoğu 2. gruptur.
+# Birinci tekilde ünsüz değişir
+люби́ть → я люблю́ (araya л girer), ви́деть → я ви́жу, ходи́ть → я хожу́. Türkçedeki "git- → gidiyorum" gibi bir ses olayı. Yalnızca я biçiminde olur.
+# Karışık fiil: хоте́ть (istemek)
+я хочу́, ты хо́чешь, он хо́чет, ama мы хоти́м, вы хоти́те, они́ хотя́т.
+# по-ру́сски ve ру́сский язы́к
+Я говорю́ **по-ру́сски** (Rusça konuşuyorum), ama Я изуча́ю **ру́сский язы́к** (Rus dilini öğreniyorum).
+V
+говори́ть|konuşmak, söylemek|говорю́ говори́шь говори́т говори́м говори́те говоря́т
+люби́ть|sevmek|люблю́ лю́бишь лю́бит лю́бим лю́бите лю́бят
+смотре́ть|bakmak, izlemek|смотрю́ смо́тришь смо́трит смо́трим смо́трите смо́трят
+ви́деть|görmek|ви́жу ви́дишь ви́дит ви́дим ви́дите ви́дят
+учи́ть|öğrenmek, ezberlemek|учу́ у́чишь у́чит у́чим у́чите у́чат
+хоте́ть|istemek|хочу́ хо́чешь хо́чет хоти́м хоти́те хотя́т
+гото́вить|hazırlamak, yemek yapmak|гото́влю гото́вишь гото́вит гото́вим гото́вите гото́вят
+W
+говори́ть|konuşmak, söylemek|v
+люби́ть|sevmek|v
+смотре́ть|bakmak, izlemek|v
+ви́деть|görmek|v
+учи́ть|öğrenmek, ezberlemek|v
+хоте́ть|istemek|v
+гото́вить|hazırlamak, pişirmek|v
+стоя́ть|ayakta durmak|v
+лежа́ть|yatmak, uzanmak|v
+сиде́ть|oturmak (oturur olmak)|v
+кури́ть|sigara içmek|v
+по́мнить|hatırlamak|v
+звони́ть|telefon etmek|v
+фильм|film|m
+спорт|spor|m
+футбо́л|futbol|m
+ко́фе|kahve|m
+немно́го|biraz|x
+хорошо́|iyi (nasıl?)|x
+о́чень|çok|x
+то́лько|sadece|x
+по-англи́йски|İngilizce|x
+ру́сский язы́к|Rus dili|m
+S
+Я говорю́ по-туре́цки.|Türkçe konuşuyorum.
+Ты говори́шь по-англи́йски?|İngilizce konuşuyor musun?
+Я немно́го говорю́ по-ру́сски.|Biraz Rusça konuşuyorum.
+Она́ лю́бит ко́фе.|O kahveyi seviyor. (kadın)
+Мы смо́трим фильм.|Film izliyoruz.
+Я хочу́ чай.|Çay istiyorum.
+Что вы хоти́те?|Ne istiyorsunuz?
+Они́ о́чень хорошо́ говоря́т по-ру́сски.|Onlar çok iyi Rusça konuşuyor.
+Я учу́ но́вые слова́.|Yeni kelimeler öğreniyorum.
+F
+Я ___ по-туре́цки.|*говорю́ / говори́т / говоря́т|Türkçe konuşuyorum.|я → -ю.
+Они́ ___ футбо́л.|*лю́бят / люби́ть / лю́бит|Onlar futbolu seviyor.|2. grup, они́ → -ят.
+Я ___ чай.|*люблю́ / любю́ / лю́бишь|Çayı seviyorum.|я biçiminde araya л girer: люблю́.
+Ты ___ э́тот дом?|*ви́дишь / ви́жу / ви́дят|Bu evi görüyor musun?|ты → -ишь.
+Мы ___ ко́фе.|*хоти́м / хо́чем / хотя́т|Kahve istiyoruz.|хоте́ть çoğulda 2. gruba geçer: хоти́м.
+Он ___ ко́фе.|*хо́чет / хо́тит / хотя́т|O kahve istiyor.|Tekilde 1. grup: хо́чет.
+Я изуча́ю ___.|*ру́сский язы́к / по-ру́сски / ру́сски|Rus dilini öğreniyorum.|изуча́ть nesne ister: ру́сский язы́к.
+Вы говори́те ___?|*по-ру́сски / ру́сский язы́к / ру́сский|Rusça konuşuyor musunuz?|говори́ть ile "nasıl?": по-ру́сски.
+D Diller
+A: Вы говори́те по-ру́сски?|Rusça konuşuyor musunuz?
+B: ?Да, немно́го. // Да, ру́сский язы́к. // Нет, спаси́бо, чай.|Evet, biraz.
+A: О́чень хорошо́ говори́те!|Çok iyi konuşuyorsunuz!
+B: ?Спаси́бо! Я учу́ ру́сский язы́к. // Спаси́бо! Я у́чит ру́сский язы́к. // Извини́те, где метро́?|Teşekkürler! Rus dilini öğreniyorum.
+
+@a1u6|Sıfatlar ve renkler|Büyük, yeni, kırmızı: sıfat da uyum ister
+L
+# Sıfat isme ayna tutar
+Türkçede "yeni" hiç değişmez. Rusçada sıfat, ismin cinsiyetini kopyalar.
+| | Son ek | Örnek |
+| Eril | -ый / -ий / -о́й | но́вый дом |
+| Dişil | -ая | но́вая кни́га |
+| Nötr | -ое | но́вое окно́ |
+| Çoğul | -ые / -ие | но́вые дома́ |
+! Sorusu da değişir: Како́й дом? Кака́я кни́га? Како́е окно́? Каки́е дома́? Türkçesi hep "nasıl / hangi".
+! Alerji kuralı burada da geçerli: ру́сск**ий**, ма́леньк**ие**. к'den sonra ы yazılmaz.
+# э́тот ailesi
+э́тот дом, э́та кни́га, э́то окно́, э́ти дома́. Dikkat: "Bu ev**dir**" = Э́то дом. "Bu ev" = э́тот дом.
+# İki tane mavi
+Rusçada си́ний (lacivert, koyu mavi) ve голубо́й (açık mavi) iki **ayrı** renktir. Türkçedeki lacivert / mavi ayrımı bu konuda sana avantaj sağlar.
+W
+но́вый|yeni|adj
+ста́рый|eski, yaşlı|adj
+большо́й|büyük|adj
+ма́ленький|küçük|adj
+краси́вый|güzel|adj
+хоро́ший|iyi|adj
+плохо́й|kötü|adj
+дорого́й|pahalı, sevgili|adj
+дешёвый|ucuz|adj
+интере́сный|ilginç|adj
+молодо́й|genç|adj
+холо́дный|soğuk|adj
+горя́чий|sıcak (yiyecek, içecek)|adj
+кра́сный|kırmızı|adj
+бе́лый|beyaz|adj
+чёрный|siyah|adj
+зелёный|yeşil|adj
+жёлтый|sarı|adj
+си́ний|lacivert, koyu mavi|adj
+голубо́й|açık mavi|adj
+се́рый|gri|adj
+цвет|renk|m
+како́й|hangi, nasıl (eril)|x
+э́тот|bu (eril)|x
+S
+Э́то но́вая маши́на.|Bu yeni bir araba.
+Э́та маши́на о́чень дорога́я.|Bu araba çok pahalı.
+Како́й э́то цвет?|Bu hangi renk?
+Я люблю́ чёрный ко́фе.|Sade (siyah) kahve severim.
+Здесь о́чень краси́вое мо́ре.|Burada deniz çok güzel.
+Каки́е краси́вые дома́!|Ne güzel evler!
+Э́то интере́сный фильм.|Bu ilginç bir film.
+Моя́ ко́мната ма́ленькая.|Odam küçük.
+F
+Э́то ___ дом.|*большо́й / больша́я / большо́е|Bu büyük bir ev.|дом eril: большо́й.
+Э́то ___ кни́га.|*интере́сная / интере́сный / интере́сное|Bu ilginç bir kitap.|кни́га dişil: -ая.
+Э́то ___ пальто́.|*кра́сное / кра́сная / кра́сный|Bu kırmızı bir palto.|пальто́ nötr: -ое.
+Э́то ___ часы́.|*дороги́е / дорого́й / дорога́я|Bu pahalı bir saat.|часы́ hep çoğul: дороги́е.
+___ маши́на краси́вая.|*Э́та / Э́тот / Э́то|Bu araba güzel.|"Bu araba" (tamlama): dişil э́та.
+___ моя́ маши́на.|*Э́то / Э́та / Э́тот|Bu benim arabam.|"Bu ...dır" cümlesinde hep э́то.
+___ э́то у́лица?|*Кака́я / Како́й / Како́е|Bu hangi sokak?|у́лица dişil: кака́я.
+Я люблю́ ___ чай.|*зелёный / зелёная / зелёное|Yeşil çay severim.|чай eril: зелёный.
+D Mağazada
+A: Како́е пальто́ вы хоти́те?|Nasıl bir palto istiyorsunuz?
+B: ?Я хочу́ чёрное пальто́. // Я хочу́ чёрная пальто́. // Я хочу́ чёрный ко́фе.|Siyah bir palto istiyorum.
+A: Вот краси́вое чёрное пальто́.|İşte güzel siyah bir palto.
+B: ?Да, но оно́ дорого́е. // Да, но она́ дорога́я. // Да, но он дорого́й.|Evet ama pahalı.
+
+@a1u7|Sayılar, yaş ve alışveriş|Kaç ruble? Kaç yaşındasın?
+L
+# 1–20
+| 1 оди́н | 2 два | 3 три | 4 четы́ре | 5 пять |
+| 6 шесть | 7 семь | 8 во́семь | 9 де́вять | 10 де́сять |
+| 11 оди́ннадцать | 12 двена́дцать | 13 трина́дцать | 14 четы́рнадцать | 15 пятна́дцать |
+| 16 шестна́дцать | 17 семна́дцать | 18 восемна́дцать | 19 девятна́дцать | 20 два́дцать |
+-надцать, "on üstünde" demektir: три-на-дцать = 3 + 10. Türkçedeki on üç'ün tersi.
+# Onluklar
+три́дцать 30, со́рок 40, пятьдеся́т 50, шестьдеся́т 60, се́мьдесят 70, во́семьдесят 80, девяно́сто 90, сто 100, ты́сяча 1000.
+# Sayıdan sonra isim
+Türkçede sayı çoğulu siler: "beş ruble". Rusçada isim üç kılığa girer.
+| Sayı | ruble | yıl | saat |
+| 1, 21, 31 | рубль | год | час |
+| 2, 3, 4, 22 | рубля́ | го́да | часа́ |
+| 5–20, 25, 100 | рубле́й | лет | часо́в |
+! Son rakama bak; 11–14 hariç, onlar hep üçüncü sütun.
+! 1 ve 2'nin cinsiyeti var: оди́н дом, одна́ кни́га, одно́ окно́; два до́ма ama две кни́ги.
+# Yaş
+Мне два́дцать лет: "Bana yirmi yıl." Yaşı olan kişi -e halinde: мне, тебе́, ему́, ей.
+W
+оди́н|bir|x
+два|iki|x
+три|üç|x
+четы́ре|dört|x
+пять|beş|x
+шесть|altı|x
+семь|yedi|x
+во́семь|sekiz|x
+де́вять|dokuz|x
+де́сять|on|x
+два́дцать|yirmi|x
+три́дцать|otuz|x
+со́рок|kırk|x
+сто|yüz|x
+ты́сяча|bin|f
+ско́лько|kaç, ne kadar|x
+год|yıl|m
+рубль|ruble|m
+магази́н|mağaza, dükkan|m
+купи́ть|satın almak|v
+до́рого|pahalı (zarf)|x
+дёшево|ucuz (zarf)|x
+ка́рта|kart, harita|f
+нали́чные|nakit|p
+S
+Ско́лько тебе́ лет?|Kaç yaşındasın?
+Мне два́дцать оди́н год.|Yirmi bir yaşındayım.
+Ско́лько сто́ит э́та кни́га?|Bu kitap ne kadar?
+Она́ сто́ит пятьсо́т рубле́й.|O beş yüz ruble.
+Э́то о́чень до́рого!|Bu çok pahalı!
+Моему́ бра́ту три го́да.|Erkek kardeşim üç yaşında.
+Да́йте, пожа́луйста, два ко́фе.|İki kahve verin, lütfen.
+Мо́жно ка́рту и́ли то́лько нали́чные?|Kart olur mu, yoksa sadece nakit mi?
+F
+Мне два́дцать ___.|*лет / го́да / год|Yirmi yaşındayım.|20 → лет.
+Ему́ два́дцать два ___.|*го́да / лет / год|O yirmi iki yaşında.|Son rakam 2: го́да.
+Э́то сто́ит пять ___.|*рубле́й / рубля́ / рубль|Bu beş ruble.|5 → рубле́й.
+Э́то сто́ит три ___.|*рубля́ / рубле́й / рубль|Bu üç ruble.|2, 3, 4 → рубля́.
+Ей два́дцать оди́н ___.|*год / го́да / лет|O yirmi bir yaşında.|Son rakam 1: год.
+___ двена́дцать лет.|*Мне / Я / Меня́|On iki yaşındayım.|Yaş "bana" ile söylenir: мне.
+Вот ___ кни́ги~f.|*две / два / оди́н|İşte iki kitap.|кни́га dişil: две.
+Ему́ оди́ннадцать ___.|*лет / год / го́да|O on bir yaşında.|11–14 istisna: hep лет.
+D Kitapçıda
+A: Здра́вствуйте! Ско́лько сто́ит э́та ка́рта?|Merhaba! Bu harita ne kadar?
+B: ?Две́сти рубле́й. // Две́сти рубль. // Мне две́сти лет.|İki yüz ruble.
+A: Хорошо́. Мо́жно ка́рту?|Tamam. Kart olur mu?
+B: ?Нет, то́лько нали́чные. // Нет, э́то кни́га. // Да, два го́да.|Hayır, sadece nakit.
+
+@a1u8|Saat, günler ve günlük rutin|Uyanıyorum, yıkanıyorum: -ся'lı fiiller
+L
+# Saat kaç?
+Ско́лько вре́мени? ya da Кото́рый час? diye sorulur.
+| Saat | Rusça |
+| 1:00 | час |
+| 2:00 | два часа́ |
+| 5:00 | пять часо́в |
+| 7:30 | семь три́дцать |
+"Saat beş**te**" için в koy: в пять часо́в.
+# Gün adları
+в понеде́льник: pazartesi (günü). Bazılarında ses değişir: среда́ → в сре́ду, суббо́та → в суббо́ту, пя́тница → в пя́тницу.
+! Hafta Türkiye'deki gibi pazartesi başlar. вто́рник "ikinci", четве́рг "dördüncü", пя́тница "beşinci" kelimelerinden gelir: gün adları kendini sayıyor.
+# -ся = kendi kendine
+Türkçedeki -n eki gibi: yıka**n**mak = умыва́ться, giyi**n**mek = одева́ться. Ünsüzden sonra -ся, ünlüden sonra **-сь**.
+| я | умыва́юсь |
+| ты | умыва́ешься |
+| он | умыва́ется |
+| мы | умыва́емся |
+| вы | умыва́етесь |
+| они́ | умыва́ются |
+! -тся ve -ться ikisi de "tsa" okunur: умыва́ется = umıváyitsa.
+V
+просыпа́ться|uyanmak|просыпа́юсь просыпа́ешься просыпа́ется просыпа́емся просыпа́етесь просыпа́ются
+занима́ться|uğraşmak, ders çalışmak|занима́юсь занима́ешься занима́ется занима́емся занима́етесь занима́ются
+встава́ть|kalkmak|встаю́ встаёшь встаёт встаём встаёте встаю́т
+ложи́ться|yatmak (yatağa girmek)|ложу́сь ложи́шься ложи́тся ложи́мся ложи́тесь ложа́тся
+W
+понеде́льник|pazartesi|m
+вто́рник|salı|m
+среда́|çarşamba|f
+четве́рг|perşembe|m
+пя́тница|cuma|f
+суббо́та|cumartesi|f
+воскресе́нье|pazar|n
+просыпа́ться|uyanmak|v
+встава́ть|kalkmak|v
+умыва́ться|yüzünü yıkamak|v
+одева́ться|giyinmek|v
+занима́ться|uğraşmak, ders çalışmak|v
+ложи́ться спать|yatmak, uyumaya gitmek|v
+начина́ться|başlamak (kendiliğinden)|v
+вре́мя|zaman|n
+у́тром|sabahleyin|x
+днём|gündüz, öğlen|x
+ве́чером|akşamleyin|x
+но́чью|geceleyin|x
+ра́но|erken|x
+по́здно|geç|x
+обы́чно|genellikle|x
+пото́м|sonra|x
+когда́|ne zaman|x
+S
+Ско́лько сейча́с вре́мени?|Şu an saat kaç?
+Сейча́с три часа́.|Şu an saat üç.
+Я просыпа́юсь в семь часо́в.|Saat yedide uyanırım.
+Обы́чно я встаю́ ра́но.|Genellikle erken kalkarım.
+Фильм начина́ется в во́семь часо́в.|Film saat sekizde başlıyor.
+В суббо́ту мы отдыха́ем.|Cumartesi dinleniyoruz.
+Ве́чером я занима́юсь спо́ртом.|Akşamları spor yaparım.
+Когда́ ты ложи́шься спать?|Ne zaman yatarsın?
+F
+Я ___ в во́семь часо́в.|*просыпа́юсь / просыпа́ется / просыпа́ешься|Saat sekizde uyanırım.|я, ünlüden sonra: -сь.
+Уро́к ___ в де́вять.|*начина́ется / начина́ет / начина́юсь|Ders dokuzda başlıyor.|Ders kendisi başlıyor: -ся gerekli.
+Сейча́с два ___.|*часа́ / часо́в / час|Şu an saat iki.|2, 3, 4 → часа́.
+Сейча́с де́сять ___.|*часо́в / часа́ / час|Şu an saat on.|5–20 → часо́в.
+В ___ я не рабо́таю.|*суббо́ту / суббо́та / суббо́ты|Cumartesi çalışmıyorum.|Gün adı в ile belirtme haline girer: а → у.
+Мы ра́но ___.|*встаём / встаю́т / встава́ем|Erken kalkarız.|встава́ть çekiminde -ва- düşer.
+___ он у́жинает, а пото́м чита́ет.|*Ве́чером / Ве́чер / В ве́чер|Akşam yemek yer, sonra okur.|"Akşamleyin" = ве́чером, edat almaz.
+R Мой день
+Меня́ зову́т Ма́ша. Я студе́нтка. Обы́чно я просыпа́юсь в семь часо́в. Я умыва́юсь, одева́юсь и за́втракаю. У́тром я люблю́ чёрный ко́фе. Пото́м я иду́ в университе́т. Уро́ки начина́ются в де́вять часо́в. Ве́чером я занима́юсь, а пото́м смотрю́ фильм. В суббо́ту и воскресе́нье я отдыха́ю.
+> Adım Maşa. Öğrenciyim. Genellikle saat yedide uyanırım. Yüzümü yıkar, giyinir ve kahvaltı ederim. Sabahları sade kahve severim. Sonra üniversiteye giderim. Dersler saat dokuzda başlar. Akşam ders çalışırım, sonra film izlerim. Cumartesi ve pazar dinlenirim.
+Q Maşa saat kaçta uyanıyor?|Yedide|Dokuzda|Sekizde
+Q Sabah ne içmeyi seviyor?|Sade kahve|Yeşil çay|Süt
+Q Hafta sonu ne yapıyor?|Dinleniyor|Çalışıyor|Üniversiteye gidiyor
+
+@a1u9|Geçmiş zaman|Dün ne yaptın? Rusça burada kolaylaşıyor
+L
+# Altı ek yerine dört
+Geçmiş zamanda şahıs eki **yok**. Yalnızca cinsiyet ve çoğul var. -ть'yi at, ekle:
+| Kim | Ek | чита́ть | быть |
+| erkek | -л | чита́л | был |
+| kadın | -ла | чита́ла | была́ |
+| nötr | -ло | чита́ло | бы́ло |
+| çoğul | -ли | чита́ли | бы́ли |
+Kendin için konuşurken kendi cinsiyetini kullan: kadınsan Я чита́ла, erkeksen Я чита́л.
+! Türkçede "okudum" diyen kişinin cinsiyeti gizlidir. Rusçada tek bir fiil bunu ele verir. вы ile her zaman çoğul: Вы чита́ли?
+! Rusçada -miş'li geçmiş yoktur. "Gelmiş" demek için говоря́т (diyorlar ki) ya da ка́жется (galiba) eklersin.
+# Birkaç düzensiz
+идти́ → шёл, шла, шли. мочь → мог, могла́, могли́. есть (yemek) → ел, е́ла, е́ли.
+# -ся'lılar
+он занима́л**ся**, она́ занима́ла**сь**, они́ занима́ли**сь**.
+W
+был|idi, vardı (eril)|v
+была́|idi, vardı (dişil)|v
+бы́ло|idi, vardı (nötr)|v
+бы́ли|idiler, vardı (çoğul)|v
+есть|yemek (fiil)|v
+пить|içmek|v
+спать|uyumak|v
+встреча́ть|karşılamak|v
+спра́шивать|sormak|v
+отвеча́ть|cevap vermek|v
+помога́ть|yardım etmek|v
+уже́|çoktan, artık|x
+ещё|hâlâ, daha|x
+давно́|uzun zamandır, çoktandır|x
+ра́ньше|eskiden, daha önce|x
+неда́вно|geçenlerde|x
+позавчера́|evvelsi gün|x
+весь день|bütün gün|x
+вме́сте|birlikte|x
+почему́|neden|x
+потому́ что|çünkü|x
+конце́рт|konser|m
+вы́ставка|sergi|f
+пого́да|hava|f
+S
+Что ты де́лал вчера́?|Dün ne yaptın? (erkeğe)
+Вчера́ я была́ до́ма.|Dün evdeydim. (kadın)
+Мы весь день гуля́ли.|Bütün gün gezdik.
+Она́ чита́ла, а он спал.|O okuyordu, o ise uyuyordu. (kadın, erkek)
+Пого́да была́ хоро́шая.|Hava güzeldi.
+Ра́ньше я жил в Москве́.|Eskiden Moskova'da yaşıyordum. (erkek)
+Почему́ вы не отвеча́ли?|Neden cevap vermiyordunuz?
+Конце́рт был о́чень интере́сный.|Konser çok ilginçti.
+F
+Вчера́ А́нна ___ кни́гу.|*чита́ла / чита́л / чита́ли|Dün Anna kitap okudu.|Anna kadın: -ла.
+Ива́н ___ до́ма.|*был / была́ / бы́ли|İvan evdeydi.|Erkek: был.
+Де́ти ___ в па́рке.|*гуля́ли / гуля́л / гуля́ла|Çocuklar parkta gezdi.|Çoğul: -ли.
+Вы ___ э́тот фильм?|*смотре́ли / смотре́л / смотре́ла|Bu filmi izlediniz mi?|вы ile tek kişi bile olsa -ли.
+У́тро ___ холо́дное.|*бы́ло / был / была́|Sabah soğuktu.|у́тро nötr: бы́ло.
+Она́ весь день ___.|*занима́лась / занима́лся / занима́лось|O bütün gün ders çalıştı. (kadın)|Ünlüden sonra -сь: занима́лась.
+Ма́ма ___ на рабо́те.|*была́ / был / бы́ло|Anne işteydi.|Dişil, vurgu sonda: была́.
+D Hafta sonu
+A: Ли́на, что ты де́лала в суббо́ту?|Lina, cumartesi ne yaptın?
+B: ?Я была́ на конце́рте. // Я был на конце́рте. // Я люблю́ суббо́ту.|Konserdeydim.
+A: Конце́рт был хоро́ший?|Konser iyi miydi?
+B: ?Да, он был о́чень интере́сный. // Да, она́ была́ о́чень интере́сная. // Нет, ещё ра́но.|Evet, çok ilginçti.
+
+@a1u10|Gelecek zaman ve hava|Yarın ne yapacaksın?
+L
+# быть + mastar = -ecek
+Türkçedeki -ecek ekinin işini **бу́ду** görür; asıl fiil mastar halinde kalır.
+| я | бу́ду чита́ть | okuyacağım |
+| ты | бу́дешь чита́ть | okuyacaksın |
+| он, она́ | бу́дет чита́ть | okuyacak |
+| мы | бу́дем чита́ть | okuyacağız |
+| вы | бу́дете чита́ть | okuyacaksınız |
+| они́ | бу́дут чита́ть | okuyacaklar |
+Tek başına: За́втра бу́дет дождь (Yarın yağmur olacak).
+! Şimdilik tek gelecek zaman bu. B1'de "bitirip sonuç alacağım" diyen ikinci bir gelecek zamanla tanışacaksın.
+# Hava için özne arama
+Türkçede "Soğuk." dersin, Rusçada da Хо́лодно. Geçmişte бы́ло хо́лодно, gelecekte бу́дет хо́лодно.
+# Mevsimler
+зимо́й (kışın), весно́й (ilkbaharda), ле́том (yazın), о́сенью (sonbaharda): edatsız, "-in" gibi.
+V
+быть|olmak (gelecek)|бу́ду бу́дешь бу́дет бу́дем бу́дете бу́дут
+W
+весна́|ilkbahar|f
+о́сень|sonbahar|f
+зимо́й|kışın|x
+ле́том|yazın|x
+весно́й|ilkbaharda|x
+о́сенью|sonbaharda|x
+дождь|yağmur|m
+снег|kar|m
+ве́тер|rüzgâr|m
+не́бо|gökyüzü|n
+хо́лодно|soğuk (hava)|x
+тепло́|ılık, sıcak|x
+жа́рко|çok sıcak|x
+гра́дус|derece|m
+ме́сяц|ay (takvim)|m
+план|plan|m
+о́тпуск|yıllık izin, tatil|m
+кани́кулы|okul tatili|p
+пра́здник|bayram|m
+путеше́ствовать|seyahat etmek|v
+послеза́втра|öbür gün|x
+ско́ро|yakında|x
+мо́жет быть|belki|x
+S
+Что ты бу́дешь де́лать за́втра?|Yarın ne yapacaksın?
+За́втра я бу́ду отдыха́ть.|Yarın dinleneceğim.
+Сего́дня хо́лодно, идёт снег.|Bugün soğuk, kar yağıyor.
+Ле́том мы бу́дем путеше́ствовать.|Yazın seyahat edeceğiz.
+Кака́я за́втра бу́дет пого́да?|Yarın hava nasıl olacak?
+Мо́жет быть, бу́дет дождь.|Belki yağmur yağacak.
+Зимо́й здесь о́чень хо́лодно.|Kışın burası çok soğuk olur.
+Вчера́ бы́ло тепло́.|Dün hava ılıktı.
+F
+За́втра мы ___ рабо́тать.|*бу́дем / бу́дут / бу́дете|Yarın çalışacağız.|мы → бу́дем.
+Я бу́ду ___ фильм.|*смотре́ть / смотрю́ / смотре́л|Film izleyeceğim.|бу́ду'dan sonra mastar gelir.
+За́втра ___ дождь.|*бу́дет / был / бу́дут|Yarın yağmur olacak.|дождь tekil: бу́дет.
+Вчера́ ___ хо́лодно.|*бы́ло / был / бу́дет|Dün soğuktu.|Öznesiz cümlede nötr: бы́ло.
+___ мы отдыха́ем на мо́ре.|*Ле́том / Ле́то / В ле́то|Yazın denizde tatil yaparız.|"Yazın" = ле́том, edatsız.
+Они́ ___ жить в Анкаре́.|*бу́дут / бу́дет / бу́дем|Onlar Ankara'da yaşayacak.|они́ → бу́дут.
+Сейча́с ___ снег.|*идёт / де́лает / ви́дит|Şu an kar yağıyor.|Rusçada yağmur ve kar "yürür": идёт.
+D Tatil planı
+A: Что ты бу́дешь де́лать ле́том?|Yazın ne yapacaksın?
+B: ?Я бу́ду путеше́ствовать. // Я бу́ду путеше́ствую. // Я путеше́ствовал.|Seyahat edeceğim.
+A: Где?|Nerede?
+B: ?Мо́жет быть, на мо́ре. // Мо́жет быть, зимо́й. // Мо́жет быть, вчера́.|Belki deniz kenarında.
+A: Хорошо́! Там бу́дет тепло́.|Güzel! Orada hava sıcak olacak.
+B: ?Да, ле́том там всегда́ жа́рко. // Да, там был снег за́втра. // Нет, я не студе́нт.|Evet, yazın orası hep çok sıcak olur.
+
+@a1u11|Kendini tanıt|У меня́ есть: "bende var" ve A1 kapanışı
+L
+# Bende var
+Türkçe: "Ben**im** kardeşim **var**." Rusça: У меня́ есть брат = "Ben**de** var kardeş." İkisinde de "sahip olmak" fiili yoktur, "var" vardır. İngilizce konuşanların zorlandığı yerde sen rahatsın.
+| у меня́ есть | benim var |
+| у тебя́ есть | senin var |
+| у него́ есть | onun var (erkek) |
+| у неё есть | onun var (kadın) |
+| у нас есть | bizim var |
+| у вас есть | sizin var |
+| у них есть | onların var |
+! Yok = нет. У меня́ нет вре́мени (vaktim yok). нет'ten sonra isim değişir; bunu A2'de tamlayan halinde işleyeceğiz.
+# Nereliyim, ne iş yaparım
+Я из Ту́рции. Я живу́ в Бу́рсе. Я учу́сь в университе́те (üniversitede okuyorum).
+Meslek için: Кто вы по профе́ссии? — Я инжене́р.
+V
+учи́ться|öğrenim görmek|учу́сь у́чишься у́чится у́чимся у́читесь у́чатся
+W
+у меня́ есть|benim var|x
+у тебя́ есть|senin var|x
+профе́ссия|meslek|f
+инжене́р|mühendis|m
+медсестра́|hemşire|f
+программи́ст|programcı|m
+университе́т|üniversite|m
+фи́зика|fizik|f
+матема́тика|matematik|f
+хо́бби|hobi|n
+учи́ться|öğrenim görmek|v
+страна́|ülke|f
+Ту́рция|Türkiye|f
+Росси́я|Rusya|f
+ту́рок|Türk (erkek)|m
+турча́нка|Türk (kadın)|f
+ру́сский|Rus (erkek)|m
+иностра́нец|yabancı|m
+за́мужем|evli (kadın)|x
+жена́т|evli (erkek)|x
+из|-den (nereden)|x
+мечта́|hayal, düş|f
+рису́нок|çizim|m
+гита́ра|gitar|f
+S
+У меня́ есть сестра́ и брат.|Bir kız, bir erkek kardeşim var.
+У вас есть де́ти?|Çocuklarınız var mı?
+Я из Ту́рции, но живу́ в Москве́.|Türkiye'denim ama Moskova'da yaşıyorum.
+Кто вы по профе́ссии?|Mesleğiniz ne?
+Я учу́сь в университе́те.|Üniversitede okuyorum.
+Моё хо́бби — му́зыка.|Hobim müzik.
+У него́ есть гита́ра.|Onun gitarı var. (erkek)
+Моя́ мечта́ — жить на мо́ре.|Hayalim deniz kenarında yaşamak.
+F
+___ есть соба́ка.|*У меня́ / Я / Мне|Bir köpeğim var.|"Bende var": у меня́ есть.
+У ___ есть маши́на? (sen)|*тебя́ / ты / тебе́|Senin araban var mı?|у'dan sonra тебя́.
+Э́то А́нна. У ___ есть сын.|*неё / него́ / её|Bu Anna. Onun bir oğlu var.|Edattan sonra её'nün başına н gelir: у неё.
+Я ___ Ту́рции.|*из / в / на|Ben Türkiye'denim.|из = -den.
+Она́ ___ в университе́те.|*у́чится / у́чит / учи́ть|O üniversitede okuyor. (kadın)|Okulda okumak: учи́ться (-ся'lı).
+Э́то Ива́н. У ___ есть брат.|*него́ / его́ / неё|Bu İvan. Onun bir erkek kardeşi var.|его́ → у него́.
+Кто вы по ___?|*профе́ссии / профе́ссия / профе́ссию|Mesleğiniz ne?|Kalıp ifade: по профе́ссии.
+D Yeni biri
+A: Приве́т! Я Оле́г. А как тебя́ зову́т?|Selam! Ben Oleg. Senin adın ne?
+B: ?Меня́ зову́т Дени́з. Я из Ту́рции. // Он Дени́з. // Тебя́ зову́т Оле́г.|Adım Deniz. Türkiye'denim.
+A: О́чень прия́тно! Ты у́чишься и́ли рабо́таешь?|Memnun oldum! Okuyor musun, çalışıyor musun?
+B: ?Я учу́сь в университе́те. // Я учу́ университе́т. // У меня́ есть брат.|Üniversitede okuyorum.
+A: А како́е у тебя́ хо́бби?|Peki hobin ne?
+B: ?Я люблю́ му́зыку. // Я из Ту́рции. // Мне два́дцать лет.|Müziği severim.
+R Знако́мство
+Здра́вствуйте! Меня́ зову́т Эли́ф. Мне два́дцать оди́н год. Я из Ту́рции, живу́ в Бу́рсе. Я учу́сь в университе́те и изуча́ю фи́зику. У меня́ есть брат. Его́ зову́т Кан, он программи́ст. Ещё у меня́ есть ко́шка. Она́ бе́лая и о́чень краси́вая. Я люблю́ му́зыку, спорт и хоро́шие фи́льмы. Ле́том я бу́ду путеше́ствовать. Моя́ мечта́ — жить на мо́ре.
+> Merhaba! Adım Elif. Yirmi bir yaşındayım. Türkiye'denim, Bursa'da yaşıyorum. Üniversitede okuyorum ve fizik öğreniyorum. Bir erkek kardeşim var. Adı Kaan, o programcı. Bir de kedim var. Beyaz ve çok güzel. Müziği, sporu ve iyi filmleri severim. Yazın seyahat edeceğim. Hayalim deniz kenarında yaşamak.
+Q Elif ne öğreniyor?|Fizik|Müzik|Matematik
+Q Kardeşinin mesleği ne?|Programcı|Mühendis|Doktor
+Q Kedisi ne renk?|Beyaz|Siyah|Gri
